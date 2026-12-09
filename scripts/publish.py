@@ -30,7 +30,13 @@ def call(method, path, params):
 
 def log_entry(entry):
     p = os.path.join(ROOT, "post_log.json")
-    log = json.load(open(p)); log.append(entry)
+    log = json.load(open(p))
+    # the Claude run already logged this reel as "queued"; update that entry instead of adding a second one
+    for e in log:
+        if e.get("date") == entry.get("date") and e.get("slug") and e.get("slug") == entry.get("slug"):
+            e.update({k: v for k, v in entry.items() if v not in (None, [], "")}); break
+    else:
+        log.append(entry)
     json.dump(log, open(p, "w"), indent=2, ensure_ascii=False)
 
 def commit(msg):

@@ -1,7 +1,7 @@
 # Public Numbers — daily reel playbook
 
-Instagram: @public_numbers (Creator account). One reel per weekday, built automatically and delivered to the owner as a ready-to-post draft (video, cover, caption). The owner posts it from the Instagram app. Never share anything to Facebook.
-No one reviews the numbers before the owner posts. Accuracy and neutrality are what protect the account, so the checks below are not optional.
+Instagram: @public_numbers (Creator account). One reel per weekday, built automatically and posted automatically through the Instagram API. Never share anything to Facebook.
+No one reviews the numbers before they go live. Accuracy and neutrality are what protect the account, so the checks below are not optional.
 
 This runs in a scheduled Claude session that clones this repository. It contains:
 - `reel.py` – renders spec.json → reel.mp4 + cover.png + caption.txt (see its docstring for the spec format)
@@ -61,14 +61,13 @@ Copy the structure of `example_spec.json`. Typical arc (~20–25 s): hook → li
 3. Save the spec as `out/spec.json`, then `python3 reel.py out/spec.json out` → out/reel.mp4, out/cover.png, out/caption.txt.
 4. Check the render: `ffprobe out/reel.mp4` shows video + audio and 15–40 s duration; Read out/cover.png.
 
-## 7. Deliver the draft
-1. Send the owner, with SendUserFile: `out/reel.mp4`, `out/cover.png`, `out/caption.txt`.
-2. Send the caption text itself in a message (SendUserMessage) so it can be copied on a phone, followed by these posting notes (start with "Best posted between 12:30 and 2 PM today"):
-   - In the Instagram app: + → Reel → pick the video → (optional) add trending audio and lower "original audio" → Next.
-   - Edit cover → Add from camera roll → cover.png.
-   - Paste the caption. **Leave "Share to Facebook" off.** Share.
-3. Append today's entry to `post_log.json`: {date, slug, category, hook, sources:[urls], posted:"draft delivered"}. Save the spec as `specs/<date>_<slug>.json`.
-4. Commit and push those two files to the repository (main branch). If the push is refused, say so in the final message and include the log entry.
+## 7. Queue it for posting
+Posting is automatic: pushing the reel to `queue/` on main starts the GitHub workflow (`.github/workflows/daily-reel.yml`), which publishes it through the Instagram API with `scripts/publish.py` (Reels only, never shared to Facebook) and marks the log entry as posted.
+1. Write `out/meta.json`: {"slug", "category", "hook", "sources": [urls], "verified": true}. Only set verified to true if the verification pass in step 6 passed.
+2. Copy `out/reel.mp4`, `out/cover.png`, `out/caption.txt`, `out/spec.json`, `out/meta.json` into `queue/` (replace anything already there).
+3. Append today's entry to `post_log.json`: {date, slug, category, hook, sources:[urls], posted:"queued"}. Save the spec as `specs/<date>_<slug>.json`.
+4. Commit `queue/`, `post_log.json` and the spec in one commit and push to main. If the push is refused, say so in the final message and include the log entry.
+5. Backup copy for the owner: send `out/reel.mp4`, `out/cover.png`, `out/caption.txt` with SendUserFile, with one line saying it is queued to post automatically within a few minutes and these files are only a backup if it does not appear.
 
 ## If something fails
 - If no topic can be fully verified today, send the owner a one-line message saying no reel today and why. Skipping a day is better than a wrong number.
