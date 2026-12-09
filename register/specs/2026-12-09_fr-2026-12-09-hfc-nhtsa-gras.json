@@ -1,0 +1,32 @@
+{
+  "slug": "fr-2026-12-09-hfc-nhtsa-gras",
+  "date": "2026-12-09",
+  "mood": "hopeful",
+  "theme": {"bg": [12, 17, 30], "accent": [120, 170, 255], "neutral": [120, 170, 255]},
+  "scenes": [
+    {"type": "hook", "pre": "The government made", "value": 3, "decimals": 0, "suffix": "",
+     "post": "changes worth knowing today", "note": "Federal Register · Wed, Dec 9, 2026", "tone": "neutral"},
+    {"type": "doc", "counter": "1 of 3", "kind": "Final rule", "agency": "Environmental Protection Agency",
+     "headline": "Truck and container fridge units exempted from leak rules",
+     "points": ["Exempts road and intermodal container transport refrigeration units from HFC leak repair requirements",
+                "EPA says it \"did not intend\" to cover these units in its earlier rule"],
+     "key_date": {"label": "Takes effect", "date": "Jan 8, 2027", "note": "Federal Register doc. 2026-24939"}},
+    {"type": "doc", "counter": "2 of 3", "kind": "Notice", "agency": "NHTSA (Transportation Dept.)",
+     "headline": "Petition on Tesla sudden-acceleration claims denied",
+     "points": ["Petition DP23002 asked NHTSA to reconsider denying a recall request for 2013+ Tesla Model S, X and 3",
+                "NHTSA found evidence the incidents were caused by driver pedal misapplication",
+                "It found no indication of a safety defect in the vehicles"],
+     "key_date": {"label": "Published", "date": "Dec 9, 2026", "note": "Federal Register doc. 2026-24892"}},
+    {"type": "doc", "counter": "3 of 3", "kind": "Proposed rule", "agency": "Food and Drug Administration",
+     "headline": "30 more days to comment on FDA's GRAS proposal",
+     "points": ["Extends comment period on the proposed rule \"Substances Generally Recognized as Safe\"",
+                "The proposal was first published Aug 11, 2026 (91 FR 51834)"],
+     "key_date": {"label": "Comments due", "date": "Jan 8, 2027", "note": "Federal Register doc. 2026-24900"}},
+    {"type": "outro", "title": "Read them yourself",
+     "body": "Every rule, order and notice is published each weekday in the Federal Register.",
+     "sources": ["Federal Register, Dec 9, 2026", "Docs 2026-24939 · 2026-24892 · 2026-24900"],
+     "cta": "Follow @register_daily for what changed, every weekday"}
+  ],
+  "caption": "3 changes from today's Federal Register 🏛️\n\n1️⃣ EPA final rule: road and intermodal container transport refrigeration units are exempted from HFC leak repair requirements, which EPA says it \"did not intend\" to apply to them. Takes effect Jan 8, 2027.\n\n2️⃣ NHTSA denied petition DP23002, which asked it to reconsider denying a recall request for 2013-and-later Tesla Model S, X and 3 vehicles over alleged sudden unintended acceleration. NHTSA found evidence the incidents were caused by driver pedal misapplication and no indication of a safety defect. Published today.\n\n3️⃣ FDA extended the comment period on its proposed rule \"Substances Generally Recognized as Safe\" (first published Aug 11, 2026) by 30 days. Comments due Jan 8, 2027.\n\nWhat this doesn't cover: how these will play out. We report what the documents say.\n\nSources: Federal Register, Dec 9, 2026 (docs 2026-24939, 2026-24892, 2026-24900).",
+  "hashtags": ["#FederalRegister", "#regulations", "#cars", "#foodsafety", "#civics"]
+}
