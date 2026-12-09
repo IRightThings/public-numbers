@@ -1,13 +1,13 @@
 # Public Numbers — daily reel playbook
 
-Instagram: @public_numbers (Creator account). One reel per day, built and posted automatically by GitHub Actions without asking the owner. Never share anything to Facebook.
-The owner has approved hands-off posting. Accuracy and neutrality are what protect the account, so the checks below are not optional.
+Instagram: @public_numbers (Creator account). One reel per weekday, built automatically and delivered to the owner as a ready-to-post draft (video, cover, caption). The owner posts it from the Instagram app. Never share anything to Facebook.
+No one reviews the numbers before the owner posts. Accuracy and neutrality are what protect the account, so the checks below are not optional.
 
-This runs inside GitHub Actions. The repository contains:
+This runs in a scheduled Claude session that clones this repository. It contains:
 - `reel.py` – renders spec.json → reel.mp4 + cover.png + caption.txt (see its docstring for the spec format)
 - `music.py` – original backing track per mood (hopeful / serious / upbeat / tense)
 - `example_spec.json` – a complete, real spec (first post) to copy the shape from
-- `post_log.json` – every post so far. Read it first. Do not edit it (the publish step does).
+- `post_log.json` – every reel made so far. Read it first; append today's entry at the end of the run.
 - `specs/` – the spec of every past post
 
 ## 1. Set up the run
@@ -61,16 +61,15 @@ Copy the structure of `example_spec.json`. Typical arc (~20–25 s): hook → li
 3. Save the spec as `out/spec.json`, then `python3 reel.py out/spec.json out` → out/reel.mp4, out/cover.png, out/caption.txt.
 4. Check the render: `ffprobe out/reel.mp4` shows video + audio and 15–40 s duration; Read out/cover.png.
 
-## 7. Hand off to the publish step
-Write `out/meta.json`:
-```json
-{"slug": "...", "category": "...", "hook": "one-line hook with the key numbers",
- "sources": ["https://...official source urls you fetched..."], "verified": true}
-```
-Only set `"verified": true` after the verification pass in step 6 passed for every number.
-Do not post, run git, or edit post_log.json — `scripts/publish.py` hosts the media, posts through the
-Instagram API (Instagram Login, never Facebook), and logs the result.
+## 7. Deliver the draft
+1. Send the owner, with SendUserFile: `out/reel.mp4`, `out/cover.png`, `out/caption.txt`.
+2. Send the caption text itself in a message (SendUserMessage) so it can be copied on a phone, followed by these posting notes:
+   - In the Instagram app: + → Reel → pick the video → (optional) add trending audio and lower "original audio" → Next.
+   - Edit cover → Add from camera roll → cover.png.
+   - Paste the caption. **Leave "Share to Facebook" off.** Share.
+3. Append today's entry to `post_log.json`: {date, slug, category, hook, sources:[urls], posted:"draft delivered"}. Save the spec as `specs/<date>_<slug>.json`.
+4. Commit and push those two files to the repository (main branch). If the push is refused, say so in the final message and include the log entry.
 
 ## If something fails
-- If no topic can be fully verified today, write `out/SKIP` with a one-line reason instead of a reel. Skipping a day is better than posting a wrong number.
+- If no topic can be fully verified today, send the owner a one-line message saying no reel today and why. Skipping a day is better than a wrong number.
 - Never mark a reel verified that failed the verification pass.

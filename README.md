@@ -2,12 +2,12 @@
 
 Daily data reels for [@public_numbers](https://www.instagram.com/public_numbers/) — government data, made watchable.
 
-Every day at 1:40 PM Eastern, GitHub Actions:
-1. runs Claude, which picks a topic, pulls figures from official .gov sources, verifies them, writes a spec and renders the reel (`PLAYBOOK.md`, `reel.py`, `music.py`);
-2. hosts the video in this repo and posts it to Instagram through the official Instagram API (Instagram Login — no Facebook Page, nothing is shared to Facebook);
-3. records it in `post_log.json`.
+Every weekday at 4:47 AM Eastern, a scheduled Claude session clones this repo, follows `PLAYBOOK.md`
+(picks a topic, pulls figures from official .gov sources, verifies them, renders the reel with `reel.py` + `music.py`),
+and sends the owner a ready-to-post draft: video, cover and caption. The owner posts it from the Instagram app.
 
-Run it by hand any time: **Actions → Daily reel → Run workflow**.
+The GitHub Actions workflow + `scripts/publish.py` (fully automatic posting through the Instagram API) is kept
+for later but not scheduled; it needs the secrets below and a Meta app attached to a business portfolio.
 
 ## Secrets (Settings → Secrets and variables → Actions)
 | Name | What it is |

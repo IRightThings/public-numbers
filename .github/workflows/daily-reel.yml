@@ -1,9 +1,6 @@
 name: Daily reel
 
 on:
-  schedule:
-    # 18:40 UTC = 1:40 PM Eastern in winter (2:40 PM during daylight saving time)
-    - cron: "40 18 * * *"
   workflow_dispatch: # run it by hand from the Actions tab
 
 permissions:
