@@ -1,0 +1,111 @@
+{
+  "slug": "us-gas-prices-dec-2026",
+  "topic": "energy & gas",
+  "mood": "hopeful",
+  "scenes": [
+    {
+      "type": "hook",
+      "pre": "US gas prices",
+      "value": -23,
+      "decimals": 0,
+      "suffix": "%",
+      "post": "in 11 weeks",
+      "note": "EIA weekly average, regular · Sep 21 → Dec 7",
+      "tone": "good"
+    },
+    {
+      "type": "bignums",
+      "title": "A gallon of regular",
+      "subtitle": "US average price, EIA weekly survey",
+      "items": [
+        [
+          4.478,
+          "Week of Sep 21"
+        ],
+        [
+          3.464,
+          "Week of Dec 7"
+        ]
+      ],
+      "prefix": "$",
+      "decimals": 3,
+      "footnote": "Down $1.014 a gallon",
+      "tone": "good"
+    },
+    {
+      "type": "bars",
+      "title": "Where it costs most",
+      "subtitle": "Regular, week of Dec 7 · CA is part of West Coast",
+      "items": [
+        [
+          "California",
+          5.132
+        ],
+        [
+          "West Coast",
+          4.614
+        ],
+        [
+          "Central Atlantic",
+          3.704
+        ],
+        [
+          "New England",
+          3.511
+        ],
+        [
+          "Rocky Mountain",
+          3.26
+        ],
+        [
+          "Midwest",
+          3.166
+        ],
+        [
+          "Gulf Coast",
+          3.003
+        ]
+      ],
+      "prefix": "$",
+      "decimals": 3,
+      "tone": "neutral"
+    },
+    {
+      "type": "bignums",
+      "title": "Still up from last year",
+      "subtitle": "Change vs. same week of 2025, per gallon",
+      "items": [
+        [
+          0.524,
+          "Regular gas"
+        ],
+        [
+          1.621,
+          "Diesel"
+        ]
+      ],
+      "prefix": "+$",
+      "decimals": 3,
+      "footnote": "Diesel now averages $5.286 a gallon",
+      "tone": "bad"
+    },
+    {
+      "type": "outro",
+      "title": "What this doesn't show",
+      "body": "Why prices moved, or what your local station charges. These are national and regional averages.",
+      "sources": [
+        "U.S. Energy Information Administration (EIA)",
+        "Gasoline and Diesel Fuel Update, Dec 8, 2026"
+      ],
+      "cta": "Follow @public_numbers for a new chart every day"
+    }
+  ],
+  "caption": "US gas prices fell 23% in 11 weeks ⛽\n\nRegular gas averaged $4.478 a gallon the week of Sep 21. The week of Dec 7: $3.464.\nCalifornia is highest at $5.132; the Gulf Coast region is lowest at $3.003.\nStill up from a year ago: regular +$0.524, diesel +$1.621 (now $5.286).\n\nWhat this doesn't show: why prices moved, or what your local station charges. These are national and regional averages.\n\nSources: U.S. Energy Information Administration (EIA), Gasoline and Diesel Fuel Update, Dec 8, 2026; EIA weekly U.S. retail gasoline and diesel prices, 2026.",
+  "hashtags": [
+    "#gasprices",
+    "#dieselprices",
+    "#EIA",
+    "#datavisualization",
+    "#publicdata"
+  ]
+}

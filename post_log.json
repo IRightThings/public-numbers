@@ -1,7 +1,25 @@
 [
-  {"date": "2026-12-08", "slug": "us-murder-rate-2025", "category": "crime & justice",
-   "hook": "The US murder rate fell 38% in 3 years (6.6 -> 4.1 per 100k, 2022-2025)",
-   "sources": ["https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
-               "https://bjs.ojp.gov/library/publications/preliminary-victimization-estimates-ncvs-2025"],
-   "posted": true, "note": "First post; shared manually by owner."}
+  {
+    "date": "2026-12-08",
+    "slug": "us-murder-rate-2025",
+    "category": "crime & justice",
+    "hook": "The US murder rate fell 38% in 3 years (6.6 -> 4.1 per 100k, 2022-2025)",
+    "sources": [
+      "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+      "https://bjs.ojp.gov/library/publications/preliminary-victimization-estimates-ncvs-2025"
+    ],
+    "posted": true,
+    "note": "First post; shared manually by owner."
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "us-gas-prices-dec-2026",
+    "category": "energy & gas",
+    "hook": "US gas prices fell 23% in 11 weeks ($4.478 -> $3.464/gal, weeks of Sep 21 -> Dec 7, 2026)",
+    "sources": [
+      "https://www.eia.gov/petroleum/gasdiesel/",
+      "https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm"
+    ],
+    "posted": "draft delivered"
+  }
 ]
