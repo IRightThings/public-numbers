@@ -1,11 +1,11 @@
-# Register Daily — weekday reel playbook
+# Register Daily — weekday carousel playbook
 
-Instagram: @register_daily. Each weekday: a ~25–30 s reel with the **3 most interesting changes in that day's Federal Register**, posted automatically (the owner approved hands-off posting). **Never share anything to Facebook.**
+Instagram: @register_daily. Each weekday: a **5-slide carousel** (cover → 3 documents → sources) with the **3 most interesting changes in that day's Federal Register**. (Format changed from reels on Dec 9, 2026 at the owner's request: reels went by too fast and reused the same music. Carousels have no music.) Posted automatically (the owner approved hands-off posting). **Never share anything to Facebook.**
 
 Files (this repository):
-- `reel.py`, `music.py` (repo root) – shared renderer; the `doc` scene and `theme` are documented in reel.py's docstring
+- `register/slides.py` – Register Daily's carousel renderer (4:5 slides). It draws scenes with `reel.py` (repo root, shared with Public Numbers – don't change it for this page); the `doc` scene and `theme` are documented in reel.py's docstring
 - `register/example_spec.json` – a complete real roundup (Dec 9, 2026); copy its structure and theme exactly
-- `register/post_log.json` – every reel so far. Read it first; append today's entry last.
+- `register/post_log.json` – every post so far. Read it first; append today's entry last.
 - `register/specs/` – each day's spec, `<date>_<slug>.json`
 
 ## 1. Get today's documents
@@ -45,19 +45,19 @@ Copy `register/example_spec.json`: same `theme`, mood `hopeful`, scenes hook →
 - Hashtags (max 5): `#FederalRegister`, `#regulations`, two topic tags from today's items, `#civics`.
 
 ## 6. Render and check
-1. Save as `out/spec.json`; `python3 reel.py out/spec.json out/stills --stills`; Read every still and fix overflow, clipped or overlapping text.
-2. Verification pass: re-check every date, name and claim against the fetched API data.
-3. `python3 reel.py out/spec.json out` → `out/reel.mp4`, `out/cover.png`, `out/caption.txt`.
+1. Save as `out/spec.json`; `python3 register/slides.py out/spec.json out` → `out/slide_1.png` … `slide_5.png` and `out/caption.txt`.
+2. Read every slide and fix overflow, clipped or overlapping text.
+3. Verification pass: re-check every date, name and claim against the fetched API data.
 
 ## 7. Post (Claude in Chrome on the owner's laptop)
 Same steps as Public Numbers, but as **register_daily**:
-1. Copy the three output files under `/home/claude/` (uploads only work from there). Load the chrome-browser skill; open a new tab at instagram.com.
+1. Copy the five slides and caption.txt to `/mnt/user-data/outputs/` (Chrome uploads only work from there). Load the chrome-browser skill; open a new tab at instagram.com.
 2. Make sure the active account is **register_daily** (left sidebar profile link). If not, Switch → register_daily. If Instagram asks for a password, STOP: push notification "Register Daily: log in to register_daily in Chrome" and end the run (log it unposted).
-3. Create → Post → file_upload `reel.mp4` into the hidden file input in the "Create new post" dialog (never click "Select from computer"). OK on the reels notice.
-4. Crop icon → Original → Next. Upload `cover.png` to the cover-photo file input; keep Sound on → Next.
+3. Create → Post → file_upload all five slides **in order** (slide_1 … slide_5, one call) into the hidden file input in the "Create new post" dialog (never click "Select from computer"). Check the dialog shows 5 items with slide 1 first.
+4. Crop icon → **4:5** (or Original) → Next → Next (no filters, no music).
 5. Click "Add a caption…", type caption.txt, type one space to close hashtag suggestions.
 6. **Share to → Facebook toggle must be OFF.** Leave the AI label off.
-7. Share; wait for the confirmation; confirm the reel is on the profile; close your tab. Switch the Instagram account back to **public_numbers** so the other page's task finds it as it expects.
+7. Share; wait for the confirmation; confirm the post is on the profile with 5 slides; close your tab. Switch the Instagram account back to **public_numbers** so the other page's task finds it as it expects.
 
 ## 8. Log
 Append to `register/post_log.json`: {date, slug, documents:[numbers], headline_1..3 (short), posted:true/false, note}. Save the spec to `register/specs/`. Commit and push to main.
