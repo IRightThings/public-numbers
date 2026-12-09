@@ -1,0 +1,32 @@
+{
+  "slug": "fr-2026-12-09-roundup",
+  "date": "2026-12-09",
+  "mood": "hopeful",
+  "theme": {"bg": [12, 17, 30], "accent": [120, 170, 255], "neutral": [120, 170, 255]},
+  "scenes": [
+    {"type": "hook", "pre": "The government made", "value": 3, "decimals": 0, "suffix": "",
+     "post": "changes worth knowing today", "note": "Federal Register · Wed, Dec 9, 2026", "tone": "neutral"},
+    {"type": "doc", "counter": "1 of 3", "kind": "Final rule", "agency": "Commodity Futures Trading Commission",
+     "headline": "New limits on what prediction markets can list",
+     "points": ["Adds factors for when an event contract is \"contrary to the public interest\" and can't be listed or cleared",
+                "Defines \"gaming\" for these contracts"],
+     "key_date": {"label": "Takes effect", "date": "Feb 8, 2027", "note": "Federal Register doc. 2026-25000"}},
+    {"type": "doc", "counter": "2 of 3", "kind": "Final order", "agency": "Food and Drug Administration",
+     "headline": "AI software that helps predict sepsis is now a Class II device",
+     "points": ["Must meet \"special controls\" for safety and effectiveness",
+                "FDA says this should ease the path for new devices like it"],
+     "key_date": {"label": "Effective", "date": "Dec 9, 2026", "note": "91 FR 80361"}},
+    {"type": "doc", "counter": "3 of 3", "kind": "Notice", "agency": "NOAA (Commerce Department)",
+     "headline": "A company applied to explore the deep seabed for mining",
+     "points": ["Applicant: AOM Area-2 LLC",
+                "NOAA found the application complete and opened it to public comment",
+                "Virtual public hearing: Jan 5, 2027, 3–5 p.m. ET"],
+     "key_date": {"label": "Comments due", "date": "Feb 8, 2027", "note": "91 FR 80410"}},
+    {"type": "outro", "title": "Read them yourself",
+     "body": "Every rule, order and notice is published each weekday in the Federal Register.",
+     "sources": ["Federal Register, Dec 9, 2026", "Docs 2026-25000 · 2026-24980 · 2026-24958"],
+     "cta": "Follow @register_daily for what changed, every weekday"}
+  ],
+  "caption": "3 changes from today's Federal Register 🏛️\n\n1️⃣ CFTC final rule: new factors for when a prediction-market contract is \"contrary to the public interest\" and can't be listed, plus a definition of \"gaming.\" Takes effect Feb 8, 2027.\n\n2️⃣ FDA: software that helps predict or diagnose sepsis is now Class II, with special controls. Effective today.\n\n3️⃣ NOAA: AOM Area-2 LLC applied for a deep seabed mining exploration license. Comments due Feb 8, 2027; virtual hearing Jan 5, 3–5 p.m. ET.\n\nWhat this doesn't cover: how these will play out. We report what the documents say.\n\nSources: Federal Register, Dec 9, 2026 (docs 2026-25000, 2026-24980, 2026-24958).",
+  "hashtags": ["#FederalRegister", "#regulations", "#predictionmarkets", "#deepseamining", "#civics"]
+}

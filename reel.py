@@ -24,6 +24,10 @@ Spec format (see example_spec.json):
   "caption": "full caption text incl. sources",
   "hashtags": ["#data", "#crime", ...]   (max 5)
 }
+    {"type": "doc", "kind": "Final rule|Proposed rule|Notice|Final order|Presidential document",
+     "agency": "...", "headline": "plain-English one-liner", "points": ["...", "..."],
+     "key_date": {"label": "Takes effect", "date": "Feb 8, 2027", "note": "..."}, "counter": "1 of 3"}
+  Optional "theme": {"bg": [r,g,b], "accent": [r,g,b], "neutral": [r,g,b]} sets the page's colors.
 Scene durations are automatic. Any scene type can repeat or be left out; hook and outro are expected.
 """
 import json, os, subprocess, sys
@@ -228,8 +232,40 @@ def s_outro(t, d, sc):
     text(d, (W / 2, 1660), sc.get("cta", "Follow @public_numbers for a new chart every day"),
          fit(d, sc.get("cta", "Follow @public_numbers for a new chart every day"), "bold", 46, 960), ACCENT, "ma", e)
 
+
+DOC_TYPES = {"final rule": (94, 214, 160), "final order": (94, 214, 160), "proposed rule": (255, 184, 76),
+             "notice": (150, 180, 255), "presidential document": (190, 150, 255), "executive order": (190, 150, 255)}
+
+def s_doc(t, d, sc):
+    """One Federal Register document: type badge, agency, plain-English headline, bullets, key date."""
+    kind = sc.get("kind", "Notice"); col = DOC_TYPES.get(kind.lower(), ACCENT)
+    a, dy = slide(t, 0.0)
+    if sc.get("counter"):
+        text(d, (990, 300 + dy), sc["counter"], font("med", 36), MUTED, "ra", a)
+    f = font("semi", 34); w = d.textlength(kind.upper(), font=f) + 48
+    d.rounded_rectangle([90, 290 + dy, 90 + w, 346 + dy], radius=28, fill=mix(col, a * 0.22), outline=mix(col, a), width=3)
+    text(d, (90 + w / 2, 318 + dy), kind.upper(), f, col, "mm", a)
+    y = draw_lines(d, 90, 380 + dy, wrap(d, sc.get("agency", ""), font("med", 38), 900), font("med", 38), MUTED, a)
+    b, dy2 = slide(t, 0.3)
+    y = draw_lines(d, 90, y + 30 + dy2, wrap(d, sc["headline"], font("bold", 68), 900), font("bold", 68), FG, b, lh=1.12)
+    y += 40
+    for i, line in enumerate(sc.get("points", [])[:3]):
+        c, dy3 = slide(t, 0.8 + i * 0.35)
+        d.ellipse([92, y + 20 + dy3, 108, y + 36 + dy3], fill=mix(col, c))
+        y = draw_lines(d, 135, y + dy3, wrap(d, line, font("med", 42), 850), font("med", 42), FG, c, lh=1.2) + 22
+    key = sc.get("key_date")
+    if key:
+        k, dk = slide(t, 1.9)
+        yb = max(y + 40, 1340)
+        d.rounded_rectangle([90, yb + dk, 990, yb + 260 + dk], radius=28, fill=mix((255, 255, 255), k * 0.05), outline=mix(FAINT, k), width=3)
+        text(d, (130, yb + 40 + dk), key.get("label", ""), font("semi", 40), MUTED, "la", k)
+        text(d, (130, yb + 100 + dk), key.get("date", ""), fit(d, key.get("date", ""), "black", 84, 820), col, "la", k)
+        if key.get("note"):
+            text(d, (130, yb + 205 + dk), key["note"], font("reg", 32), MUTED, "la", k)
+
 SCENES = {"hook": (s_hook, 3.2), "line": (s_line, 6.6), "bars": (s_bars, 5.2),
-          "bignums": (s_bignums, 4.2), "outro": (s_outro, 4.5)}
+          "bignums": (s_bignums, 4.2), "outro": (s_outro, 4.5),
+          "doc": (s_doc, 6.5)}
 
 def frame(sc, t, dur):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
@@ -245,6 +281,14 @@ def stills(spec, out):
     for i, sc in enumerate(spec["scenes"]):
         du = dur_of(sc)
         frame(sc, du - 0.6, du).save(os.path.join(out, f"still_{i}_{sc['type']}.png"))
+
+def apply_theme(spec):
+    """Per-page colors: spec["theme"] = {"bg": [r,g,b], "accent": [r,g,b]}."""
+    global BG, ACCENT
+    th = spec.get("theme", {})
+    if "bg" in th: BG = tuple(th["bg"])
+    if "accent" in th: ACCENT = tuple(th["accent"])
+    if "neutral" in th: TONES["neutral"] = tuple(th["neutral"])
 
 def render(spec, out):
     parts = []
@@ -279,5 +323,6 @@ def render(spec, out):
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     assert len(spec.get("hashtags", [])) <= 5, "Instagram allows at most 5 hashtags"
+    apply_theme(spec)
     stills(spec, out) if "--stills" in sys.argv else render(spec, out)
     print("ok", out)
