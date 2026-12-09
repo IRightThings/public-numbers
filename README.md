@@ -2,7 +2,7 @@
 
 Daily data reels for [@public_numbers](https://www.instagram.com/public_numbers/) — government data, made watchable.
 
-Every weekday at 4:47 AM Eastern, a scheduled Claude session clones this repo, follows `PLAYBOOK.md`
+Every weekday at about 12:15 PM Eastern, a scheduled Claude session clones this repo, follows `PLAYBOOK.md`
 (picks a topic, pulls figures from official .gov sources, verifies them, renders the reel with `reel.py` + `music.py`),
 and sends the owner a ready-to-post draft: video, cover and caption. The owner posts it from the Instagram app.
 

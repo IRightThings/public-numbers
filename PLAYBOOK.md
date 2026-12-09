@@ -63,7 +63,7 @@ Copy the structure of `example_spec.json`. Typical arc (~20–25 s): hook → li
 
 ## 7. Deliver the draft
 1. Send the owner, with SendUserFile: `out/reel.mp4`, `out/cover.png`, `out/caption.txt`.
-2. Send the caption text itself in a message (SendUserMessage) so it can be copied on a phone, followed by these posting notes:
+2. Send the caption text itself in a message (SendUserMessage) so it can be copied on a phone, followed by these posting notes (start with "Best posted between 12:30 and 2 PM today"):
    - In the Instagram app: + → Reel → pick the video → (optional) add trending audio and lower "original audio" → Next.
    - Edit cover → Add from camera roll → cover.png.
    - Paste the caption. **Leave "Share to Facebook" off.** Share.
