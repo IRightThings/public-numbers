@@ -17,22 +17,29 @@ This runs in a scheduled Claude session that clones this repository. It contains
 ## 2. Pick today's topic
 Rotate categories. Never the same category two days running; never the same dataset/angle within 60 days (check the log).
 
+Any official US government agency is fair game (federal, plus state agencies for state-level stories). The table lists good starting points, not limits. Prefer the federal statistical agencies (BLS, Census, BEA, EIA, NCHS, BJS, BTS, NCES, ERS, NASS) for headline numbers; use other agencies' official data pages for the rest. The CIA World Factbook ended in Feb 2026; don't use it.
+
 | Category | Official sources |
 |---|---|
-| crime & justice | FBI Crime Data Explorer (cde.ucr.cjis.gov), BJS (bjs.ojp.gov) |
+| jobs & wages | BLS (bls.gov): employment situation, JOLTS, wages by occupation, fastest-growing jobs (Occupational Outlook Handbook), time use (ATUS) |
+| prices | BLS CPI and average prices (eggs, coffee, beef, rent, car insurance), import/export prices |
+| money & government | Treasury (fiscaldata.treasury.gov), BEA (GDP, spending by state), USAspending, IRS SOI, Fed (federalreserve.gov) |
 | housing | Census new residential construction/sales, FHFA House Price Index, HUD |
-| jobs & wages | BLS (bls.gov): employment situation, JOLTS, wages |
-| prices | BLS CPI (item-level prices are great: eggs, rent, car insurance) |
 | energy & gas | EIA (eia.gov): gasoline prices, electricity, production |
-| health | CDC (cdc.gov, data.cdc.gov): life expectancy, overdoses, vaccination |
-| transportation & safety | NHTSA traffic deaths, FAA, BTS (bts.gov) |
-| weather & climate | NOAA (ncei.noaa.gov): billion-dollar disasters, temperatures |
-| food & farms | USDA ERS (ers.usda.gov): food prices, farm income |
-| people & places | Census population estimates, migration, ACS |
-| money & government | Treasury (fiscaldata.treasury.gov), BEA, USAspending |
-| education | NCES (nces.ed.gov) |
+| health | CDC/NCHS (cdc.gov, data.cdc.gov): life expectancy, births, overdoses, vaccination; FDA recalls |
+| crime & justice | FBI Crime Data Explorer (cde.ucr.cjis.gov), BJS (bjs.ojp.gov) |
+| transportation & travel | NHTSA traffic deaths, FAA, BTS airline on-time and lost bags, TSA checkpoint numbers, Amtrak/FTA ridership |
+| weather & climate | NOAA (ncei.noaa.gov, weather.gov): billion-dollar disasters, temperatures, hurricanes, snow |
+| space & science | NASA (asteroids, launches, exoplanets), USGS earthquakes and volcanoes, NSF science stats |
+| nature & outdoors | National Park Service visitor stats (irma.nps.gov), USGS water, US Fish & Wildlife, US Forest Service wildfires |
+| food & farms | USDA ERS and NASS (food prices, crop records, turkeys, Christmas trees), FDA |
+| people & places | Census population estimates, migration between states, ACS (commutes, remote work), Social Security baby names (ssa.gov) |
+| consumers & tech | FTC Consumer Sentinel (fraud losses, scams), FCC broadband, USPTO patents, USPS mail volume, CPSC product injuries |
+| business | Census business formation and retail sales, SBA, BLS business survival rates |
+| education | NCES (nces.ed.gov), College Scorecard |
+| world | Census International Database, USDA FAS world crops, EIA international energy, US trade (Census foreign trade) |
 
-Prefer recent releases (search "<agency> release <month year>"). A fresh release beats an old fact.
+Seasonal hooks work well (holiday travel on TSA days, Christmas trees in December, tax season). Prefer recent releases (search "<agency> release <month year>"). A fresh release beats an old fact.
 
 ## 3. Research and the angle
 - Only official government sources (.gov or the agency's own data portal) for every number. News may help find a story, never as the source of a figure.
