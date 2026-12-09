@@ -39,14 +39,14 @@ This page describes what government documents say and do. It never takes a side.
 ## 5. Write the spec
 Copy `register/example_spec.json`: same `theme`, mood `hopeful`, scenes hook → doc ×3 → outro.
 - Hook: `"pre": "The government made"`, `"value": 3`, `"post": "changes worth knowing today"`, note `"Federal Register · <Day>, <Mon D>, <YYYY>"`, tone neutral.
-- Each `doc`: `counter` "1 of 3"…, `kind`, `agency` (short name), `headline` (plain English, ≤ 60 characters), 2–3 `points` (each ≤ ~90 characters), `key_date` {label "Takes effect" / "Effective" / "Comments due" / "Hearing", date like "Feb 8, 2027", note = document number or FR citation}.
+- Each `doc`: `counter` "1 of 3"…, `kind`, `agency` (short name), `tag` (1–3 word topic shown on the cover, ≤ 22 characters, plain and neutral, only words the document supports), `headline` (plain English, ≤ 60 characters), 2–3 `points` (each ≤ ~90 characters), `key_date` {label "Takes effect" / "Effective" / "Comments due" / "Hearing", date like "Feb 8, 2027", note = document number or FR citation}.
 - Outro: as in the example, sources listing the date and the three document numbers; CTA "Follow @register_daily for what changed, every weekday".
 - Caption: hook line + 🏛️; one short paragraph per item (numbered 1️⃣2️⃣3️⃣) with its key date; the line "What this doesn't cover: how these will play out. We report what the documents say."; "Sources: Federal Register, <date> (docs …)". No hashtags in the caption field.
 - Hashtags (max 5): `#FederalRegister`, `#regulations`, two topic tags from today's items, `#civics`.
 
 ## 6. Render and check
 1. Save as `out/spec.json`; `python3 register/slides.py out/spec.json out` → `out/slide_1.png` … `slide_5.png` and `out/caption.txt`.
-2. Read every slide and fix overflow, clipped or overlapping text.
+2. Read every slide and fix overflow, clipped or overlapping text. Design: light cream "paper" slides with one color per document type (see slides.py); don't switch back to dark backgrounds.
 3. Verification pass: re-check every date, name and claim against the fetched API data.
 
 ## 7. Post (Claude in Chrome on the owner's laptop)
