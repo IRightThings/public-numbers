@@ -1,0 +1,21 @@
+{
+  "slug": "us-murder-rate-2025",
+  "topic": "crime",
+  "mood": "hopeful",
+  "scenes": [
+    {"type": "hook", "pre": "The US murder rate", "value": -38, "decimals": 0, "suffix": "%", "post": "in 3 years", "note": "FBI data, 2022 → 2025", "tone": "good"},
+    {"type": "line", "title": "Murders per 100,000 people", "subtitle": "United States, FBI estimates",
+     "x": ["2019","2020","2021","2022","2023","2024","2025"], "y": [5.0,6.6,6.5,6.6,6.0,5.1,4.1],
+     "hollow": ["2021"], "callouts": ["2022","2025"], "decimals": 1,
+     "footnote": "○ 2021: too few agencies reported; FBI says don't compare it to other years", "tone": "good"},
+    {"type": "bars", "title": "Not just murder", "subtitle": "Change from 2024 to 2025",
+     "items": [["Violent crime",-9.3],["Property crime",-12.4],["Robbery",-19.0],["Car theft",-22.7]], "suffix": "%", "decimals": 1, "tone": "good",
+     "box": {"label": "DOJ survey of crime victims", "text": "Violent crime -25%", "note": "Counts crimes never reported to police · preliminary"}},
+    {"type": "bignums", "title": "And 2026 so far", "subtitle": "January–June vs. same months of 2025",
+     "items": [[-23.0,"Murder"],[-10.6,"Violent crime"]], "suffix": "%", "decimals": 1, "footnote": "Preliminary FBI numbers — could change", "tone": "good"},
+    {"type": "outro", "title": "What this doesn't show", "body": "Local spikes. Your city can move the opposite way from the national number.",
+     "sources": ["FBI Uniform Crime Reporting, 2025", "DOJ Bureau of Justice Statistics, NCVS 2025"], "cta": "Follow @public_numbers for a new chart every day"}
+  ],
+  "caption": "The US murder rate fell 38% in three years 📉\n\nFBI estimates: 6.6 murders per 100,000 people in 2022 → 4.1 in 2025.\n\nSources: FBI Uniform Crime Reporting, Summary of Reported Crimes in the Nation 2025; DOJ Bureau of Justice Statistics, NCVS 2025.",
+  "hashtags": ["#crimedata", "#FBI", "#datavisualization", "#publicdata", "#statistics"]
+}

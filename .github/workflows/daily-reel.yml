@@ -1,0 +1,55 @@
+name: Daily reel
+
+on:
+  schedule:
+    # 18:40 UTC = 1:40 PM Eastern in winter (2:40 PM during daylight saving time)
+    - cron: "40 18 * * *"
+  workflow_dispatch: # run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: daily-reel
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Install render tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install --quiet pillow numpy
+
+      - name: Research and build today's reel (Claude)
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            You run the Instagram account @public_numbers ("Public Numbers": government data, made watchable).
+            Today's date (US Eastern) is the date shown by `date`. Build ONE new reel by following PLAYBOOK.md in this
+            repository exactly. There is no human to ask; decide for yourself.
+
+            Your job ends when out/ contains either:
+              - reel.mp4, cover.png, caption.txt, spec.json and meta.json (with "verified": true), or
+              - a file named SKIP containing a one-line reason (if nothing could be verified today).
+            Do NOT post to Instagram, do NOT run git, and do NOT edit post_log.json — the next workflow step does that.
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3:*),Bash(python:*),Bash(ls:*),Bash(cat:*),Bash(mkdir:*),Bash(cp:*),Bash(mv:*),Bash(date:*),Bash(ffprobe:*)"
+
+      - name: Publish to Instagram
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/publish.py
