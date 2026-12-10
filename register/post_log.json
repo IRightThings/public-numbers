@@ -47,5 +47,14 @@
   ],
   "posted": true,
   "note": "Same stories as today's reel, reposted as the first 5-slide carousel in the new light design at the owner's request. Facebook share off, AI label off."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted: the Federal Register API fetch was blocked because the web-fetch permission request for federalregister.gov went unanswered during the unattended run, so no documents could be verified."
  }
 ]
