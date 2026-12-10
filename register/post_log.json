@@ -65,5 +65,14 @@
   "headlines": [],
   "posted": false,
   "note": "Not posted (second attempt): this scheduled run started in the cloud without access to the owner's laptop, so Claude in Chrome could not be reached. Stopped before research per the playbook's stop rule."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-3",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (manual re-run requested by owner): run again started in the cloud with no link to the owner's laptop, so Claude in Chrome was unreachable. Stopped per the playbook's stop rule; no posted entry written."
  }
 ]
