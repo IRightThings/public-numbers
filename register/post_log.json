@@ -56,5 +56,14 @@
   "headlines": [],
   "posted": false,
   "note": "Not posted: the Federal Register API fetch was blocked because the web-fetch permission request for federalregister.gov went unanswered during the unattended run, so no documents could be verified."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-2",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (second attempt): this scheduled run started in the cloud without access to the owner's laptop, so Claude in Chrome could not be reached. Stopped before research per the playbook's stop rule."
  }
 ]
