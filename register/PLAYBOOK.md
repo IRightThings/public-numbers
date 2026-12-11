@@ -15,7 +15,7 @@ Files (this repository):
   `https://www.federalregister.gov/api/v1/documents.json?order=newest&per_page=100`
   Eligible documents: `publication_date` within the past 14 days (today counts), **or** older but with a public comment period still open (`comments_close_on`, from the document's own json_url data, is today or later). Prefer the newest. The fetch tool sometimes serves an older stored copy; that's fine as long as the documents qualify. For an older document chosen for its open comment period, make the comment deadline its key date. If nothing qualifies, stop: log unposted and notify the owner. If you need more, fetch the `next_page_url` from that response, exactly as given.
   Federal Register article pages (federalregister.gov/documents/...) block automated readers; use the API.
-- For each candidate, fetch its details from the `json_url` given for it in the list response, exactly as given (it includes dates, action, effective_on, comments_close_on, citation, agencies, type, abstract).
+- For each candidate, fetch its details from the `json_url` given for it in the list response, exactly as given. If the list has no `json_url` (true on Dec 10, 2026), fetch the document's `pdf_url` (govinfo.gov) exactly as given instead, and take the ACTION, SUMMARY, DATES and figures from the PDF text.
 
 ## 2. Pick 3
 Choose documents a general audience would care about and can understand: money, travel, food, health, consumer products, tech/AI, safety, environment, work, housing, public lands, space, unusual or surprising items.
