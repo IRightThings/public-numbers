@@ -1,0 +1,106 @@
+{
+  "slug": "fr-2026-12-10-lending-satellites-wine",
+  "date": "2026-12-10",
+  "mood": "hopeful",
+  "theme": {
+    "bg": [
+      12,
+      17,
+      30
+    ],
+    "accent": [
+      120,
+      170,
+      255
+    ],
+    "neutral": [
+      120,
+      170,
+      255
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "pre": "The government made",
+      "value": 3,
+      "decimals": 0,
+      "suffix": "",
+      "post": "changes worth knowing today",
+      "note": "Federal Register · Thu, Dec 10, 2026",
+      "tone": "neutral"
+    },
+    {
+      "type": "doc",
+      "counter": "1 of 3",
+      "kind": "Final rule",
+      "agency": "Consumer Financial Protection Bureau",
+      "headline": "2027 inflation updates to lending dollar thresholds",
+      "points": [
+        "Minimum credit card interest charge stays at $1.00 for 2027",
+        "High-cost mortgage (HOEPA) loan threshold: $27,592 → $28,643",
+        "HOEPA points-and-fees trigger: $1,380 → $1,432"
+      ],
+      "key_date": {
+        "label": "Takes effect",
+        "date": "Jan 1, 2027",
+        "note": "Federal Register doc. 2026-25165"
+      },
+      "tag": "Lending thresholds"
+    },
+    {
+      "type": "doc",
+      "counter": "2 of 3",
+      "kind": "Proposed rule",
+      "agency": "Federal Communications Commission",
+      "headline": "FCC proposes more airwaves for satellite communications",
+      "points": [
+        "Seeks comment on freeing up 1,450 MHz in the Ku- and Ka-bands",
+        "Plus 138.25 GHz in the D-band",
+        "Reply comments due Feb 8, 2027"
+      ],
+      "key_date": {
+        "label": "Comments due",
+        "date": "Jan 11, 2027",
+        "note": "Federal Register doc. 2026-25064"
+      },
+      "tag": "Satellite spectrum"
+    },
+    {
+      "type": "doc",
+      "counter": "3 of 3",
+      "kind": "Proposed rule",
+      "agency": "TTB (Treasury Department)",
+      "headline": "Proposed new wine region: \"Carmel Coast\" in California",
+      "points": [
+        "About 4,127 acres in Monterey County",
+        "About 90 acres of vineyards are inside the proposed area",
+        "Petitioned by the Carmel Coast Wine Growers Association"
+      ],
+      "key_date": {
+        "label": "Comments due",
+        "date": "Feb 8, 2027",
+        "note": "91 FR 80891"
+      },
+      "tag": "Wine region"
+    },
+    {
+      "type": "outro",
+      "title": "Read them yourself",
+      "body": "Every rule, order and notice is published each weekday in the Federal Register.",
+      "sources": [
+        "Federal Register, Dec 10, 2026",
+        "Docs 2026-25165 · 2026-25064 · 2026-25093"
+      ],
+      "cta": "Follow @register_daily for what changed, every weekday"
+    }
+  ],
+  "caption": "3 changes from today's Federal Register 🏛️\n\n1️⃣ CFPB final rule: yearly inflation updates to Truth in Lending dollar thresholds. The minimum credit card interest charge stays at $1.00; the high-cost mortgage (HOEPA) loan threshold goes from $27,592 to $28,643. Takes effect Jan 1, 2027.\n\n2️⃣ FCC proposed rule: seeks comment on freeing up 1,450 MHz in the Ku- and Ka-bands, plus 138.25 GHz in the D-band, for more intensive satellite communications. Comments due Jan 11, 2027; replies Feb 8, 2027.\n\n3️⃣ TTB proposed rule: a new \"Carmel Coast\" American viticultural area of about 4,127 acres in Monterey County, California. Comments due Feb 8, 2027.\n\nWhat this doesn't cover: how these will play out. We report what the documents say.\n\nSources: Federal Register, Dec 10, 2026 (docs 2026-25165, 2026-25064, 2026-25093).",
+  "hashtags": [
+    "#FederalRegister",
+    "#regulations",
+    "#satellites",
+    "#wine",
+    "#civics"
+  ]
+}

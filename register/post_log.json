@@ -83,5 +83,22 @@
   "headlines": [],
   "posted": false,
   "note": "Not posted (manual run, 4th attempt): the web fetch of the fixed FR API list URL returned only a cached copy dated 2026-10-26, with no 2026-12-10 documents, so none of today's documents could be verified. Building a date-filtered URL is not allowed, so the run stopped before Chrome."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-lending-satellites-wine",
+  "format": "carousel",
+  "documents": [
+   "2026-25165",
+   "2026-25064",
+   "2026-25093"
+  ],
+  "headlines": [
+   "CFPB: 2027 inflation updates to lending dollar thresholds",
+   "FCC: proposes more airwaves for satellite communications",
+   "TTB: proposed \"Carmel Coast\" wine region in California"
+  ],
+  "posted": true,
+  "note": "Live run with the owner present (5th attempt for Dec 10). FR list fetched live; document details read from the govinfo pdf_url values the API returned (no json_url in the list response). Posted https://www.instagram.com/p/DgyomKtly5p/ ; Facebook share off, AI label off; switched back to public_numbers."
  }
 ]
