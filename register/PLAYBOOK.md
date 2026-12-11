@@ -13,7 +13,7 @@ Files (this repository):
 - **Only fetch URLs exactly as written here or as returned by an API response.** Never build a URL by editing one (e.g. filling in a date or document number): the fetch tool then asks for a human approval that an unattended run can't get, and the run fails (this happened Dec 10, 2026).
 - List the newest documents with the Federal Register API (no key needed), using WebFetch on exactly this URL:
   `https://www.federalregister.gov/api/v1/documents.json?order=newest&per_page=100`
-  Keep only documents whose `publication_date` is today. If you need more, fetch the `next_page_url` from that response, exactly as given.
+  Keep only documents whose `publication_date` is within the past 14 days (today counts), preferring the newest. The fetch tool sometimes serves an older stored copy; that's fine as long as the documents fall in that window. If the newest date in the response is more than 14 days old, stop: log unposted and notify the owner. If you need more, fetch the `next_page_url` from that response, exactly as given.
   Federal Register article pages (federalregister.gov/documents/...) block automated readers; use the API.
 - For each candidate, fetch its details from the `json_url` given for it in the list response, exactly as given (it includes dates, action, effective_on, comments_close_on, citation, agencies, type, abstract).
 
@@ -23,6 +23,7 @@ Choose documents a general audience would care about and can understand: money, 
 - Prefer final rules with a clear effective date and proposed rules/notices with a public comment deadline (people can act on those).
 - Skip routine paperwork: information-collection renewals, Sunshine Act meeting notices, individual aircraft airworthiness directives, antidumping reviews, routine FERC filings, SEC exchange fee tweaks — unless genuinely notable.
 - Check `register/post_log.json`; don't repeat a document or a near-identical story from the past 30 days.
+- When the documents aren't from today, the slides and caption must say when each was published: never call them "today's" changes. Use the hook `"post": "recent changes worth knowing"` and the note `"Federal Register · <Mon D>–<Mon D>, <YYYY>"`, covering the documents' publication dates, and give each doc's publication date in its `key_date.note` alongside its number.
 
 ## 3. Neutrality (hard rules)
 This page describes what government documents say and do. It never takes a side.
