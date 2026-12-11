@@ -74,5 +74,14 @@
   "headlines": [],
   "posted": false,
   "note": "Not posted (manual re-run requested by owner): run again started in the cloud with no link to the owner's laptop, so Claude in Chrome was unreachable. Stopped per the playbook's stop rule; no posted entry written."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-4",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (manual run, 4th attempt): the web fetch of the fixed FR API list URL returned only a cached copy dated 2026-10-26, with no 2026-12-10 documents, so none of today's documents could be verified. Building a date-filtered URL is not allowed, so the run stopped before Chrome."
  }
 ]
