@@ -1,0 +1,143 @@
+{
+  "slug": "fear-intensity-sweat",
+  "date": "2026-12-11",
+  "theme": "auto",
+  "study": {
+    "title": "Encoding fear intensity in human sweat",
+    "authors": "de Groot JHB, Kirk PA, Gottfried JA",
+    "journal": "Philosophical Transactions of the Royal Society B",
+    "year": 2020,
+    "doi": "10.1098/rstb.2019.0271",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7209933/",
+    "peer_review_evidence": "Research article in Phil. Trans. R. Soc. B, a peer-reviewed Royal Society journal; indexed in PubMed (PMID 32306883); accepted 13 Sep 2019",
+    "citation": "de Groot, Kirk & Gottfried (2020). Encoding fear intensity in human sweat. Phil. Trans. R. Soc. B 375: 20190271. doi:10.1098/rstb.2019.0271"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "PSYCHOLOGY · 2020",
+      "title": "Your sweat knows how scared you are.",
+      "body": "Scientists collected armpit sweat during horror clips. The more frightened people felt, the more they sweated, and the more airborne chemicals that sweat gave off."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "36 men. 2 movies. A lot of armpit pads.",
+      "steps": [
+        "On one visit, each man watched **30 minutes of fear-inducing film clips**. On another, a calm wildlife documentary.",
+        "Pads in both armpits soaked up their sweat, which was then **weighed to the milligram**.",
+        "Sensors tracked **heart rate, breathing and skin conductance**, and the men rated how they felt."
+      ]
+    },
+    {
+      "type": "stats",
+      "label": "Measuring fear",
+      "title": "First, they turned fear into a score.",
+      "body": "Combining each man's body signals with his own ratings, the team sorted the group into **low, medium and high fear**, 12 men each.",
+      "stats": [
+        {
+          "value": "100%",
+          "caption": "of sessions correctly told apart as fear or calm. The clips worked."
+        },
+        {
+          "value": "30/36",
+          "caption": "men placed in the right fear level. Guessing would get about 12."
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #1",
+      "title": "More fear, more sweat. A lot more.",
+      "subtitle": "Average armpit sweat collected per man, by fear group",
+      "bars": [
+        {
+          "label": "Low fear",
+          "value": 47.19,
+          "display": "47 mg"
+        },
+        {
+          "label": "Medium fear",
+          "value": 77.19,
+          "display": "77 mg"
+        },
+        {
+          "label": "High fear",
+          "value": 160.31,
+          "display": "160 mg"
+        }
+      ],
+      "takeaway": "The most frightened men produced **about 3.4× more sweat** than the least frightened."
+    },
+    {
+      "type": "big",
+      "label": "Finding #2",
+      "title": "Scarier sweat sends out more chemicals.",
+      "body_before": "A detector \"sniffed\" the air above the pads for volatile compounds, the airborne molecules behind scent.",
+      "value": "~4×",
+      "caption": "more volatiles from high-fear sweat than from low-fear sweat",
+      "body": "Fear sweat also gave off about twice as much as calm sweat. Small sample: this test used pads from just 3 donors."
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Fear may have a volume knob, not an on/off switch.",
+      "body": "Earlier research asked whether sweat carries fear at all. This study suggests it also carries **how much** fear.",
+      "box_label": "What scientists want to test next",
+      "box_text": "Can people who smell this sweat tell how scared the donor was? And which molecules carry the message?"
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you sniff anyone…",
+      "items": [
+        {
+          "bold": "Men only.",
+          "text": "All 36 participants were male, so results may differ for women."
+        },
+        {
+          "bold": "Tiny chemical sample.",
+          "text": "The volatile test used sweat from only 3 donors."
+        },
+        {
+          "bold": "No sniff test yet.",
+          "text": "Nobody checked whether other people can detect the difference."
+        },
+        {
+          "bold": "Molecules unknown.",
+          "text": "Which chemicals carry the signal is still unidentified."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Forget star ratings. Review horror movies in milligrams.",
+      "box_label": "Official armpit rating scale",
+      "rows": [
+        {
+          "left": "Mildly spooky",
+          "right": "47 mg"
+        },
+        {
+          "left": "Slept with the lights on",
+          "right": "77 mg"
+        },
+        {
+          "left": "Certified soaked",
+          "right": "160 mg"
+        }
+      ],
+      "kicker": "Your armpits can't lie. Your movie reviews can."
+    }
+  ],
+  "caption": "Your sweat keeps score when you're scared 😰\n\nIn a peer-reviewed 2020 study, 36 men watched 30 minutes of fear-inducing film clips on one visit and a calm nature documentary on another, with pads in their armpits. The most frightened group produced about 3.4× more sweat than the least frightened (160 mg vs 47 mg on average), and higher-fear sweat gave off about 4× more airborne compounds.\n\nThe fine print: men only, the chemical test used just 3 donors, and nobody has tested yet whether other people can smell the difference.\n\nSource: de Groot JHB, Kirk PA, Gottfried JA (2020). Encoding fear intensity in human sweat. Philosophical Transactions of the Royal Society B 375: 20190271. doi:10.1098/rstb.2019.0271",
+  "hashtags": [
+    "#science",
+    "#psychology",
+    "#research",
+    "#fear",
+    "#sciencefacts"
+  ]
+}

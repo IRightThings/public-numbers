@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "date": "2026-12-11",
+    "slug": "fear-intensity-sweat",
+    "theme": "lab_notebook",
+    "field": "psychology",
+    "study": "de Groot, Kirk & Gottfried (2020). Encoding fear intensity in human sweat. Phil. Trans. R. Soc. B 375: 20190271.",
+    "doi": "10.1098/rstb.2019.0271",
+    "peer_review_evidence": "Research article in Phil. Trans. R. Soc. B (Royal Society, peer-reviewed); PubMed PMID 32306883; accepted 13 Sep 2019",
+    "posted": true,
+    "note": "First post, published manually from chat at the owner's request; 8 slides, Facebook share off"
+  }
+]
