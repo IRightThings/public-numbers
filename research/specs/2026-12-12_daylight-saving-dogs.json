@@ -1,0 +1,143 @@
+{
+  "slug": "daylight-saving-dogs",
+  "date": "2026-12-12",
+  "theme": "auto",
+  "study": {
+    "title": "The impact of Daylight Saving Time on dog activity",
+    "authors": "Nagendran L, Li MF, Samson DR, Schroeder L",
+    "journal": "PLOS ONE",
+    "year": 2025,
+    "doi": "10.1371/journal.pone.0317028",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11778716/",
+    "peer_review_evidence": "Research article in PLOS ONE (peer-reviewed journal, academic editor named); indexed in PubMed (PMID 39879143) and PMC; received 23 Jul 2024, accepted 19 Dec 2024; no correction or retraction notice seen",
+    "citation": "Nagendran, Li, Samson & Schroeder (2025). The impact of Daylight Saving Time on dog activity. PLoS One 20(1): e0317028. doi:10.1371/journal.pone.0317028"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "ANIMAL BEHAVIOUR · 2025",
+      "title": "Do dogs notice when the clocks change?",
+      "body": "Scientists put activity trackers on dogs during the autumn \"fall back\". Sled dogs on a strict schedule felt it. Pet dogs mostly shrugged it off."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "54 dogs, wearing fitness trackers.",
+      "steps": [
+        "**25 sled dogs** at a reserve in Ontario, Canada, fed by handlers who arrive at 7:30 every morning.",
+        "**29 pet huskies and malamutes** in Ontario and Quebec. Their owners wore a matching tracker on the wrist.",
+        "The team compared **morning activity** before the clocks went back with the 3 days after."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "Sled dogs: breakfast is an hour late?!",
+      "body_before": "On clock-change Sunday, handlers still came at 7:30, which was 8:30 by the old clock. In the hour before they arrived, the dogs were:",
+      "value": "~3×",
+      "caption": "more active than their usual pre-change mornings",
+      "body": "By the next day, that pre-breakfast activity was **back to normal**. The authors say the sled dogs took one day to adjust."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "Sled dogs follow the handler, not the sun.",
+      "subtitle": "Sled dogs' average activity around sunrise (accelerometer counts)",
+      "bars": [
+        {
+          "label": "Before",
+          "value": 23844.95,
+          "display": "23,845"
+        },
+        {
+          "label": "Day 1 after",
+          "value": 7603.75,
+          "display": "7,604"
+        },
+        {
+          "label": "Day 3 after",
+          "value": 4207.29,
+          "display": "4,207"
+        }
+      ],
+      "takeaway": "Before the change, sunrise lined up with handler arrival. After it, sunrise came an hour earlier, and activity around it was **about 82% lower** by day 3."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Pet dogs: what clock change?",
+      "body": "Pet dogs' morning activity showed **no significant change**, whether measured around sunrise or around when their owners got up.",
+      "stats": [
+        {
+          "value": "56 min",
+          "caption": "earlier: owners' average wake-up on the Monday after (6:50 vs 7:46 am)."
+        },
+        {
+          "value": "0",
+          "caption": "significant shifts in the pet dogs' mornings across the 3 days measured."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Rigid routines make the time change bite.",
+      "body": "Dogs tied to a fixed human schedule noticed the shift; dogs in flexible homes barely did. The authors suggest **flexible routines and gradual changes** help.",
+      "box_label": "Open questions",
+      "box_text": "Do dogs that live together, like a sled-dog kennel, sync up their mornings? The authors flag that for future study."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you blame the clock…",
+      "items": [
+        {
+          "bold": "Small and specific.",
+          "text": "54 dogs, all from one sled-dog reserve or husky and malamute homes in eastern Canada."
+        },
+        {
+          "bold": "Fall back only.",
+          "text": "The spring change, when clocks jump forward, was not studied."
+        },
+        {
+          "bold": "Two different years.",
+          "text": "Sled dogs were tracked in 2020 and pet dogs in 2021, so the groups aren't a direct match."
+        },
+        {
+          "bold": "Home life varied.",
+          "text": "Pet dogs slept at varying distances from owners; other household members weren't considered."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Dogs don't do Daylight Saving Time. They do Breakfast Time.",
+      "box_label": "Canine clock settings",
+      "rows": [
+        {
+          "left": "Sunrise",
+          "right": "Optional"
+        },
+        {
+          "left": "Your alarm",
+          "right": "Ignored"
+        },
+        {
+          "left": "Breakfast 1 hour late",
+          "right": "3× the zoomies"
+        }
+      ],
+      "kicker": "Adjustment period: one day. Grudge: unknown."
+    }
+  ],
+  "caption": "Do dogs notice when the clocks go back? 🐕\n\nIn a peer-reviewed 2025 study, researchers put activity trackers on 25 sled dogs and 29 pet huskies and malamutes in Ontario and Quebec around the autumn time change. On clock-change Sunday, sled dogs, whose handlers still arrived at 7:30, were about 3× more active in the hour before breakfast, but were back to normal the next day. Pet dogs showed no significant change in their mornings, even though their owners woke an average of 56 minutes earlier on the Monday.\n\nThe fine print: a small sample of 54 dogs from eastern Canada, only the fall-back change was studied, and the two groups were tracked in different years.\n\nSource: Nagendran L, Li MF, Samson DR, Schroeder L (2025). The impact of Daylight Saving Time on dog activity. PLOS ONE 20(1): e0317028. doi:10.1371/journal.pone.0317028",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#dogs",
+    "#daylightsavingtime",
+    "#animalbehavior"
+  ]
+}

@@ -9,5 +9,16 @@
     "peer_review_evidence": "Research article in Phil. Trans. R. Soc. B (Royal Society, peer-reviewed); PubMed PMID 32306883; accepted 13 Sep 2019",
     "posted": true,
     "note": "First post, published manually from chat at the owner's request; 8 slides, Facebook share off"
+  },
+  {
+    "date": "2026-12-12",
+    "slug": "daylight-saving-dogs",
+    "theme": "midnight_neon",
+    "field": "animal behaviour",
+    "study": "Nagendran, Li, Samson & Schroeder (2025). The impact of Daylight Saving Time on dog activity. PLoS One 20(1): e0317028.",
+    "doi": "10.1371/journal.pone.0317028",
+    "peer_review_evidence": "Research article in PLOS ONE (peer-reviewed journal, academic editor named); indexed in PubMed (PMID 39879143) and PMC; received 23 Jul 2024, accepted 19 Dec 2024; no correction or retraction notice seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share off, AI label off; post https://www.instagram.com/et.al.science/p/Dg3mha_kWP-/ ; account switched back to public_numbers. EurekAlert listing fetch was blocked, study found via WebSearch, numbers from PMC full text."
   }
 ]
