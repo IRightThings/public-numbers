@@ -1,0 +1,150 @@
+{
+  "slug": "caffeine-morning-mood",
+  "date": "2026-12-13",
+  "theme": "auto",
+  "study": {
+    "title": "The association of caffeine consumption with positive affect but not with negative affect changes across the day",
+    "authors": "Hachenberger J, Li YM, Realo A, Lemola S",
+    "journal": "Scientific Reports",
+    "year": 2025,
+    "doi": "10.1038/s41598-025-14317-0",
+    "url": "https://doi.org/10.1038/s41598-025-14317-0",
+    "peer_review_evidence": "Original research Article in Scientific Reports (Nature Portfolio, peer-reviewed journal) vol 15, art. 28536; published 05 Aug 2025 (received 23 May 2024, accepted 30 Jul 2025 per article page); open access; ethics approval Bielefeld University; no correction or retraction notice seen",
+    "citation": "Hachenberger, Li, Realo & Lemola (2025). The association of caffeine consumption with positive affect but not with negative affect changes across the day. Sci. Rep. 15: 28536. doi:10.1038/s41598-025-14317-0"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "EVERYDAY SCIENCE · 2025",
+      "title": "Coffee's mood lift is a morning thing.",
+      "body": "Young adults rated their mood 7 times a day for weeks. After caffeine they felt better, and the link was strongest soon after waking up."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "236 young adults. 7 mood check-ins a day.",
+      "steps": [
+        "Two studies of German-speaking adults aged 18–29: **115 people for 14 days**, then **121 people for 28 days**.",
+        "Seven times a day, a phone survey asked: **any caffeinated drink in the last 90 minutes?**",
+        "They also rated feeling happy, content, enthusiastic, sad, upset and worried (0–100), plus tiredness and company."
+      ]
+    },
+    {
+      "type": "stats",
+      "label": "Finding #1",
+      "title": "Caffeine went with a brighter mood.",
+      "body": "Across **23,326 analysed check-ins**, people reported more positive feelings after caffeine. Drops in negative feelings were less consistent.",
+      "stats": [
+        {
+          "value": "2 of 2",
+          "caption": "studies: positive mood (happy, content, enthusiastic) rose after caffeine."
+        },
+        {
+          "value": "1 of 2",
+          "caption": "studies: sadness and upset dipped. Worry didn't change in either."
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "The lift was biggest right after waking.",
+      "subtitle": "Caffeine–positive mood link by hours since waking (Study 2, standardized effect, windows reported in the text)",
+      "bars": [
+        {
+          "label": "0–2.5 h",
+          "value": 0.34,
+          "display": "0.34"
+        },
+        {
+          "label": "2.5–5 h",
+          "value": 0.06,
+          "display": "0.06"
+        },
+        {
+          "label": "10–12.5 h",
+          "value": 0.12,
+          "display": "0.12"
+        }
+      ],
+      "takeaway": "In the bigger study, the link was **strongest in the first 2.5 hours** after waking and weaker in every later time window."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Tired? Bigger lift. With people? Smaller.",
+      "body": "What made no difference: how much caffeine people usually drink, their sleep quality, or anxiety and depression symptoms.",
+      "stats": [
+        {
+          "value": "Tired",
+          "caption": "More tired than usual? Positive mood rose more after caffeine (Study 2)."
+        },
+        {
+          "value": "Social",
+          "caption": "Around other people, the caffeine–mood link was weaker (Study 2)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Caffeine studied in real life, not a lab.",
+      "body": "Most caffeine research happens in controlled settings. This tracked **ordinary days**, and found timing and context shape the mood boost.",
+      "box_label": "What scientists want to test next",
+      "box_text": "The exact timing of each drink, whether it was the first of the day, withdrawal beforehand, and body-clock measures like heart rate."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you order a triple shot…",
+      "items": [
+        {
+          "bold": "Observational.",
+          "text": "Self-reported moods in daily life can show a link, not prove caffeine caused it."
+        },
+        {
+          "bold": "Young and mostly women.",
+          "text": "All were 18–29, and 202 of 236 participants were female."
+        },
+        {
+          "bold": "Morning effect in one study.",
+          "text": "The first study's morning result wasn't statistically significant."
+        },
+        {
+          "bold": "Not measured:",
+          "text": "withdrawal before drinking, the first cup vs later ones, or each person's chronotype."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Your coffee has a happy hour. It lasts 2.5 hours.",
+      "box_label": "Unofficial caffeine joy schedule",
+      "rows": [
+        {
+          "left": "0–2.5 h after waking",
+          "right": "Peak mug"
+        },
+        {
+          "left": "Later in the day",
+          "right": "Nice, less magic"
+        },
+        {
+          "left": "Surrounded by friends",
+          "right": "Friends doing the job"
+        }
+      ],
+      "kicker": "Wake up and smell the effect size."
+    }
+  ],
+  "caption": "Your morning coffee might be doing more than waking you up ☕\n\nIn a peer-reviewed 2025 paper with two studies, 236 young adults (ages 18–29) answered 7 short phone surveys a day for 2 to 4 weeks. When they'd had a caffeinated drink in the previous 90 minutes, they reported feeling more happy, content and enthusiastic. In the larger study, that link was strongest in the first 2.5 hours after waking and was bigger when people were more tired than usual, but weaker when they were around others.\n\nThe fine print: this is observational and self-reported, so it shows a link, not proof that caffeine caused it. Participants were young and mostly women, the morning effect was clear in only one of the two studies, and withdrawal and first-vs-later cups weren't measured.\n\nSource: Hachenberger J, Li YM, Realo A, Lemola S (2025). The association of caffeine consumption with positive affect but not with negative affect changes across the day. Scientific Reports 15: 28536. doi:10.1038/s41598-025-14317-0",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#coffee",
+    "#caffeine",
+    "#psychology"
+  ]
+}
