@@ -109,5 +109,14 @@
     "headlines": [],
     "posted": false,
     "note": "Not posted (scheduled run, 8:33pm ET): the web fetch of the fixed FR API list URL returned only a stored copy dated 2026-10-26, with no 2026-12-11 documents, so none of today's documents could be verified. Building a date-filtered URL or fetching another way is not allowed, so the run stopped before Chrome."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "fr-2026-12-14-unposted",
+    "format": "carousel",
+    "documents": [],
+    "headlines": [],
+    "posted": false,
+    "note": "Not posted (scheduled run, 1:08pm ET): the web fetch of the fixed FR API list URL failed with PROVENANCE_REQUIRED (the fetch permission prompt for that URL was not answered in time). Per the routine, no workaround was attempted; the run stopped before Chrome."
   }
 ]
