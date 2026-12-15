@@ -10,7 +10,7 @@ Files (this repository):
 
 ## 1. Get today's documents
 - Today's date: run `date` (US Eastern). The Register publishes weekdays only; if there is no issue today (federal holiday), send a push notification "No Federal Register today" and stop.
-- **Only fetch URLs exactly as written here or as returned by an API response.** Never build a URL by editing one (e.g. filling in a date or document number): the fetch tool then asks for a human approval that an unattended run can't get, and the run fails (this happened Dec 10, 2026).
+- **Only fetch URLs exactly as written here or as linked on a page you read.** Never build a URL by editing one (e.g. filling in a date or document number): the fetch tool then asks for a human approval that an unattended run can't get, and the run fails (this happened Dec 10, 2026).
 - **Read the Federal Register in Claude in Chrome, not with WebFetch.** (Changed Dec 15, 2026: in unattended runs WebFetch either needed an approval nobody could give or served a stale October copy, so Dec 10, 11 and 14 failed. Chrome on the owner's laptop loads the live data with no prompt; tested Dec 15.) Load the chrome-browser skill, open one new tab, and use it for both steps below, then for posting.
 - Use the federalregister.gov website, not the API. List the documents: navigate that tab to exactly this URL (the latest issue's table of contents) and read it with `get_page_text` (pass a large `max_chars`, e.g. 60000):
   `https://www.federalregister.gov/documents/current`
@@ -37,7 +37,7 @@ This page describes what government documents say and do. It never takes a side.
 
 ## 4. Accuracy
 - Every fact on screen and in the caption (what it does, who it applies to, effective dates, comment deadlines, hearing dates, names) must come from the Federal Register list or document page you read this run. Dates exactly as the document states them.
-- Label the type correctly from the API `type`/`action` (Final rule, Proposed rule, Notice, Final order, Presidential document).
+- Label the type correctly from the document page's type and ACTION (Final rule, Proposed rule, Notice, Final order, Presidential document).
 - If you can't confirm a detail, leave it out. If a document's details can't be fetched, pick a different one.
 
 ## 5. Write the spec
@@ -51,7 +51,7 @@ Copy `register/example_spec.json`: same `theme`, mood `hopeful`, scenes hook →
 ## 6. Render and check
 1. Save as `out/spec.json`; `python3 register/slides.py out/spec.json out` → `out/slide_1.png` … `slide_5.png` and `out/caption.txt`.
 2. Read every slide and fix overflow, clipped or overlapping text. Design: light cream "paper" slides with one color per document type (see slides.py); don't switch back to dark backgrounds.
-3. Verification pass: re-check every date, name and claim against the fetched API data.
+3. Verification pass: re-check every date, name and claim against the Federal Register pages you read.
 
 ## 7. Post (Claude in Chrome on the owner's laptop)
 Same steps as Public Numbers, but as **register_daily**:
