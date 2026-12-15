@@ -42,5 +42,16 @@
     "peer_review_evidence": "Research article in Frontiers in Psychology 16:1544475 (published 1 Jul 2025); received 12 Dec 2024, accepted 28 Apr 2025; handling editor Miriam Garrido-Miguel, reviewers Cecilia Forcato and María Fernanda Zerón-Rugerio named on the article; indexed in PubMed (PMID 40667395) and PMC (PMC12259596); ethics approval MacEwan University 102049. A correction note states minor changes that do not affect scientific content; no retraction or expression of concern.",
     "posted": true,
     "note": "Posted 8-slide carousel to @et.al.science via Claude in Chrome; Facebook share OFF, AI label OFF; switched back to public_numbers. EurekAlert listing fetch was blocked (permission), study found via WebSearch; paper read on PMC."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "bumblebees-play-balls",
+    "theme": "blueprint",
+    "field": "animal behaviour / insects",
+    "study": "Galpayage Dona et al. (2022). Do bumble bees play? Anim. Behav. 194: 239–251. doi:10.1016/j.anbehav.2022.08.013",
+    "doi": "10.1016/j.anbehav.2022.08.013",
+    "peer_review_evidence": "Research article in Animal Behaviour (Elsevier, peer-reviewed journal) 194: 239-251; received 17 Mar 2022, initial acceptance 23 May 2022, final acceptance 30 Jun 2022 (MS 22-00146); EurekAlert release 969147 labeled 'Peer-Reviewed Publication'; no retraction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/Dg-ucxLFp0C/ ; account switched back to public_numbers. EurekAlert listing fetch blocked (permission not answered); study found via WebSearch; numbers from the published paper PDF on the Chittka lab site (only verbatim-read sections used)."
   }
 ]

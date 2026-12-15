@@ -1,0 +1,142 @@
+{
+  "slug": "bumblebees-play-balls",
+  "date": "2026-12-15",
+  "theme": "auto",
+  "study": {
+    "title": "Do bumble bees play?",
+    "authors": "Galpayage Dona HS, Solvi C, Kowalewska A, Mäkelä K, MaBouDi H, Chittka L",
+    "journal": "Animal Behaviour",
+    "year": 2022,
+    "doi": "10.1016/j.anbehav.2022.08.013",
+    "url": "https://chittkalab.sbcs.qmul.ac.uk/2022/Galpayage%20Dona%20H.S.%20Do%20Bumblebees%20Play.pdf",
+    "peer_review_evidence": "Research article in Animal Behaviour (Elsevier, peer-reviewed journal) 194: 239-251; received 17 Mar 2022, initial acceptance 23 May 2022, final acceptance 30 Jun 2022 (MS 22-00146); EurekAlert release 969147 labeled 'Peer-Reviewed Publication'; no retraction or expression of concern seen",
+    "citation": "Galpayage Dona et al. (2022). Do bumble bees play? Anim. Behav. 194: 239–251. doi:10.1016/j.anbehav.2022.08.013"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "ANIMAL BEHAVIOUR · 2022",
+      "title": "Bumblebees roll tiny balls. For fun.",
+      "body": "With free food on offer and nothing to win, bees kept pushing little wooden balls around. The scientists say it **meets the criteria for animal play**."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "45 bees, 18 balls, one tiny playground.",
+      "steps": [
+        "Tagged bumblebees walked from their hive into an arena with a **clear path to sugar water and pollen**.",
+        "One side had 15 mm wooden balls that could roll; the other had balls **glued in place**.",
+        "Researchers watched **3 hours a day for 18 days** and counted every push."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "Nobody paid them to do it.",
+      "body_before": "Rolling a ball earned no food, no mates, no reward of any kind. The bees did it anyway.",
+      "value": "910",
+      "caption": "ball rolls recorded from 45 bees",
+      "body": "One bee rolled a ball **117 times** over the experiment. Some rolls lasted half a minute and travelled up to 60 cm."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "Young bees played the most.",
+      "subtitle": "Share of bees that rolled balls, in a second test with 46 bees",
+      "bars": [
+        {
+          "label": "Young (3 days old)",
+          "value": 84.6,
+          "display": "11 of 13"
+        },
+        {
+          "label": "Older (10+ days)",
+          "value": 42.4,
+          "display": "14 of 33"
+        }
+      ],
+      "takeaway": "Young bees also rolled more: about **11 rolls each** on average vs about 4. Most known play in mammals and birds is by youngsters, too."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "They seemed to enjoy it.",
+      "body": "In a third test, 42 bees learned that one coloured room had balls. Later, with **no balls anywhere**, they preferred the room that used to have them.",
+      "stats": [
+        {
+          "value": "~1.5×",
+          "caption": "more visits to the rolling-ball area than the glued-ball area, once bees had rolled one"
+        },
+        {
+          "value": "~2.7×",
+          "caption": "farther: males rolled balls about 106 mm on average, females about 40 mm"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Play isn't just for big brains.",
+      "body": "Most clear examples of play come from mammals and birds. The authors say this adds support for **positive emotion-like states** in insects.",
+      "box_label": "Still unknown",
+      "box_text": "Do wild bumblebees play too? This study only watched bees in a lab arena, and what motivates them is still an open question."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you buy your bees a ball pit…",
+      "items": [
+        {
+          "bold": "Lab bees only.",
+          "text": "Commercial colonies, and the main test used bees from a single colony."
+        },
+        {
+          "bold": "Small groups.",
+          "text": "Three tests with 45, 46 and 42 bees; the room test used females only."
+        },
+        {
+          "bold": "\"Play\" is inferred.",
+          "text": "Bees can't tell us they're having fun; it's judged from behaviour criteria."
+        },
+        {
+          "bold": "Wild bees untested.",
+          "text": "This study didn't look at whether bees roll objects outside the lab."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Introducing the official Bee Ball League.",
+      "box_label": "Season stats",
+      "rows": [
+        {
+          "left": "Games played",
+          "right": "18 days"
+        },
+        {
+          "left": "Total rolls",
+          "right": "910"
+        },
+        {
+          "left": "MVP",
+          "right": "117 rolls"
+        },
+        {
+          "left": "Prize money",
+          "right": "0 (they don't care)"
+        }
+      ],
+      "kicker": "Rookies dominate. Veterans just want snacks."
+    }
+  ],
+  "caption": "Bumblebees play with balls, apparently just for fun 🐝\n\nIn a peer-reviewed 2022 study, 45 tagged bumblebees had a clear path to free food, but many detoured to push tiny wooden balls around: 910 rolls in total, one bee hitting 117. Young bees played most (11 of 13 three-day-olds vs 14 of 33 older bees), and bees later preferred a coloured room where balls used to be, hinting the activity felt rewarding.\n\nThe fine print: lab bees from commercial colonies, small groups (42–46 bees per test), and \"play\" is inferred from behaviour; wild bees weren't studied.\n\nSource: Galpayage Dona HS, Solvi C, Kowalewska A, Mäkelä K, MaBouDi H, Chittka L (2022). Do bumble bees play? Animal Behaviour 194: 239–251. doi:10.1016/j.anbehav.2022.08.013",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#bumblebees",
+    "#animalbehavior",
+    "#insects"
+  ]
+}
