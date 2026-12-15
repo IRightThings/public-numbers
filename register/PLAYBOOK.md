@@ -11,11 +11,12 @@ Files (this repository):
 ## 1. Get today's documents
 - Today's date: run `date` (US Eastern). The Register publishes weekdays only; if there is no issue today (federal holiday), send a push notification "No Federal Register today" and stop.
 - **Only fetch URLs exactly as written here or as returned by an API response.** Never build a URL by editing one (e.g. filling in a date or document number): the fetch tool then asks for a human approval that an unattended run can't get, and the run fails (this happened Dec 10, 2026).
-- List the newest documents with the Federal Register API (no key needed), using WebFetch on exactly this URL:
+- **Read the Federal Register in Claude in Chrome, not with WebFetch.** (Changed Dec 15, 2026: in unattended runs WebFetch either needed an approval nobody could give or served a stale October copy, so Dec 10, 11 and 14 failed. Chrome on the owner's laptop loads the live data with no prompt; tested Dec 15.) Load the chrome-browser skill, open one new tab, and use it for both steps below, then for posting.
+- List the newest documents: navigate that tab to exactly this URL and read it with `get_page_text` (it is raw JSON; pass a large `max_chars`, e.g. 200000):
   `https://www.federalregister.gov/api/v1/documents.json?order=newest&per_page=100`
-  Eligible documents: `publication_date` within the past 14 days (today counts), **or** older but with a public comment period still open (`comments_close_on`, from the document's own json_url data, is today or later). Prefer the newest. The fetch tool sometimes serves an older stored copy; that's fine as long as the documents qualify. For an older document chosen for its open comment period, make the comment deadline its key date. If nothing qualifies, stop: log unposted and notify the owner. If you need more, fetch the `next_page_url` from that response, exactly as given.
-  Federal Register article pages (federalregister.gov/documents/...) block automated readers; use the API.
-- For each candidate, fetch its details from the `json_url` given for it in the list response, exactly as given. If the list has no `json_url` (true on Dec 10, 2026), fetch the document's `pdf_url` (govinfo.gov) exactly as given instead, and take the ACTION, SUMMARY, DATES and figures from the PDF text.
+  Eligible documents: `publication_date` within the past 14 days (today counts), **or** older but with a public comment period still open (the comment deadline on the document's page is today or later). Prefer the newest. For an older document chosen for its open comment period, make the comment deadline its key date. If nothing qualifies, stop: log unposted and notify the owner. If you need more, navigate to the `next_page_url` from that response, exactly as given.
+- For each candidate, navigate the tab to its `html_url` (federalregister.gov/documents/...) exactly as given in the list, and read it with `get_page_text`. Take the type, ACTION, SUMMARY, DATES, comment deadline, document number and FR citation (e.g. "91 FR 82720") from that page text. If the list gives a `json_url`, that works too. Don't use the `pdf_url`: Chrome's PDF viewer returns no text.
+- If Chrome can't be reached or the Federal Register pages don't load (error page, access denied, blank after a second look), log unposted, notify the owner, and stop. Don't fall back to WebFetch.
 
 ## 2. Pick 3
 Choose documents a general audience would care about and can understand: money, travel, food, health, consumer products, tech/AI, safety, environment, work, housing, public lands, space, unusual or surprising items.
@@ -34,7 +35,7 @@ This page describes what government documents say and do. It never takes a side.
 - Over a week, cover a spread of agencies rather than repeatedly the same contested area.
 
 ## 4. Accuracy
-- Every fact on screen and in the caption (what it does, who it applies to, effective dates, comment deadlines, hearing dates, names) must come from the document's API data you fetched this run. Dates exactly as the document states them.
+- Every fact on screen and in the caption (what it does, who it applies to, effective dates, comment deadlines, hearing dates, names) must come from the Federal Register list or document page you read this run. Dates exactly as the document states them.
 - Label the type correctly from the API `type`/`action` (Final rule, Proposed rule, Notice, Final order, Presidential document).
 - If you can't confirm a detail, leave it out. If a document's details can't be fetched, pick a different one.
 
