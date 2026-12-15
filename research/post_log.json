@@ -31,5 +31,16 @@
     "peer_review_evidence": "Original research Article in Scientific Reports (Nature Portfolio, peer-reviewed journal) vol 15, art. 28536; published 05 Aug 2025 (received 23 May 2024, accepted 30 Jul 2025 per article page); open access; ethics approval Bielefeld University; no correction or retraction notice seen",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share off, AI label off; post https://www.instagram.com/et.al.science/p/Dg6K3m0EYZz/ ; account switched back to public_numbers. EurekAlert listing blocked (robots); study found via WebSearch, numbers from the Nature article page. Space-food aroma study skipped (Wiley paper page unreadable)."
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "food-dreams-rarebit",
+    "theme": "pop_poster",
+    "field": "sleep / dreams & food",
+    "study": "Nielsen, Radke, Picard-Deland & Powell (2025). More dreams of the rarebit fiend: food sensitivity and dietary correlates of sleep and dreaming. Front. Psychol. 16: 1544475. doi:10.3389/fpsyg.2025.1544475",
+    "doi": "10.3389/fpsyg.2025.1544475",
+    "peer_review_evidence": "Research article in Frontiers in Psychology 16:1544475 (published 1 Jul 2025); received 12 Dec 2024, accepted 28 Apr 2025; handling editor Miriam Garrido-Miguel, reviewers Cecilia Forcato and María Fernanda Zerón-Rugerio named on the article; indexed in PubMed (PMID 40667395) and PMC (PMC12259596); ethics approval MacEwan University 102049. A correction note states minor changes that do not affect scientific content; no retraction or expression of concern.",
+    "posted": true,
+    "note": "Posted 8-slide carousel to @et.al.science via Claude in Chrome; Facebook share OFF, AI label OFF; switched back to public_numbers. EurekAlert listing fetch was blocked (permission), study found via WebSearch; paper read on PMC."
   }
 ]

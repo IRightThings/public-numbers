@@ -1,0 +1,155 @@
+{
+  "slug": "food-dreams-rarebit",
+  "date": "2026-12-14",
+  "theme": "auto",
+  "study": {
+    "title": "More dreams of the rarebit fiend: food sensitivity and dietary correlates of sleep and dreaming",
+    "authors": "Nielsen T, Radke J, Picard-Deland C, Powell RA",
+    "journal": "Frontiers in Psychology",
+    "year": 2025,
+    "doi": "10.3389/fpsyg.2025.1544475",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12259596/",
+    "peer_review_evidence": "Research article in Frontiers in Psychology 16:1544475 (published 1 Jul 2025); received 12 Dec 2024, accepted 28 Apr 2025; handling editor Miriam Garrido-Miguel, reviewers Cecilia Forcato and María Fernanda Zerón-Rugerio named on the article; indexed in PubMed (PMID 40667395) and PMC (PMC12259596); ethics approval MacEwan University 102049. A correction note states minor changes that do not affect scientific content; no retraction or expression of concern.",
+    "citation": "Nielsen, Radke, Picard-Deland & Powell (2025). More dreams of the rarebit fiend: food sensitivity and dietary correlates of sleep and dreaming. Front. Psychol. 16: 1544475. doi:10.3389/fpsyg.2025.1544475"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "SLEEP SCIENCE · 2025",
+      "title": "Can cheese give you nightmares?",
+      "body": "1,082 students were asked if food changes their sleep and dreams. Sweets got most of the blame, but the real link pointed to **upset stomachs**."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "1,082 students. One big food-and-dreams survey.",
+      "steps": [
+        "Psychology students at a Canadian university filled in an **online survey** (Jan–Apr 2023). Average age: 20.",
+        "They said whether any foods, or eating late, changed their sleep or dreams, and **which foods** they blamed.",
+        "They also reported nightmares, sleep quality, food intolerances and allergies, gut symptoms and eating habits."
+      ]
+    },
+    {
+      "type": "stats",
+      "label": "Finding #1",
+      "title": "Food blamed for bad sleep, rarely for dreams.",
+      "body": "In an earlier 2015 survey of 396 people, **17.8%** said food affected their dreams. This time it was under a third of that.",
+      "stats": [
+        {
+          "value": "40.2%",
+          "caption": "said particular foods or eating late changed how they slept."
+        },
+        {
+          "value": "5.5%",
+          "caption": "said food or late eating changed their dreams (59 of 1,076)."
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "The usual suspects for disturbing dreams",
+      "subtitle": "Foods blamed for disturbing dreams (share of 32 mentions, from people who said food affects dreams)",
+      "bars": [
+        {
+          "label": "Desserts/sweets",
+          "value": 31,
+          "display": "31%"
+        },
+        {
+          "label": "Dairy",
+          "value": 22,
+          "display": "22%"
+        },
+        {
+          "label": "Meat",
+          "value": 16,
+          "display": "16%"
+        },
+        {
+          "label": "Spicy food",
+          "value": 13,
+          "display": "13%"
+        }
+      ],
+      "takeaway": "When people blamed food for **worse sleep** in general, the top picks were also sweets, then spicy food and dairy."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Worse nightmares went with tummy trouble.",
+      "body": "Students with a **food allergy** also had more severe nightmares, and that link held up after accounting for gut symptoms.",
+      "stats": [
+        {
+          "value": "Lactose",
+          "caption": "Lactose-intolerant students had worse nightmares, a link largely explained by gut symptoms."
+        },
+        {
+          "value": "Late eats",
+          "caption": "Eating more in the evening went with more severe nightmares and poorer sleep."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "An old food myth may have a real root.",
+      "body": "The authors suggest dairy's bad-dream reputation may come from **lactose intolerance and the gut distress** that comes with it.",
+      "box_label": "What scientists want to test next",
+      "box_text": "Experiments that actually change what people eat, and whether diet changes could help people with disturbed dreams."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you blame the cheese board…",
+      "items": [
+        {
+          "bold": "Correlational.",
+          "text": "A one-time survey can't show whether food changes dreams, dreams change eating, or something else drives both."
+        },
+        {
+          "bold": "One kind of student.",
+          "text": "First-year psychology students at one Canadian university; 721 of 1,082 were women."
+        },
+        {
+          "bold": "Self-reported.",
+          "text": "Food effects were what people believed, not tested; the food-blame chart rests on just 59 people."
+        },
+        {
+          "bold": "Not measured:",
+          "text": "cultural beliefs about food and dreams, or traits like alexithymia that might link gut and nightmares."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "The cheese has been framed. Probably.",
+      "box_label": "Bedtime snack line-up",
+      "rows": [
+        {
+          "left": "Desserts/sweets",
+          "right": "Most wanted"
+        },
+        {
+          "left": "Dairy",
+          "right": "Ask your gut first"
+        },
+        {
+          "left": "Fruit and herbal tea",
+          "right": "Sleep's good cops"
+        }
+      ],
+      "kicker": "Case status: cheese released, pending experiments."
+    }
+  ],
+  "caption": "Ever blamed a late-night cheese snack for a weird dream? 🧀\n\nIn a peer-reviewed 2025 survey of 1,082 university students, 40.2% said certain foods or eating late changed their sleep, but only 5.5% said food changed their dreams. Desserts and sweets were blamed most, then dairy. Students with lactose intolerance reported more severe nightmares, a link largely explained by gut symptoms, and eating more in the evening also went with worse nightmares and poorer sleep. The authors suggest dairy's bad-dream reputation may come from lactose intolerance.\n\nThe fine print: this is a one-time, self-reported survey of first-year psychology students at one Canadian university (mostly women), so it shows links, not cause and effect. The food-blame figures come from only 59 people, and the authors call for experiments that actually change what people eat.\n\nSource: Nielsen T, Radke J, Picard-Deland C, Powell RA (2025). More dreams of the rarebit fiend: food sensitivity and dietary correlates of sleep and dreaming. Frontiers in Psychology 16: 1544475. doi:10.3389/fpsyg.2025.1544475",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#dreams",
+    "#sleep",
+    "#nightmares"
+  ]
+}
