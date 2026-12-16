@@ -1,0 +1,134 @@
+{
+  "slug": "shoelace-knot-failure",
+  "date": "2026-12-16",
+  "theme": "auto",
+  "study": {
+    "title": "The roles of impact and inertia in the failure of a shoelace knot",
+    "authors": "Daily-Diamond CA, Gregg CE, O'Reilly OM",
+    "journal": "Proceedings of the Royal Society A",
+    "year": 2017,
+    "doi": "10.1098/rspa.2016.0770",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415684/",
+    "peer_review_evidence": "Research article in Proc. R. Soc. A (peer-reviewed Royal Society journal) 473(2200): 20160770; received 13 Oct 2016, accepted 13 Mar 2017; indexed in PubMed (PMID 28484324) and PMC (PMC5415684); CC BY 4.0; no retraction, correction or expression of concern seen",
+    "citation": "Daily-Diamond, Gregg & O'Reilly (2017). The roles of impact and inertia in the failure of a shoelace knot. Proc. R. Soc. A 473: 20160770. doi:10.1098/rspa.2016.0770"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "PHYSICS · 2017",
+      "title": "Why your shoelaces untie themselves.",
+      "body": "Berkeley engineers filmed laces at 900 frames per second. The verdict: each step **stomps the knot loose**, and the swinging lace ends pull it apart."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "A treadmill, a fast camera and a pendulum.",
+      "steps": [
+        "A volunteer ran on a treadmill while a **high-speed camera** filmed her laces at 900 frames per second.",
+        "A sensor under the knot showed each walking step jolts it with roughly **6–8 g** of acceleration.",
+        "A **swinging pendulum** then hit tied laces again and again at about 7 g, with small weights on the lace ends."
+      ]
+    },
+    {
+      "type": "text",
+      "label": "Finding #1",
+      "title": "It takes a stomp AND a swing.",
+      "body": "In early tests, swinging the leg back and forth didn't untie the knot. Stomping the foot the same number of times didn't either. It took **both**, as in walking or running."
+    },
+    {
+      "type": "big",
+      "label": "Finding #2",
+      "title": "Slowly, then all at once.",
+      "body_before": "Each impact loosens the knot a tiny bit. Then slipping turns into runaway untying.",
+      "value": "1–2",
+      "caption": "strides from the start of failure to a fully undone knot",
+      "body": "That's why it seems to happen **without warning**."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Heavier lace ends, more failures.",
+      "body": "In rear-impact pendulum tests, the team added small weights to the free lace ends. More swinging mass meant **faster untying**.",
+      "stats": [
+        {
+          "value": "0%",
+          "caption": "of strong knots came fully undone with 0, 1 or 2 grams added"
+        },
+        {
+          "value": "53%",
+          "caption": "came undone with 3 grams added: 8 of 15 tests"
+        }
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #4",
+      "title": "Your knot style matters.",
+      "body_before": "The \"weak\" (granny) knot looks almost like the strong one, but it twists as you tighten it.",
+      "value": "100%",
+      "caption": "of weak knots came undone in the 3-gram test, vs 53% of strong knots",
+      "body": "Weak knots also slipped much faster. The authors **suspect the twist** but haven't proven it."
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "A knot can look fine until it suddenly isn't.",
+      "body": "Loosening builds quietly, then the knot gives way in seconds. The authors hope the results challenge **computer models of knots**.",
+      "box_label": "Still unanswered",
+      "box_text": "Do lace material and surface finish matter? And exactly why is the weak knot weaker?"
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you blame your laces…",
+      "items": [
+        {
+          "bold": "Mostly a machine.",
+          "text": "The main tests used a pendulum rig, not real feet."
+        },
+        {
+          "bold": "Few people filmed.",
+          "text": "Treadmill and walking tests each describe a single volunteer."
+        },
+        {
+          "bold": "One kind of lace.",
+          "text": "All tests used the same 2 mm dress laces; material and finish weren't tested."
+        },
+        {
+          "bold": "Not fully explained.",
+          "text": "Why the weak knot fails more, and how impact direction matters, need more work."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "It's not you. It's physics.",
+      "box_label": "Lab-tested lace report card",
+      "rows": [
+        {
+          "left": "Granny knot",
+          "right": "100% undone"
+        },
+        {
+          "left": "Strong knot",
+          "right": "53% undone"
+        },
+        {
+          "left": "Just swinging your leg",
+          "right": "Didn't untie"
+        }
+      ],
+      "kicker": "Retie it the right way. Every step you take is a tiny attack."
+    }
+  ],
+  "caption": "Ever wonder why your shoelaces come undone out of nowhere? 👟\n\nIn a peer-reviewed 2017 study, UC Berkeley engineers filmed a runner's laces at 900 frames per second and hammered tied laces with a pendulum. Each walking step jolts the knot with roughly 6–8 g, which loosens it, while the swinging lace ends pull on it. Neither stomping nor swinging alone untied the knot, but together they did, and once it starts slipping it comes fully undone within one to two strides. In the toughest test (3 grams added to the lace ends), 53% of strong knots failed versus 100% of weak 'granny' knots.\n\nThe fine print: most tests used a pendulum rig rather than real feet, only one type of lace was tested, and the reason the granny knot is weaker is still unproven.\n\nSource: Daily-Diamond CA, Gregg CE, O'Reilly OM (2017). The roles of impact and inertia in the failure of a shoelace knot. Proceedings of the Royal Society A 473: 20160770. doi:10.1098/rspa.2016.0770",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#physics",
+    "#shoelaces",
+    "#engineering"
+  ]
+}

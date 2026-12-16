@@ -53,5 +53,16 @@
     "peer_review_evidence": "Research article in Animal Behaviour (Elsevier, peer-reviewed journal) 194: 239-251; received 17 Mar 2022, initial acceptance 23 May 2022, final acceptance 30 Jun 2022 (MS 22-00146); EurekAlert release 969147 labeled 'Peer-Reviewed Publication'; no retraction or expression of concern seen",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/Dg-ucxLFp0C/ ; account switched back to public_numbers. EurekAlert listing fetch blocked (permission not answered); study found via WebSearch; numbers from the published paper PDF on the Chittka lab site (only verbatim-read sections used)."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "shoelace-knot-failure",
+    "theme": "sage_calm",
+    "field": "physics / engineering",
+    "study": "Daily-Diamond, Gregg & O'Reilly (2017). The roles of impact and inertia in the failure of a shoelace knot. Proc. R. Soc. A 473: 20160770. doi:10.1098/rspa.2016.0770",
+    "doi": "10.1098/rspa.2016.0770",
+    "peer_review_evidence": "Research article in Proc. R. Soc. A (peer-reviewed Royal Society journal) 473(2200): 20160770; received 13 Oct 2016, accepted 13 Mar 2017; indexed in PubMed (PMID 28484324) and PMC (PMC5415684); CC BY 4.0; no retraction, correction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 9 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhBTTnJFuUq/ ; account switched back to public_numbers. EurekAlert listing fetch blocked (permission not answered); study found via WebSearch; numbers from PMC full text and the eScholarship author PDF."
   }
 ]
