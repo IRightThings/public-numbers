@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "date": "2026-12-17",
+    "id": "01-welcome",
+    "topic": "launch: welcome post",
+    "agency": "n/a (launch post)",
+    "source_url": "",
+    "theme": "peach",
+    "slides": 5,
+    "posted": false,
+    "note": "Not posted: Claude in Chrome was not available in this cloud run (no access to the owner's computer). Slides rendered fine. Launch post 01 stays first in the queue."
+  }
+]
