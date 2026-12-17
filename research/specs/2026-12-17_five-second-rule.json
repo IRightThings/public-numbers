@@ -1,0 +1,161 @@
+{
+  "slug": "five-second-rule",
+  "date": "2026-12-17",
+  "theme": "auto",
+  "study": {
+    "title": "Longer Contact Times Increase Cross-Contamination of Enterobacter aerogenes from Surfaces to Food",
+    "authors": "Miranda RC, Schaffner DW",
+    "journal": "Applied and Environmental Microbiology",
+    "year": 2016,
+    "doi": "10.1128/AEM.01838-16",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5066366",
+    "peer_review_evidence": "Research article in Applied and Environmental Microbiology (American Society for Microbiology, peer-reviewed journal) 82(21): 6490-6496; received 16 Jun 2016, accepted 16 Aug 2016, handling editor C. A. Elkins named; indexed in PubMed (PMID 27590818) and PMC (PMC5066366); no retraction, correction or expression of concern seen",
+    "citation": "Miranda & Schaffner (2016). Longer contact times increase cross-contamination of Enterobacter aerogenes from surfaces to food. Appl. Environ. Microbiol. 82: 6490–6496. doi:10.1128/AEM.01838-16"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "FOOD SAFETY · 2016",
+      "title": "The five-second rule is too generous.",
+      "body": "Scientists dropped food on germy surfaces 2,560 times. Bacteria jumped aboard in **under one second**, and what you drop matters as much as how fast you grab it."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "4 foods. 4 floors. 4 timers.",
+      "steps": [
+        "Steel, tile, wood and carpet were coated with a **harmless lab bacterium** and left to dry for 5 hours.",
+        "Watermelon, bread, buttered bread and gummy candy were **dropped from 12.5 cm** and left for under 1, 5, 30 or 300 seconds.",
+        "Every combination was repeated 20 times: **2,560 measurements** of how many bacteria moved onto the food."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "Germs don't wait five seconds.",
+      "body_before": "Even the fastest pick-up in the study, under one second, was enough for bacteria to move onto food.",
+      "value": "<1 s",
+      "caption": "is all some bacteria needed to transfer",
+      "body": "Longer contact did mean **more transfer** overall. The authors say this disproves the five-second rule."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "Watermelon is the worst thing to drop.",
+      "subtitle": "Highest share of surface bacteria picked up, by food",
+      "bars": [
+        {
+          "label": "Watermelon",
+          "value": 97,
+          "display": "~97%"
+        },
+        {
+          "label": "Bread",
+          "value": 94,
+          "display": "~94%"
+        },
+        {
+          "label": "Bread + butter",
+          "value": 82,
+          "display": "~82%"
+        },
+        {
+          "label": "Gummy candy",
+          "value": 62,
+          "display": "~62%"
+        }
+      ],
+      "takeaway": "Juicy **watermelon picked up the most**, at every contact time. Dry gummy candy picked up the least."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #3",
+      "title": "Surprise: carpet transferred the least.",
+      "subtitle": "Bread, highest transfer seen on each surface",
+      "bars": [
+        {
+          "label": "Wood",
+          "value": 94,
+          "display": "~94%"
+        },
+        {
+          "label": "Steel",
+          "value": 93,
+          "display": "~93%"
+        },
+        {
+          "label": "Tile",
+          "value": 92,
+          "display": "~92%"
+        },
+        {
+          "label": "Carpet",
+          "value": 4,
+          "display": "~4%"
+        }
+      ],
+      "takeaway": "Across most foods, **carpet passed on far fewer bacteria** than tile, steel or wood."
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "It's not just the seconds. It's the snack.",
+      "body": "Time counts, but the authors found the **type of food and surface** matter as much or more. Moisture helps bacteria hitch a ride.",
+      "box_label": "Still open",
+      "box_text": "How do pressure, real-world germs and messier floors change the picture? This study didn't test them."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you lick the floor…",
+      "items": [
+        {
+          "bold": "One harmless bacterium.",
+          "text": "Real germs, like those behind food poisoning, may behave differently."
+        },
+        {
+          "bold": "Lab floors.",
+          "text": "Small surface squares coated with lots of bacteria, not real kitchens."
+        },
+        {
+          "bold": "Pressure not tested.",
+          "text": "How hard food lands or is pressed down was not a variable."
+        },
+        {
+          "bold": "Only 4 foods.",
+          "text": "Results varied a lot by food, so other snacks may differ."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "The five-second rule, updated by science.",
+      "box_label": "Revised dropped-snack guide",
+      "rows": [
+        {
+          "left": "Watermelon, any floor",
+          "right": "0 seconds"
+        },
+        {
+          "left": "Buttered bread",
+          "right": "Still 0 seconds"
+        },
+        {
+          "left": "Gummy candy on carpet",
+          "right": "Least bad. Still bad."
+        }
+      ],
+      "kicker": "Germs are faster than you. Accept it."
+    }
+  ],
+  "caption": "Sorry, the five-second rule is officially too slow 🍉\n\nIn a peer-reviewed 2016 study, Rutgers researchers dropped watermelon, bread, buttered bread and gummy candy onto steel, tile, wood and carpet coated with a harmless bacterium, 2,560 times in total. Some bacteria moved onto food in under one second, and longer contact meant more transfer. But food and surface mattered as much or more: watermelon picked up the most (up to ~97% of the surface bacteria), gummy candy the least, and carpet passed on far fewer bacteria than tile, steel or wood.\n\nThe fine print: one harmless lab bacterium, small lab surfaces rather than real floors, only four foods, and pressure wasn't tested.\n\nSource: Miranda RC, Schaffner DW (2016). Longer contact times increase cross-contamination of Enterobacter aerogenes from surfaces to food. Applied and Environmental Microbiology 82(21): 6490–6496. doi:10.1128/AEM.01838-16",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#foodsafety",
+    "#microbiology",
+    "#fivesecondrule"
+  ]
+}

@@ -64,5 +64,16 @@
     "peer_review_evidence": "Research article in Proc. R. Soc. A (peer-reviewed Royal Society journal) 473(2200): 20160770; received 13 Oct 2016, accepted 13 Mar 2017; indexed in PubMed (PMID 28484324) and PMC (PMC5415684); CC BY 4.0; no retraction, correction or expression of concern seen",
     "posted": true,
     "note": "Scheduled run; 9 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhBTTnJFuUq/ ; account switched back to public_numbers. EurekAlert listing fetch blocked (permission not answered); study found via WebSearch; numbers from PMC full text and the eScholarship author PDF."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "five-second-rule",
+    "theme": "tabloid",
+    "field": "food safety / microbiology",
+    "study": "Miranda & Schaffner (2016). Longer contact times increase cross-contamination of Enterobacter aerogenes from surfaces to food. Appl. Environ. Microbiol. 82: 6490–6496. doi:10.1128/AEM.01838-16",
+    "doi": "10.1128/AEM.01838-16",
+    "peer_review_evidence": "Research article in Applied and Environmental Microbiology (American Society for Microbiology, peer-reviewed journal) 82(21): 6490-6496; received 16 Jun 2016, accepted 16 Aug 2016, handling editor C. A. Elkins named; indexed in PubMed (PMID 27590818) and PMC (PMC5066366); no retraction, correction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhD3aodlupK/ ; account switched back to public_numbers. Study found via WebSearch (EurekAlert listing skipped, blocked on prior runs); numbers from PMC full text (abstract, methods, results; supplement tables not read)."
   }
 ]
