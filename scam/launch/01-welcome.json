@@ -1,0 +1,71 @@
+{
+  "id": "01-welcome",
+  "theme": "peach",
+  "source": "Sources: FBI IC3 PSA I-091726-PSA (Sept 2026) · FTC Consumer Alerts (Dec 2026)",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Welcome",
+      "icon": "wave",
+      "title": "Hi! We're your daily heads-up on scams.",
+      "sub": "Short, friendly warnings based on official alerts from the FTC, FBI and more."
+    },
+    {
+      "type": "list",
+      "kicker": "What you'll find here",
+      "title": "Three things, every day",
+      "style": "num",
+      "items": [
+        [
+          "The newest scams",
+          "As soon as agencies like the FTC and FBI warn about them."
+        ],
+        [
+          "What they look like",
+          "Real-style examples, so you recognize one when it shows up."
+        ],
+        [
+          "Exactly what to do",
+          "Simple steps, and where to report it."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "Learn these once",
+      "title": "4 signs almost every scam shares",
+      "style": "flag",
+      "items": [
+        [
+          "They contacted you first",
+          "An unexpected call, text, email or DM."
+        ],
+        [
+          "You have to act right now",
+          "Urgent, scary or “final notice” wording."
+        ],
+        [
+          "Keep it a secret",
+          "Told not to tell family, your bank or the police."
+        ],
+        [
+          "Pay in a strange way",
+          "Gift cards, crypto, wire transfers, couriers or cash."
+        ]
+      ]
+    },
+    {
+      "type": "big",
+      "kicker": "The golden rule",
+      "icon": "phone",
+      "title": "Hang up. Call back using a number you already know.",
+      "sub": "Never use the phone number, link or email the message gave you."
+    },
+    {
+      "type": "outro",
+      "title": "Stay a step ahead.",
+      "sub": "New alert every day. Share this page with someone who'd want to know."
+    }
+  ],
+  "caption": "Welcome to Daily Scam Alerts! 👋\n\nEvery day we share the latest scam warnings from official sources like the FTC and FBI, what they look like, and exactly what to do.\n\nStart with the golden rule: hang up, and call back using a number you already know.\n\nFollow along and share with someone who'd want to know. 💛\n\nNot affiliated with any government agency.\n\n#scamalert #scamawareness #fraudprevention #consumerprotection #staysafe"
+}

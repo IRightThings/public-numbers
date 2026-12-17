@@ -1,0 +1,65 @@
+{
+  "id": "05-got-scammed",
+  "theme": "butter",
+  "source": "Sources: FBI IC3 public service announcements (July and Sept 2026) · FTC",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Save this post",
+      "icon": "heart",
+      "title": "Got scammed? Breathe. Then do these 5 things.",
+      "sub": "It happens to smart, careful people. Here's what to do next."
+    },
+    {
+      "type": "list",
+      "kicker": "Right away",
+      "title": "Steps 1–2",
+      "style": "num",
+      "start": 1,
+      "items": [
+        [
+          "Stop all contact",
+          "Don't answer more calls, texts or emails from them."
+        ],
+        [
+          "Call your bank or card company",
+          "Tell them what happened so they can protect your accounts."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "Then",
+      "title": "Steps 3–5",
+      "style": "num",
+      "start": 3,
+      "items": [
+        [
+          "Report it to local police",
+          "Contact your local law enforcement agency."
+        ],
+        [
+          "File online",
+          "ic3.gov (FBI) and ReportFraud.ftc.gov (FTC). Include phone numbers, emails, payment details and messages."
+        ],
+        [
+          "Keep everything",
+          "Receipts, texts, emails and screenshots."
+        ]
+      ]
+    },
+    {
+      "type": "big",
+      "kicker": "Watch out for round two",
+      "icon": "alert",
+      "title": "Scammers pose as the FBI to target past victims.",
+      "sub": "Some even use AI videos. Type ic3.gov yourself, and remember: real agents never ask you for money."
+    },
+    {
+      "type": "outro",
+      "title": "It's not your fault.",
+      "sub": "Scammers do this for a living. Save this post and share it with someone who might need it."
+    }
+  ],
+  "caption": "If you've been scammed, you're not alone, and it's not your fault. 💛 Save this for later.\n\n1️⃣ Stop all contact\n2️⃣ Call your bank or card company\n3️⃣ Report it to local police\n4️⃣ File at ic3.gov and ReportFraud.ftc.gov\n5️⃣ Keep every record\n\n⚠️ The FBI warns that scammers pose as FBI/IC3 staff to target people who were already scammed. Real agents never ask for money. Type ic3.gov into your browser yourself.\n\nSources: FBI IC3 public service announcements (2026), FTC. Not affiliated with any agency.\n\n#scamvictim #fraudhelp #scamalert #reportfraud #scamawareness"
+}

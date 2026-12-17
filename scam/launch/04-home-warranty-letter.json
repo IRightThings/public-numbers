@@ -1,0 +1,85 @@
+{
+  "id": "04-home-warranty-letter",
+  "theme": "lilac",
+  "source": "Source: FTC Consumer Alert, “That home warranty letter may not be what it seems,” Dec 3, 2026",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FTC alert · Dec 3, 2026",
+      "icon": "envelope",
+      "title": "A “FINAL NOTICE” about your home warranty?",
+      "sub": "Read this before you call the number on that letter."
+    },
+    {
+      "type": "list",
+      "kicker": "What's going on",
+      "title": "Looks official. May not be.",
+      "style": "num",
+      "items": [
+        [
+          "It looks like your lender's mail",
+          "Or your utility company's."
+        ],
+        [
+          "The wording is urgent",
+          "“Final notice” or “immediate response required.”"
+        ],
+        [
+          "It claims a connection",
+          "To your mortgage or utility company that may not exist."
+        ],
+        [
+          "It says coverage is required",
+          "Often, it isn't."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "kicker": "What it can look like",
+      "kind": "letter",
+      "msg": "FINAL NOTICE|Home Warranty Coverage|Immediate response required. Our records show your home may not be protected. Call now to avoid a lapse in coverage.",
+      "note": "Example only, based on the wording the FTC describes."
+    },
+    {
+      "type": "big",
+      "kicker": "What to do",
+      "icon": "phone",
+      "title": "Call your lender or utility using a number you already know.",
+      "sub": "Ask: Do you work with this company? Do I need a warranty? If not, ignore the letter."
+    },
+    {
+      "type": "list",
+      "kicker": "Actually want a warranty?",
+      "title": "Slow down first",
+      "style": "check",
+      "items": [
+        [
+          "It's a service contract",
+          "Treat it like any big purchase."
+        ],
+        [
+          "Research it",
+          "Ask friends and family for referrals."
+        ],
+        [
+          "Get it in writing",
+          "Read the whole offer and make sure you understand it."
+        ]
+      ]
+    },
+    {
+      "type": "report",
+      "kicker": "Got a misleading letter?",
+      "title": "Report it to the FTC",
+      "url": "ReportFraud.ftc.gov",
+      "sub": "Especially if it falsely claimed to be tied to your lender or utility."
+    },
+    {
+      "type": "outro",
+      "title": "Know a homeowner?",
+      "sub": "Send this to them before the next “final notice” shows up."
+    }
+  ],
+  "caption": "Got a letter marked “FINAL NOTICE” about home warranty coverage? 📬\n\nThe FTC warns (Dec 3, 2026) that some of these mailers look like they're from your mortgage or utility company, falsely claim a connection, and say coverage is required when it isn't.\n\nCall your lender or utility using a number you already know, not the one on the letter. If they're not connected and you don't need a warranty, ignore it.\n\nReport misleading letters: ReportFraud.ftc.gov\n\nSource: FTC Consumer Alerts. Not affiliated with the FTC.\n\n#homewarranty #homeowner #scamalert #mailscam #ftc"
+}

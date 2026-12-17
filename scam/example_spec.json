@@ -1,0 +1,107 @@
+{
+  "id": "02-job-scams",
+  "theme": "mint",
+  "source": "Source: FTC Consumer Alert, “Avoiding work-from-home scams this holiday season,” Dec 14, 2026",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FTC alert · Dec 14, 2026",
+      "icon": "briefcase",
+      "title": "That “easy remote job” text? It's probably a scam.",
+      "sub": "Holiday work-from-home scams are going around. Here's how they work."
+    },
+    {
+      "type": "list",
+      "kicker": "How it works",
+      "title": "From “you're hired” to “you owe”",
+      "style": "num",
+      "items": [
+        [
+          "A message offers a dream job",
+          "Remote reshipping or data entry, flexible hours, high pay."
+        ],
+        [
+          "You must buy supplies first",
+          "The “employer” says you need equipment for the job."
+        ],
+        [
+          "They send you a check",
+          "And ask you to forward part of the money to a “vendor.”"
+        ],
+        [
+          "The check bounces",
+          "Your bank makes you repay all of it. The scammer keeps what you sent."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "kicker": "What it can look like",
+      "kind": "text",
+      "sender": "+1 (5••) •••-••••",
+      "msg": "Hi! We saw your resume online. Remote data entry, $45/hr, set your own hours. Reply YES to start today!",
+      "note": "Example only. Real employers don't hire through random texts."
+    },
+    {
+      "type": "list",
+      "kicker": "Red flags",
+      "title": "Spot it fast",
+      "style": "flag",
+      "items": [
+        [
+          "A job offer you didn't apply for",
+          "By text, email, WhatsApp, Telegram or social media."
+        ],
+        [
+          "Vague work, great pay",
+          "Flexible schedule and pay that seems too good."
+        ],
+        [
+          "You have to buy things",
+          "Equipment or supplies before you start."
+        ],
+        [
+          "Deposit, then send money back",
+          "The classic fake-check move."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "What to do",
+      "title": "Protect yourself",
+      "style": "check",
+      "items": [
+        [
+          "Ignore surprise job texts",
+          "Real employers don't recruit that way."
+        ],
+        [
+          "Search before you reply",
+          "Company name + “scam,” “review” or “complaint.”"
+        ],
+        [
+          "Never send money from a deposited check",
+          "Even if your bank says it “cleared.”"
+        ],
+        [
+          "Talk it over first",
+          "Ask someone you trust before you accept."
+        ]
+      ]
+    },
+    {
+      "type": "report",
+      "kicker": "Seen one?",
+      "title": "Report it to the FTC",
+      "url": "ReportFraud.ftc.gov",
+      "sub": "Your report helps them track and stop scammers."
+    },
+    {
+      "type": "outro",
+      "title": "Know someone job hunting?",
+      "sub": "Send this to them. It could save them hundreds of dollars."
+    }
+  ],
+  "caption": "Got a text offering an easy remote job you never applied for? 🚩\n\nThe FTC warned (Dec 14, 2026) about holiday work-from-home scams: a “job” that has you buy supplies, deposit a check, and send part of it back. The check bounces, and you're left owing your bank.\n\n✅ Ignore surprise job texts\n✅ Search the company + “scam”\n✅ Never send money from a deposited check\n\nReport it: ReportFraud.ftc.gov\n\nSource: FTC Consumer Alerts. Not affiliated with the FTC.\n\n#jobscam #workfromhome #scamalert #remotework #fakecheck"
+}

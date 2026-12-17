@@ -1,0 +1,106 @@
+{
+  "id": "03-fake-officials",
+  "theme": "sky",
+  "source": "Source: FBI IC3 Public Service Announcement I-091726-PSA, Sept 17, 2026",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "FBI warning",
+      "icon": "badge",
+      "title": "The police won't call you to demand money.",
+      "sub": "Scammers pretending to be officials are on the rise. Here's what to know."
+    },
+    {
+      "type": "stat",
+      "kicker": "Reported to the FBI, Jan 2025 – Jul 2026",
+      "big": "$1.6 billion",
+      "label": "lost to people pretending to be police, agents and other officials",
+      "small": "From about 61,000 complaints."
+    },
+    {
+      "type": "list",
+      "kicker": "The stories they tell",
+      "title": "“Pay now, or else…”",
+      "style": "num",
+      "items": [
+        [
+          "“You're accused of a crime”",
+          "Pay or be arrested. This is the most common one."
+        ],
+        [
+          "“You missed jury duty or court”",
+          "Pay a fine or face a warrant."
+        ],
+        [
+          "“Your license is expiring”",
+          "Pay a fake renewal fee for a passport or license."
+        ],
+        [
+          "“Your passport will be cancelled”",
+          "Threats aimed at people from other countries."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "Red flags",
+      "title": "This is how you know",
+      "style": "flag",
+      "items": [
+        [
+          "Pay by gift card, crypto or courier",
+          "Or wire transfer, or cash into a crypto ATM."
+        ],
+        [
+          "Don't hang up. Don't tell anyone.",
+          "They keep you on the line and isolated."
+        ],
+        [
+          "Links that end in .com, not .gov",
+          "Fake sites copy real agency pages."
+        ],
+        [
+          "A video call with an “officer”",
+          "Scammers now use AI to fake officials on video."
+        ]
+      ]
+    },
+    {
+      "type": "big",
+      "kicker": "The truth",
+      "icon": "shield",
+      "title": "Real agencies never call or text to demand payment.",
+      "sub": "Hang up. Look up the agency's official number yourself and call them."
+    },
+    {
+      "type": "list",
+      "kicker": "Already paid or shared info?",
+      "title": "Do this right away",
+      "style": "check",
+      "items": [
+        [
+          "Stop all contact",
+          "Don't answer any more calls or messages."
+        ],
+        [
+          "Call your bank",
+          "Ask them to protect your accounts."
+        ],
+        [
+          "Report it",
+          "To your local police, and online at ic3.gov."
+        ],
+        [
+          "Age 60 or older?",
+          "DOJ Elder Justice Hotline: 1-833-372-8311."
+        ]
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Share this with your parents and grandparents.",
+      "sub": "One conversation can stop one of these calls cold."
+    }
+  ],
+  "caption": "“This is Officer ___. There's a warrant for your arrest…” ☎️🚨\n\nThe FBI says people reported losing more than $1.6 billion to scammers pretending to be police, federal agents and other officials (Jan 2025 – Jul 2026).\n\nRemember: real agencies NEVER call or text to demand payment, and never ask for gift cards, crypto or a courier.\n\nHang up. Call the agency back using its official number.\n\nReport: ic3.gov · 60+? DOJ Elder Justice Hotline 1-833-372-8311\n\nSource: FBI IC3 PSA (Sept 17, 2026). Not affiliated with the FBI.\n\n#scamalert #impersonationscam #fbi #fraudprevention #elderfraud"
+}
