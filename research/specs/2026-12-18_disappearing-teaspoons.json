@@ -1,0 +1,138 @@
+{
+  "slug": "disappearing-teaspoons",
+  "date": "2026-12-18",
+  "theme": "auto",
+  "study": {
+    "title": "The case of the disappearing teaspoons: longitudinal cohort study of the displacement of teaspoons in an Australian research institute",
+    "authors": "Lim MSC, Hellard ME, Aitken CK",
+    "journal": "BMJ",
+    "year": 2005,
+    "doi": "10.1136/bmj.331.7531.1498",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1322240",
+    "peer_review_evidence": "Research paper (longitudinal cohort study) in BMJ (peer-reviewed journal) 331(7531): 1498-1500, 24 Dec 2005; accepted 9 Oct 2005; indexed in PubMed (PMID 16373727) and PMC (PMC1322240); ethics approval by Burnet Institute director; no retraction, correction or expression of concern shown",
+    "citation": "Lim, Hellard & Aitken (2005). The case of the disappearing teaspoons. BMJ 331: 1498–1500. doi:10.1136/bmj.331.7531.1498"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "WORKPLACE SCIENCE · 2005",
+      "title": "Scientists tracked the office teaspoons.",
+      "body": "Researchers secretly numbered 70 teaspoons and watched them for five months. **80% vanished.**"
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "The great spoon stakeout.",
+      "steps": [
+        "At a Melbourne research institute of about 140 staff, 70 teaspoons were **discreetly numbered** and spread across 8 tearooms.",
+        "Half the rooms were **communal**; half mainly served one research group. Some spoons were plain steel, some higher quality.",
+        "Spoons were counted weekly, then every two weeks. At the end, staff got an **anonymous survey**."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "Spoons have a half-life.",
+      "body_before": "56 of the 70 teaspoons disappeared during the study.",
+      "value": "81 days",
+      "caption": "until half the spoons were gone for good",
+      "body": "To keep 70 spoons in stock, the institute would need to buy **about 250 a year**."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "Shared kitchens lose spoons fastest.",
+      "subtitle": "Teaspoon half-life, by type of tearoom (days)",
+      "bars": [
+        {
+          "label": "Group tearooms",
+          "value": 77,
+          "display": "77 days"
+        },
+        {
+          "label": "Communal tearooms",
+          "value": 42,
+          "display": "42 days"
+        }
+      ],
+      "takeaway": "Communal spoons lasted **about half as long**. Pricier spoons vanished just as fast."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Everyone's a suspect.",
+      "body": "In the anonymous survey (94 staff replied):",
+      "stats": [
+        {
+          "value": "38%",
+          "caption": "admitted they had ever stolen a teaspoon (from anywhere)"
+        },
+        {
+          "value": "73%",
+          "caption": "were dissatisfied with how many spoons were around"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "A tiny tragedy of the commons.",
+      "body": "The authors link the faster loss in shared rooms to the **tragedy of the commons**: when something belongs to everyone, nobody looks after it.",
+      "box_label": "Their advice",
+      "box_text": "Buying nicer spoons saved nothing. New buildings might favour tearooms tied to one team over shared ones."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you blame your coworkers…",
+      "items": [
+        {
+          "bold": "One workplace, 70 spoons.",
+          "text": "A single Australian institute; other offices may differ."
+        },
+        {
+          "bold": "'Lost' means not seen.",
+          "text": "Counters checked visible surfaces only, and 5 spoons turned up after the study was revealed."
+        },
+        {
+          "bold": "Self-reported.",
+          "text": "The survey relied on honest answers, and about a third of staff didn't reply."
+        },
+        {
+          "bold": "A festive paper.",
+          "text": "Published in BMJ's playful Christmas issue, though it is a real peer-reviewed study."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "So where do the spoons go?",
+      "box_label": "Leading theories",
+      "rows": [
+        {
+          "left": "A planet of spoon life-forms",
+          "right": "Plausible"
+        },
+        {
+          "left": "Objects are against us",
+          "right": "Plausible"
+        },
+        {
+          "left": "Your desk neighbour",
+          "right": "Unproven"
+        }
+      ],
+      "kicker": "The authors call 1 and 2 equally plausible. Bring your own spoon."
+    }
+  ],
+  "caption": "Where do all the office teaspoons go? Science checked 🥄\n\nIn a peer-reviewed 2005 BMJ study, researchers secretly numbered 70 teaspoons in the tearooms of a Melbourne research institute (about 140 staff) and counted them for five months. 56 of the 70 (80%) disappeared, with a half-life of 81 days, meaning the institute would need to buy about 250 teaspoons a year to keep 70. Spoons in communal tearooms had a half-life of 42 days versus 77 in rooms used mainly by one research group, and pricier spoons vanished just as fast. In an anonymous survey, 38% of the 94 staff who replied admitted they had ever stolen a teaspoon.\n\nThe fine print: one workplace and 70 spoons; counters only checked visible surfaces (5 spoons resurfaced afterwards); the survey was self-reported; and it ran in BMJ's light-hearted Christmas issue.\n\nSource: Lim MSC, Hellard ME, Aitken CK (2005). The case of the disappearing teaspoons: longitudinal cohort study of the displacement of teaspoons in an Australian research institute. BMJ 331(7531): 1498–1500. doi:10.1136/bmj.331.7531.1498",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#officelife",
+    "#teaspoons",
+    "#tragedyofthecommons"
+  ]
+}
