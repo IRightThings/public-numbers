@@ -1,0 +1,96 @@
+{
+  "slug": "cacio-e-pepe-phase",
+  "date": "2026-12-19",
+  "theme": "auto",
+  "study": {
+    "title": "Phase behavior of Cacio e Pepe sauce",
+    "authors": "Bartolucci G, Busiello DM, Ciarchi M, Corticelli A, Di Terlizzi I, Olmeda F, Revignas D, Schimmenti VM",
+    "journal": "Physics of Fluids",
+    "year": 2025,
+    "doi": "10.1063/5.0255841",
+    "url": "https://research-explorer.ista.ac.at/record/19670",
+    "peer_review_evidence": "Published research article in Physics of Fluids (AIP Publishing, peer-reviewed journal) 37(4): 044122, Special Collection Kitchen Flows 2024; submitted 31 Dec 2024, accepted 9 Mar 2025, published online 29 Apr 2025; EurekAlert release 1081682 labeled 'Peer-Reviewed Publication'; ISTA repository lists it as Journal Article, Published Version, Scopus indexed; numbers taken from the published PDF (not the arXiv preprint); no retraction or expression of concern seen",
+    "citation": "Bartolucci et al. (2025). Phase behavior of Cacio e Pepe sauce. Phys. Fluids 37: 044122. doi:10.1063/5.0255841"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "FOOD PHYSICS · 2025",
+      "title": "Physicists fixed the clumpy pasta sauce.",
+      "body": "Cacio e pepe is just pasta, cheese, pepper and water, yet it loves to turn into rubbery lumps. A team of physicists worked out why, and how to stop it."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "Cheese, starch, hot water. Repeat.",
+      "steps": [
+        "They blended **Pecorino Romano** with an equal weight of water holding different amounts of starch.",
+        "A sous-vide bath slowly heated each sample **from 50 to 95 °C** over about 40 minutes, in 5-degree steps.",
+        "Spoonfuls went into Petri dishes, were photographed over a light, and every clump was **measured in mm**."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "No starch? Enter the Mozzarella Phase.",
+      "body_before": "With no starch at all, cheese stirred into hot water clumped up instead of forming a sauce.",
+      "value": "~65 °C",
+      "caption": "where starch-free cheese in hot water formed huge clumps",
+      "body": "The authors named this separated, clumpy state the **Mozzarella Phase**. Adding starch pushed clumping to higher temperatures and kept clumps smaller."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #2",
+      "title": "The sweet spot: 2–3%.",
+      "body": "Measured against the cheese's weight, starch decided the sauce's fate. Between **2% and 3%** was ideal in their taste and texture tests.",
+      "stats": [
+        {"value": "<1%", "caption": "starch: clumps spread through the whole sauce"},
+        {"value": ">4%", "caption": "starch: the sauce turns stiff and unappetizing as it cools"}
+      ]
+    },
+    {
+      "type": "text",
+      "label": "The recipe",
+      "title": "The physicists' version (serves two)",
+      "steps": [
+        "**300 g pasta**, **200 g Pecorino Romano**, black pepper toasted first.",
+        "Heat **5 g potato or corn starch** in 50 g water until thick and almost clear, then add 100 g more water.",
+        "Let it cool before blending in the cheese, then toss with the pasta. That's 2.5% starch."
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Pasta water alone isn't enough.",
+      "body": "Many cooks count on starchy pasta water. The authors found it **doesn't hold enough starch** to keep the sauce stable, and you can't control how much it has.",
+      "box_label": "Their other fix",
+      "box_text": "Trisodium citrate at 2% or more of the cheese weight also made a very stable sauce, though it slightly dulls the cheese flavour."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you rewrite Nonna's recipe…",
+      "items": [
+        {"bold": "One cheese.", "text": "Experiments used Pecorino Romano; other cheeses may behave differently."},
+        {"bold": "A simple model.", "text": "The physics treats the sauce as a two-part mixture, which the authors say surely has many limitations."},
+        {"bold": "Lab precision.", "text": "Their fine temperature control is, by their own account, impractical in a home kitchen."},
+        {"bold": "Taste is personal.", "text": "The 2–3% sweet spot comes partly from taste tests, and tastes vary."}
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Nonna never needed a phase diagram. We do.",
+      "box_label": "Official sauce phase chart",
+      "rows": [
+        {"left": "Under 1% starch", "right": "Mozzarella Phase"},
+        {"left": "2–3% starch", "right": "Silky perfection"},
+        {"left": "Over 4% starch", "right": "Edible cement"}
+      ],
+      "kicker": "Even the authors admit a true Roman grandmother would never need this recipe."
+    }
+  ],
+  "caption": "Physicists finally explained why your cacio e pepe turns into rubbery clumps 🍝\n\nIn a peer-reviewed 2025 study in Physics of Fluids, researchers heated Pecorino Romano in water with different amounts of starch. With no starch, the cheese formed huge clumps at around 65 °C (they call it the \"Mozzarella Phase\"). Below 1% starch (relative to the cheese's weight) clumps spread through the whole sauce, above 4% the sauce went stiff as it cooled, and 2–3% was ideal. Their recipe: 5 g of gelatinized potato or corn starch for 200 g of cheese, because pasta water alone doesn't hold enough starch to keep the sauce stable.\n\nThe fine print: one cheese was tested, the physics model is deliberately simple, and lab-grade temperature control isn't realistic at home.\n\nSource: Bartolucci G, Busiello DM, Ciarchi M, Corticelli A, Di Terlizzi I, Olmeda F, Revignas D, Schimmenti VM (2025). Phase behavior of Cacio e Pepe sauce. Physics of Fluids 37: 044122. doi:10.1063/5.0255841",
+  "hashtags": ["#science", "#research", "#physics", "#foodscience", "#pasta"]
+}
