@@ -97,5 +97,16 @@
     "peer_review_evidence": "Published research article in Physics of Fluids (AIP Publishing, peer-reviewed journal) 37(4): 044122, Special Collection Kitchen Flows 2024; submitted 31 Dec 2024, accepted 9 Mar 2025, published online 29 Apr 2025; EurekAlert release 1081682 labeled 'Peer-Reviewed Publication'; ISTA repository lists it as Journal Article, Published Version, Scopus indexed; numbers taken from the published PDF (not the arXiv preprint); no retraction or expression of concern seen",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhJBEBtFkeE/ ; account switched back to public_numbers. Study found via WebSearch (EurekAlert listing skipped); numbers from the published Physics of Fluids PDF on the ISTA repository (text up to author contributions; supplement not read)."
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "wombat-cube-poop",
+    "theme": "newsprint_mono",
+    "field": "animal biology / biomechanics",
+    "study": "Yang, Lee et al. (2021). Intestines of non-uniform stiffness mold the corners of wombat feces. Soft Matter 17: 475–488. doi:10.1039/D0SM01230K",
+    "doi": "10.1039/D0SM01230K",
+    "peer_review_evidence": "Research paper in Soft Matter (Royal Society of Chemistry, peer-reviewed journal) 17(3): 475-488; received 5 Jul 2020, accepted 23 Nov 2020, first published 8 Dec 2020; indexed in PubMed (PMID 33289747); numbers from the typeset published PDF; no retraction or correction notice seen",
+    "posted": true,
+    "note": "Scheduled run; 9 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhLl77PETw6/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from the typeset published PDF on the Georgia Tech (Hu lab) site, verbatim up to ~40k chars (later sections incl. funding read only as summary, not used on slides); paper has an internal inconsistency on distal colon length (1 m vs 1.8 m), so slides use only the abstract's 'last 17 percent'. Supplement not read."
   }
 ]

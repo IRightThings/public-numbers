@@ -1,0 +1,153 @@
+{
+  "slug": "wombat-cube-poop",
+  "date": "2026-12-20",
+  "theme": "auto",
+  "study": {
+    "title": "Intestines of non-uniform stiffness mold the corners of wombat feces",
+    "authors": "Yang PJ, Lee AB, Chan M, Kowalski M, Qiu K, Waid C, Cervantes G, Magondu B, Biagioni M, Vogelnest L, Martin A, Edwards A, Carver S, Hu DL",
+    "journal": "Soft Matter",
+    "year": 2021,
+    "doi": "10.1039/D0SM01230K",
+    "url": "https://hu.gatech.edu/wp-content/uploads/2021/01/Hu21-wombat.pdf",
+    "peer_review_evidence": "Research paper in Soft Matter (Royal Society of Chemistry, peer-reviewed journal) 17(3): 475-488; received 5 Jul 2020, accepted 23 Nov 2020, first published 8 Dec 2020; indexed in PubMed (PMID 33289747); numbers from the typeset published PDF; no retraction or correction notice seen",
+    "citation": "Yang, Lee et al. (2021). Intestines of non-uniform stiffness mold the corners of wombat feces. Soft Matter 17: 475–488. doi:10.1039/D0SM01230K"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "BIOMECHANICS · 2021",
+      "title": "Wombats poop cubes. Now we know how.",
+      "body": "Bare-nosed wombats leave cube-shaped droppings. The secret isn't a square exit: it's a gut wall with **uneven stiffness**."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "3 wombats, metres of gut, one model.",
+      "steps": [
+        "Scientists dissected the intestines of **3 wombats** put down by vets after vehicle collisions.",
+        "They tracked feces shape and water content along the gut, and **stretched strips of gut wall** to test stiffness.",
+        "A computer model of a squeezing elastic ring was compared with **36 real droppings** from Maria Island, Tasmania."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "The cubes form at the very end.",
+      "body_before": "An adult wombat's intestine is 6–9 metres long. For most of it, the feces are shapeless.",
+      "value": "17%",
+      "caption": "the last stretch of intestine, where the cube shape appears",
+      "body": "Finished cubes measured about 2.3 × 2.5 × 4 cm, with rounded edges."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "They also dry out on the way.",
+      "subtitle": "Water content of feces (share of weight that is water)",
+      "bars": [
+        {
+          "label": "Wombat, early colon",
+          "value": 81,
+          "display": "81%"
+        },
+        {
+          "label": "Human (for comparison)",
+          "value": 74,
+          "display": "74%"
+        },
+        {
+          "label": "Wombat, cube zone",
+          "value": 53,
+          "display": "53%"
+        }
+      ],
+      "takeaway": "By the cube-forming stretch, wombat feces are **much drier** than ours."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "The gut wall has stiff and soft zones.",
+      "body": "Around the end of the intestine, the wall isn't uniform. Some regions are thicker and stiffer than the rest.",
+      "stats": [
+        {
+          "value": "~2×",
+          "caption": "thicker in some regions of the gut wall"
+        },
+        {
+          "value": "4×",
+          "caption": "stiffer at the stiffest spot than the baseline"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "The model",
+      "title": "Squeeze a ring with stiff spots: corners.",
+      "body": "In the simulation, stiff zones contract faster while the middle of soft zones lags behind, and that mismatch makes corners. The **bigger the stiffness gap**, the squarer the shape."
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Corners without a mold.",
+      "body": "Wombats shape corners with soft, squeezing tissue instead of a rigid mold, which the authors say could inform **manufacturing**.",
+      "box_label": "Also on the list",
+      "box_text": "Dropping shape might help check a wombat's diet, hydration or gut health without handling it. Clinical pathology is another idea."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you call it solved…",
+      "items": [
+        {
+          "bold": "Only 3 wombats.",
+          "text": "All were dissected after road collisions, a very small sample."
+        },
+        {
+          "bold": "Simplified model.",
+          "text": "It's 2D and doesn't capture how feces actually flow; real contraction strength and timing are unknown."
+        },
+        {
+          "bold": "Too square.",
+          "text": "The model's squareness was about twice that of the 36 real droppings measured."
+        },
+        {
+          "bold": "Not perfect cubes.",
+          "text": "Real wombat droppings have rounded corners."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Move over, 3D printers.",
+      "box_label": "Official wombat product spec",
+      "rows": [
+        {
+          "left": "Dimensions",
+          "right": "2.3 × 2.5 × 4 cm"
+        },
+        {
+          "left": "Water content",
+          "right": "53%"
+        },
+        {
+          "left": "Tooling",
+          "right": "Gut wall, 4× stiff spots"
+        },
+        {
+          "left": "Corners",
+          "right": "Rounded (sorry)"
+        }
+      ],
+      "kicker": "No molds. No machines. Just gut feeling."
+    }
+  ],
+  "caption": "How does a round tube make square poop? 🟫\n\nIn a peer-reviewed 2021 study, scientists dissected the intestines of 3 wombats (put down by vets after vehicle collisions). The cube shape forms only in the last 17% of the 6–9 m intestine, where feces dry to about 53% water (vs 81% earlier). There, the gut wall has stiffer and softer zones, with the stiffest spot about 4× stiffer than baseline. A computer model showed that squeezing a ring with uneven stiffness makes corners: the bigger the stiffness gap, the squarer the shape.\n\nThe fine print: only 3 wombats were dissected, the model is a simplified 2D one that doesn't capture how feces flow, and it predicted shapes about twice as square as 36 real droppings.\n\nSource: Yang PJ, Lee AB, Chan M, Kowalski M, Qiu K, Waid C, Cervantes G, Magondu B, Biagioni M, Vogelnest L, Martin A, Edwards A, Carver S, Hu DL (2021). Intestines of non-uniform stiffness mold the corners of wombat feces. Soft Matter 17: 475–488. doi:10.1039/D0SM01230K",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#wombat",
+    "#biomechanics",
+    "#animalfacts"
+  ]
+}
