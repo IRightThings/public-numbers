@@ -108,5 +108,16 @@
     "peer_review_evidence": "Research paper in Soft Matter (Royal Society of Chemistry, peer-reviewed journal) 17(3): 475-488; received 5 Jul 2020, accepted 23 Nov 2020, first published 8 Dec 2020; indexed in PubMed (PMID 33289747); numbers from the typeset published PDF; no retraction or correction notice seen",
     "posted": true,
     "note": "Scheduled run; 9 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhLl77PETw6/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from the typeset published PDF on the Georgia Tech (Hu lab) site, verbatim up to ~40k chars (later sections incl. funding read only as summary, not used on slides); paper has an internal inconsistency on distal colon length (1 m vs 1.8 m), so slides use only the abstract's 'last 17 percent'. Supplement not read."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "hospital-chocolate-survival",
+    "theme": "lab_notebook",
+    "field": "food / hospital work life",
+    "study": "Gajendragadkar et al. (2013). The survival time of chocolates on hospital wards: covert observational study. BMJ 347: f7198. doi:10.1136/bmj.f7198",
+    "doi": "10.1136/bmj.f7198",
+    "peer_review_evidence": "Research article (Christmas 2013: Research section) in The BMJ, a peer-reviewed journal; indexed in PubMed (PMID 24333986) and PMC (PMC3898580); accepted 28 Nov 2013; no correction or retraction notice on the PMC page",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhOLi6IkQCL/ ; EurekAlert listing fetch was refused (permission not answered), study found via WebSearch; paper read on PMC (PMC3898580)."
   }
 ]

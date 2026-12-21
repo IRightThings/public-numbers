@@ -1,0 +1,147 @@
+{
+  "slug": "hospital-chocolate-survival",
+  "date": "2026-12-21",
+  "theme": "auto",
+  "study": {
+    "title": "The survival time of chocolates on hospital wards: covert observational study",
+    "authors": "Gajendragadkar PR, Moualed DJ, Nicolson PLR, Adjei FD, Cakebread HE, Duehmke RM, Martin CA",
+    "journal": "BMJ",
+    "year": 2013,
+    "doi": "10.1136/bmj.f7198",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3898580/",
+    "peer_review_evidence": "Research article (Christmas 2013: Research section) in The BMJ, a peer-reviewed journal; indexed in PubMed (PMID 24333986) and PMC (PMC3898580); accepted 28 Nov 2013; no correction or retraction notice on the PMC page",
+    "citation": "Gajendragadkar et al. (2013). The survival time of chocolates on hospital wards: covert observational study. BMJ 347: f7198. doi:10.1136/bmj.f7198"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "FOOD · WORK LIFE · 2013",
+      "title": "Half of ward chocolates vanish in 51 minutes.",
+      "body": "Doctors secretly watched boxes of chocolates on UK hospital wards and timed every single one that got eaten."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "8 boxes. 4 wards. 258 chocolates.",
+      "steps": [
+        "At about 10 am, two 350 g boxes, **Quality Street and Roses**, were left at the main nursing area of 4 wards in 3 UK hospitals.",
+        "A doctor who knew the ward **watched covertly**, noting when each chocolate was taken and the eater's job.",
+        "They watched for 2 to about 4 hours, then counted the leftovers. Stats: the **survival analysis** used for patients."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "Median life of a ward chocolate:",
+      "body_before": "Nobody waited long: on average a box was opened just **12 minutes** after it appeared.",
+      "value": "51 min",
+      "caption": "median survival time per chocolate (95% CI 39 to 63 min)",
+      "body": "By the end of watching, **191 of 258** chocolates (74%) had been eaten."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "Who ate them?",
+      "subtitle": "Share of the 191 chocolates eaten, by job",
+      "bars": [
+        {
+          "label": "Healthcare assistants",
+          "value": 28,
+          "display": "28%"
+        },
+        {
+          "label": "Nurses",
+          "value": 28,
+          "display": "28%"
+        },
+        {
+          "label": "Doctors",
+          "value": 15,
+          "display": "15%"
+        }
+      ],
+      "takeaway": "Healthcare assistants and nurses together took **more than half** of all chocolates eaten."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Brand wars and busy wards.",
+      "body": "Across all wards, **Roses were eaten preferentially** over Quality Street (P = 0.014). But each ward had its own pace.",
+      "stats": [
+        {
+          "value": "40 min",
+          "caption": "median chocolate survival on the haematology ward, the fastest"
+        },
+        {
+          "value": "96 min",
+          "caption": "on the acute medical ward, the slowest of the four"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Chocolate disappears like a radioactive element.",
+      "body": "Chocolate numbers fell along an **exponential decay** curve, the same maths used for radioactive decay. A thank-you box doesn't last a shift.",
+      "box_label": "What's still open",
+      "box_text": "The authors call for more practical studies. Other brands, other seasons and other kinds of wards are untested."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you plan your ward's snack budget…",
+      "items": [
+        {
+          "bold": "Small and exploratory.",
+          "text": "8 boxes on 4 wards, watched for a few hours each."
+        },
+        {
+          "bold": "Two brands only.",
+          "text": "Results may not apply to other chocolates."
+        },
+        {
+          "bold": "Observer bias possible.",
+          "text": "All the watchers were doctors, though they used a standard form."
+        },
+        {
+          "bold": "One season, one country.",
+          "text": "Observed over a few days in summer at UK hospitals; the authors note seasonal effects may matter."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Thank-you chocolates: a 51-minute gesture.",
+      "box_label": "The ward chocolate timeline",
+      "rows": [
+        {
+          "left": "Box lands at the nurses' station",
+          "right": "0 min"
+        },
+        {
+          "left": "Lid comes off",
+          "right": "12 min"
+        },
+        {
+          "left": "Half the chocolates gone",
+          "right": "51 min"
+        },
+        {
+          "left": "Left at the end",
+          "right": "about 1 in 4"
+        }
+      ],
+      "kicker": "Want your thanks to last the whole shift? Bring more boxes."
+    }
+  ],
+  "caption": "How long does a box of chocolates survive on a hospital ward? 🍫\n\nIn a peer-reviewed BMJ study, doctors covertly placed 8 boxes (Quality Street and Roses, 258 chocolates in total) on 4 wards in 3 UK hospitals and timed every chocolate taken. Boxes were opened on average 12 minutes after appearing, and the median chocolate lasted just 51 minutes. 191 of the 258 (74%) were eaten while observed, mostly by healthcare assistants (28%) and nurses (28%), then doctors (15%). Roses went faster than Quality Street overall.\n\nThe fine print: a small, exploratory observational study of two brands, watched by doctors, in UK hospitals over a few summer days.\n\nSource: Gajendragadkar PR, Moualed DJ, Nicolson PLR, Adjei FD, Cakebread HE, Duehmke RM, Martin CA (2013). The survival time of chocolates on hospital wards: covert observational study. BMJ 347: f7198. doi:10.1136/bmj.f7198",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#chocolate",
+    "#nurselife",
+    "#hospitallife"
+  ]
+}
