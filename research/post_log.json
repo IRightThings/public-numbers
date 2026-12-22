@@ -119,5 +119,16 @@
     "peer_review_evidence": "Research article (Christmas 2013: Research section) in The BMJ, a peer-reviewed journal; indexed in PubMed (PMID 24333986) and PMC (PMC3898580); accepted 28 Nov 2013; no correction or retraction notice on the PMC page",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF; post https://www.instagram.com/et.al.science/p/DhOLi6IkQCL/ ; EurekAlert listing fetch was refused (permission not answered), study found via WebSearch; paper read on PMC (PMC3898580)."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "knuckle-cracking-mri",
+    "theme": "midnight_neon",
+    "field": "body / biomechanics",
+    "study": "Kawchuk et al. (2015). Real-Time Visualization of Joint Cavitation. PLoS ONE 10(4): e0119470. doi:10.1371/journal.pone.0119470",
+    "doi": "10.1371/journal.pone.0119470",
+    "peer_review_evidence": "Research article in PLOS ONE (peer-reviewed journal) 10(4): e0119470; received 31 Aug 2014, accepted 23 Jan 2015, academic editor Qinghui Zhang named; indexed in PubMed (PMID 25875374) and PMC (PMC4398549); CC BY; no correction, retraction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhQvnVUlnG8/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from PMC full text (PMC4398549). Christmas-spirit fMRI study (BMJ 2015) rejected: compares groups by ethnicity/culture."
   }
 ]

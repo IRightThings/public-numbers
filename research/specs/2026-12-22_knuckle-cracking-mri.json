@@ -1,0 +1,138 @@
+{
+  "slug": "knuckle-cracking-mri",
+  "date": "2026-12-22",
+  "theme": "auto",
+  "study": {
+    "title": "Real-Time Visualization of Joint Cavitation",
+    "authors": "Kawchuk GN, Fryer J, Jaremko JL, Zeng H, Rowe L, Thompson R",
+    "journal": "PLoS ONE",
+    "year": 2015,
+    "doi": "10.1371/journal.pone.0119470",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549/",
+    "peer_review_evidence": "Research article in PLOS ONE (peer-reviewed journal) 10(4): e0119470; received 31 Aug 2014, accepted 23 Jan 2015, academic editor Qinghui Zhang named; indexed in PubMed (PMID 25875374) and PMC (PMC4398549); CC BY; no correction, retraction or expression of concern seen",
+    "citation": "Kawchuk et al. (2015). Real-Time Visualization of Joint Cavitation. PLoS ONE 10(4): e0119470. doi:10.1371/journal.pone.0119470"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "BIOMECHANICS · 2015",
+      "title": "We filmed a knuckle crack inside an MRI.",
+      "body": "For decades the pop was blamed on a bubble bursting. Real-time MRI showed the opposite: the sound comes as a gas pocket **forms**."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "Ten knuckles. One volunteer.",
+      "steps": [
+        "A volunteer who could crack his knuckles lay in an MRI scanner with one finger in a **tube-shaped finger trap**.",
+        "A cable through the magnet slowly **pulled the finger** until the knuckle popped. He did this for 10 knuckles.",
+        "The scanner filmed the joint at **3.2 frames per second**, plus still 3D scans before and after."
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #1",
+      "title": "The crack is faster than the camera.",
+      "body_before": "All 10 knuckles cracked. Every time, the joint suddenly sprang apart and a dark empty pocket appeared.",
+      "value": "<310 ms",
+      "caption": "every crack happened within a single MRI frame",
+      "body": "Before the pull, still scans showed **no gas pocket** in the joint."
+    },
+    {
+      "type": "bars",
+      "label": "Finding #2",
+      "title": "The joint gap about doubles in a snap.",
+      "subtitle": "Average space between the joint surfaces, right before and right after the sudden separation",
+      "bars": [
+        {
+          "label": "Before",
+          "value": 0.93,
+          "display": "0.93 mm"
+        },
+        {
+          "label": "After",
+          "value": 1.89,
+          "display": "1.89 mm"
+        }
+      ],
+      "takeaway": "After the pull was released, the resting gap showed **no significant change** from before the test."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "The bubble didn't burst. It stayed.",
+      "body": "The old theory said the sound comes from a bubble collapsing. But here the pocket **stayed visible after the pop** while the finger was still pulled.",
+      "stats": [
+        {
+          "value": "10/10",
+          "caption": "knuckles showed the gas pocket form at the moment of the crack"
+        },
+        {
+          "value": "0",
+          "caption": "times the pocket was seen collapsing when the crack happened"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "The pop is a pocket being born.",
+      "body": "As the joint surfaces suddenly separate, pressure drops and dissolved gas forms a cavity. The authors say this fits **tribonucleation**, now seen in a living body.",
+      "box_label": "Still unsolved",
+      "box_text": "Why it's so loud. Lab versions of this effect make small sounds; a knuckle can be heard across a room."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Hold your applause…",
+      "items": [
+        {
+          "bold": "One person.",
+          "text": "All 10 knuckles came from a single adult man, scanned in two sessions."
+        },
+        {
+          "bold": "Force not measured.",
+          "text": "The pulling force couldn't be measured, so it likely differed per finger."
+        },
+        {
+          "bold": "Partial view.",
+          "text": "The 5 mm MRI slice showed the middle of the joint, not the whole thing."
+        },
+        {
+          "bold": "Funding.",
+          "text": "Imaging was paid for by the Canadian Chiropractic Research Foundation."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Next time someone says \"stop popping that bubble\"…",
+      "box_label": "Scientifically accurate replies",
+      "rows": [
+        {
+          "left": "\"I'm not popping it.\"",
+          "right": "True"
+        },
+        {
+          "left": "\"I'm creating it.\"",
+          "right": "Also true"
+        },
+        {
+          "left": "\"In under 310 ms.\"",
+          "right": "Show-off"
+        }
+      ],
+      "kicker": "Technically, you're not cracking. You're tribonucleating."
+    }
+  ],
+  "caption": "The knuckle crack was caught on camera, from the inside 🫰\n\nIn a peer-reviewed 2015 study, a volunteer had 10 of his knuckles slowly pulled apart inside an MRI scanner filming at 3.2 frames per second. All 10 cracked, each within a single frame, as the joint sprang apart (average gap 0.93 mm to 1.89 mm) and a gas pocket suddenly formed. The pocket stayed visible after the pop, so the authors link the crack to the cavity forming, not to a bubble bursting.\n\nThe fine print: just one participant, the pulling force wasn't measured, the scan only showed the middle of the joint, and imaging was funded by the Canadian Chiropractic Research Foundation.\n\nSource: Kawchuk GN, Fryer J, Jaremko JL, Zeng H, Rowe L, Thompson R (2015). Real-Time Visualization of Joint Cavitation. PLoS ONE 10(4): e0119470. doi:10.1371/journal.pone.0119470",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#knucklecracking",
+    "#mri",
+    "#biomechanics"
+  ]
+}
