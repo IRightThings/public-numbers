@@ -1,0 +1,138 @@
+{
+  "slug": "reindeer-blue-winter-eyes",
+  "date": "2026-12-23",
+  "theme": "auto",
+  "study": {
+    "title": "Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer",
+    "authors": "Stokkan K-A, Folkow L, Dukes J, Neveu M, Hogg C, Siefken S, Dakin SC, Jeffery G",
+    "journal": "Proceedings of the Royal Society B",
+    "year": 2013,
+    "doi": "10.1098/rspb.2013.2451",
+    "url": "https://discovery-pp.ucl.ac.uk/1424253/1/Proc._R._Soc._B-2013-Stokkan-.pdf",
+    "peer_review_evidence": "Research article in Proc. R. Soc. B (peer-reviewed Royal Society journal) 280(1773): 20132451; received 19 Sep 2013, accepted 3 Oct 2013, published 30 Oct 2013 (typeset published PDF); UiT Munin record lists it as journal article, peer reviewed, published version; indexed in PubMed (PMID 24174115) and PMC (PMC3826237) per search results; CC BY 3.0; no retraction, correction or expression of concern seen",
+    "citation": "Stokkan et al. (2013). Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer. Proc. R. Soc. B 280: 20132451. doi:10.1098/rspb.2013.2451"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "BIOLOGY · 2013",
+      "title": "Reindeer eyes turn blue for winter.",
+      "body": "In Arctic Norway, the mirror at the back of a reindeer's eye shifts from **gold in summer to deep blue in winter**, likely a trick for months of near-darkness."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "Summer eyes vs winter eyes.",
+      "steps": [
+        "Researchers in Tromsø, Norway (70°N) studied reindeer from Sami herds **around the summer and winter solstices**.",
+        "They measured the color and reflection of the **tapetum lucidum**, the shiny layer that makes animal eyes glow at night.",
+        "They also recorded **retinal responses to light** and **eye pressure**, and imaged the layer's collagen fibers."
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #1",
+      "title": "Winter eyes send less light back out.",
+      "subtitle": "Share of light reflected straight back out through the retina",
+      "bars": [
+        {
+          "label": "Summer (gold)",
+          "value": 95,
+          "display": "95%+"
+        },
+        {
+          "label": "Winter (blue)",
+          "value": 40,
+          "display": "40%"
+        }
+      ],
+      "takeaway": "Summer gold peaks at **541 nm**, winter blue at **444 nm**. In winter, more light scatters around inside the eye."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #2",
+      "title": "Blue winter retinas are more sensitive.",
+      "body": "In light-response tests on dark-adapted, anesthetized animals, winter eyes reacted much more strongly to flashes.",
+      "stats": [
+        {
+          "value": "4×+",
+          "caption": "bigger b-wave (a key retinal signal) in winter eyes in the team's recordings"
+        },
+        {
+          "value": "~1,000×",
+          "caption": "dimmer: winter eyes still responded to flashes up to 3 log units below summer eyes' threshold"
+        }
+      ]
+    },
+    {
+      "type": "big",
+      "label": "Finding #3",
+      "title": "The color comes from squeezed fibers.",
+      "body_before": "The tapetum's packed collagen fibers act like a mirror: their spacing sets which color bounces back.",
+      "value": "43 vs 26",
+      "caption": "nm between collagen fibers on average, summer vs winter",
+      "body": "Winter pupils stay wide open, which may block drainage: eye pressure was **18.1 mmHg vs 13.3** in summer. Pressing a tapetum in the lab turned it blue at once."
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "A seasonal mirror, built for the dark.",
+      "body": "The authors call it the first known retinal structure that adapts to seasonal light. Extra sensitivity costs **some sharpness**, but may help spot moving predators in polar night.",
+      "box_label": "Still open",
+      "box_text": "The team says the chain from pressure to fiber spacing to color to sight isn't proven yet. Key experiments remain."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you check Rudolph's pupils…",
+      "items": [
+        {
+          "bold": "Small samples.",
+          "text": "Some tests used just 4 to 8 eyes or animals per season."
+        },
+        {
+          "bold": "Links not proven.",
+          "text": "The authors stress they have not proven the functional relationships they propose."
+        },
+        {
+          "bold": "A puzzle remains.",
+          "text": "Fresh blue winter eyes didn't turn gold when opened and pressure dropped."
+        },
+        {
+          "bold": "Different herds.",
+          "text": "Winter animals came from a remote island; many eyes were collected at routine slaughter."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Rudolph's nose gets the fame. His eyes do the work.",
+      "box_label": "Reindeer eye-color forecast",
+      "rows": [
+        {
+          "left": "Midsummer",
+          "right": "Gold, 541 nm"
+        },
+        {
+          "left": "Midwinter",
+          "right": "Deep blue, 444 nm"
+        },
+        {
+          "left": "Christmas Eve",
+          "right": "Blue, pupils wide open"
+        }
+      ],
+      "kicker": "Blue-eyed for the holidays. Strictly for science."
+    }
+  ],
+  "caption": "Reindeer eyes literally change color for winter 🦌\n\nIn a peer-reviewed 2013 study, researchers in Arctic Norway found that the reflective layer behind reindeer retinas is golden in summer but deep blue in winter. Summer eyes reflected more than 95% of light straight back out, winter eyes only 40%, and winter retinas responded far more strongly to dim flashes. The color shift tracked tighter-packed collagen fibers (about 26 vs 43 nm apart) and higher eye pressure in winter (18.1 vs 13.3 mmHg), possibly from pupils that stay wide open all winter.\n\nThe fine print: small samples (some tests used 4 to 8 eyes or animals per season), and the authors stress the links between pressure, color and vision are not yet proven.\n\nSource: Stokkan K-A, Folkow L, Dukes J, Neveu M, Hogg C, Siefken S, Dakin SC, Jeffery G (2013). Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer. Proceedings of the Royal Society B 280: 20132451. doi:10.1098/rspb.2013.2451",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#reindeer",
+    "#animalvision",
+    "#arctic"
+  ]
+}

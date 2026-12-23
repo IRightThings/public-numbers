@@ -130,5 +130,16 @@
     "peer_review_evidence": "Research article in PLOS ONE (peer-reviewed journal) 10(4): e0119470; received 31 Aug 2014, accepted 23 Jan 2015, academic editor Qinghui Zhang named; indexed in PubMed (PMID 25875374) and PMC (PMC4398549); CC BY; no correction, retraction or expression of concern seen",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhQvnVUlnG8/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from PMC full text (PMC4398549). Christmas-spirit fMRI study (BMJ 2015) rejected: compares groups by ethnicity/culture."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "reindeer-blue-winter-eyes",
+    "theme": "editorial_serif",
+    "field": "animal biology / vision",
+    "study": "Stokkan et al. (2013). Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer. Proc. R. Soc. B 280: 20132451. doi:10.1098/rspb.2013.2451",
+    "doi": "10.1098/rspb.2013.2451",
+    "peer_review_evidence": "Research article in Proc. R. Soc. B (peer-reviewed Royal Society journal) 280(1773): 20132451; received 19 Sep 2013, accepted 3 Oct 2013, published 30 Oct 2013 (typeset published PDF); UiT Munin record lists it as journal article, peer reviewed, published version; indexed in PubMed (PMID 24174115) and PMC (PMC3826237) per search results; CC BY 3.0; no retraction, correction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhTU7XPEdSv/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from the typeset published PDF on UCL Discovery (PubMed and PMC pages blocked this run; UiT Munin record confirms peer-reviewed published version). Paper's internal inconsistencies (reflection drop 60% vs 50%; pupil areas 30/350 vs 25/336 mm2) avoided on slides."
   }
 ]
