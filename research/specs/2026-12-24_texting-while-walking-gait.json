@@ -1,0 +1,143 @@
+{
+  "slug": "texting-while-walking-gait",
+  "date": "2026-12-24",
+  "theme": "auto",
+  "study": {
+    "title": "Texting and Walking: Strategies for Postural Control and Implications for Safety",
+    "authors": "Schabrun SM, van den Hoorn W, Moorcroft A, Greenland C, Hodges PW",
+    "journal": "PLoS ONE",
+    "year": 2014,
+    "doi": "10.1371/journal.pone.0084312",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3898913/",
+    "peer_review_evidence": "Research article in PLoS ONE 9(1): e84312 (peer-reviewed journal); full text in PMC (PMC3898913, PMID 24465402); EurekAlert release 463158 labelled 'Peer-Reviewed Publication'; university record lists 'Article, peer-review'. Only notice is a correction (PLoS ONE e91489) replacing a distorted Figure 1; no retraction or expression of concern.",
+    "citation": "Schabrun et al. (2014). Texting and Walking: Strategies for Postural Control and Implications for Safety. PLoS ONE 9: e84312. doi:10.1371/journal.pone.0084312"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "BIOMECHANICS · 2014",
+      "title": "Texting makes you walk slower and wobblier.",
+      "body": "Researchers filmed 26 people walking with and without their phones. Typing a text **slowed them down**, stiffened their posture and pulled them off a straight line."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "26 people. 8.5 metres. One famous sentence.",
+      "steps": [
+        "Each person walked a straight 8.5 m path three ways: **phone away**, **reading** a text, and **typing** one.",
+        "The typing task: \"the quick brown fox jumps over the lazy dog\". Three tries per condition, in random order.",
+        "**8 motion-capture cameras** tracked markers on the head, chest, pelvis and heels."
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #1",
+      "title": "Typing put the brakes on.",
+      "subtitle": "Average walking speed, metres per second",
+      "bars": [
+        {
+          "label": "Phone away",
+          "value": 1.33,
+          "display": "1.33"
+        },
+        {
+          "label": "Reading",
+          "value": 1.16,
+          "display": "1.16"
+        },
+        {
+          "label": "Typing",
+          "value": 1.01,
+          "display": "1.01"
+        }
+      ],
+      "takeaway": "Typing cut walking speed by **about a quarter**. Strides also got shorter: 1.15 m vs 1.35 m."
+    },
+    {
+      "type": "big",
+      "label": "Finding #2",
+      "title": "Head down, body locked.",
+      "body_before": "Walking normally, heads were held roughly level. With a phone in hand, they dropped:",
+      "value": "~32°",
+      "caption": "average downward head tilt while typing (about 29° while reading)",
+      "body": "Head and chest also moved **more as one block**, and the trunk twisted about a third less: a stiffer way of walking."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "Drifting off course.",
+      "body": "While typing, people **drifted further sideways** from a straight line, and their foot placement varied more from step to step.",
+      "stats": [
+        {
+          "value": "10 vs 7 cm",
+          "caption": "average sideways drift while typing vs walking with the phone away"
+        },
+        {
+          "value": "9 of 26",
+          "caption": "said they'd already had an accident while texting: falls, trips or collisions"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "Fine in a quiet lab. A street is not a quiet lab.",
+      "body": "Young, healthy people coped on a clear path. The authors warn this **stiffer, slower walk** could be a problem when something unexpected happens.",
+      "box_label": "Open questions",
+      "box_text": "Do people who are good at multitasking walk better with a phone? And how does past accident history fit in?"
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you blame your phone…",
+      "items": [
+        {
+          "bold": "Small, young sample.",
+          "text": "26 healthy adults (average age 29, only 7 men)."
+        },
+        {
+          "bold": "Lab, not traffic.",
+          "text": "A straight, clear 8.5 m path with no obstacles, cars or crowds."
+        },
+        {
+          "bold": "Accidents self-reported.",
+          "text": "The 9 of 26 figure is people's own recall, not proof texting caused them."
+        },
+        {
+          "bold": "Skill not measured.",
+          "text": "Nobody tested how good each person was at doing two things at once."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Introducing pedestrian speed classes.",
+      "box_label": "Average speed, metres per second",
+      "rows": [
+        {
+          "left": "Phone in pocket",
+          "right": "1.33"
+        },
+        {
+          "left": "Reading a text",
+          "right": "1.16"
+        },
+        {
+          "left": "Typing about a quick brown fox",
+          "right": "1.01"
+        }
+      ],
+      "kicker": "The fox was quick. You, typing about it, were not."
+    }
+  ],
+  "caption": "Your walk changes the second you start typing 📱\n\nIn a peer-reviewed 2014 study, 26 people walked a straight 8.5 m path with their phone away, while reading a text, and while typing one, tracked by 8 motion-capture cameras. Typing cut average walking speed from 1.33 to 1.01 m/s (about a quarter slower), heads tilted down about 32°, head and chest moved more stiffly as one block, and people drifted further sideways from a straight line. 9 of the 26 said they'd previously had an accident while texting.\n\nThe fine print: a small sample of young, healthy adults, a clear lab path with no traffic or obstacles, and accident history was self-reported.\n\nSource: Schabrun SM, van den Hoorn W, Moorcroft A, Greenland C, Hodges PW (2014). Texting and Walking: Strategies for Postural Control and Implications for Safety. PLoS ONE 9(1): e84312. doi:10.1371/journal.pone.0084312",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#biomechanics",
+    "#walking",
+    "#smartphones"
+  ]
+}

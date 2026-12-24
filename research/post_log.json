@@ -141,5 +141,16 @@
     "peer_review_evidence": "Research article in Proc. R. Soc. B (peer-reviewed Royal Society journal) 280(1773): 20132451; received 19 Sep 2013, accepted 3 Oct 2013, published 30 Oct 2013 (typeset published PDF); UiT Munin record lists it as journal article, peer reviewed, published version; indexed in PubMed (PMID 24174115) and PMC (PMC3826237) per search results; CC BY 3.0; no retraction, correction or expression of concern seen",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhTU7XPEdSv/ ; account switched back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from the typeset published PDF on UCL Discovery (PubMed and PMC pages blocked this run; UiT Munin record confirms peer-reviewed published version). Paper's internal inconsistencies (reflection drop 60% vs 50%; pupil areas 30/350 vs 25/336 mm2) avoided on slides."
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "texting-while-walking-gait",
+    "theme": "pop_poster",
+    "field": "everyday life / biomechanics",
+    "study": "Schabrun et al. (2014). Texting and Walking: Strategies for Postural Control and Implications for Safety. PLoS ONE 9: e84312. doi:10.1371/journal.pone.0084312",
+    "doi": "10.1371/journal.pone.0084312",
+    "peer_review_evidence": "Research article in PLoS ONE 9(1): e84312 (peer-reviewed journal); full text in PMC (PMC3898913, PMID 24465402); EurekAlert release 463158 labelled 'Peer-Reviewed Publication'; university record lists 'Article, peer-review'. Only notice is a correction (PLoS ONE e91489) replacing a distorted Figure 1; no retraction or expression of concern.",
+    "posted": true,
+    "note": "Posted to @et.al.science via Chrome; 8 slides, 4:5, Facebook share OFF, AI label off. EurekAlert listing fetch was blocked (permission timeout); study found via WebSearch. Numbers checked against PMC3898913 Tables 2-3 and text."
   }
 ]
