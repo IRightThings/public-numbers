@@ -152,5 +152,16 @@
     "peer_review_evidence": "Research article in PLoS ONE 9(1): e84312 (peer-reviewed journal); full text in PMC (PMC3898913, PMID 24465402); EurekAlert release 463158 labelled 'Peer-Reviewed Publication'; university record lists 'Article, peer-review'. Only notice is a correction (PLoS ONE e91489) replacing a distorted Figure 1; no retraction or expression of concern.",
     "posted": true,
     "note": "Posted to @et.al.science via Chrome; 8 slides, 4:5, Facebook share OFF, AI label off. EurekAlert listing fetch was blocked (permission timeout); study found via WebSearch. Numbers checked against PMC3898913 Tables 2-3 and text."
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "undervaluing-gratitude-letters",
+    "theme": "blueprint",
+    "field": "psychology / social behaviour",
+    "study": "Kumar & Epley (2018). Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation. Psychol. Sci. 29: 1423-1435. doi:10.1177/0956797618772506",
+    "doi": "10.1177/0956797618772506",
+    "peer_review_evidence": "Research article in Psychological Science 29(9): 1423-1435 (SAGE/APS peer-reviewed journal); typeset article states Received 8/2/17, Revision accepted 3/25/18, action editor Bill von Hippel; EurekAlert release 919998 (4 Sep 2018) labelled 'Peer-Reviewed Publication'; listed in PubMed (PMID 29949445); preregistered, open data/materials badges; no retraction, correction or expression of concern found",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhYemGUFnh6/ ; account switched back to public_numbers. EurekAlert listing fetch refused (permission not answered); study found via WebSearch; numbers from the typeset published PDF (author-hosted). PubMed page returned only a stub. Exp 1 mood means avoided on slides (scale ambiguous in text)."
   }
 ]

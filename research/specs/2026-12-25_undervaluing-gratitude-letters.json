@@ -1,0 +1,138 @@
+{
+  "slug": "undervaluing-gratitude-letters",
+  "date": "2026-12-25",
+  "theme": "auto",
+  "study": {
+    "title": "Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation",
+    "authors": "Kumar A, Epley N",
+    "journal": "Psychological Science",
+    "year": 2018,
+    "doi": "10.1177/0956797618772506",
+    "url": "https://static1.squarespace.com/static/5394dfa6e4b0d7fc44700a04/t/5b9accf888251bd162f4d30f/1536871672114/Kumar+Epley+%282018%29+Undervaluing+gratitude+Psych+Science.pdf",
+    "peer_review_evidence": "Research article in Psychological Science 29(9): 1423-1435 (SAGE/APS peer-reviewed journal); typeset article states Received 8/2/17, Revision accepted 3/25/18, action editor Bill von Hippel; EurekAlert release 919998 (4 Sep 2018) labelled 'Peer-Reviewed Publication'; listed in PubMed (PMID 29949445); preregistered, open data/materials badges; no retraction, correction or expression of concern found",
+    "citation": "Kumar & Epley (2018). Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation. Psychol. Sci. 29: 1423-1435. doi:10.1177/0956797618772506"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Peer-reviewed study",
+      "kicker": "PSYCHOLOGY · 2018",
+      "title": "Your thank-you note hits harder than you think.",
+      "body": "People who wrote gratitude letters **underestimated** how good recipients would feel, and overestimated how awkward it would be."
+    },
+    {
+      "type": "text",
+      "label": "The experiment",
+      "title": "Write a thank-you. Guess the reaction. Check.",
+      "steps": [
+        "**107 MBA students** each wrote a letter to someone who had touched their life in a meaningful way, then sent it.",
+        "Writers predicted how the recipient would feel: **surprised? happy? awkward?** Each was rated on a numbered scale.",
+        "**80 recipients** later reported how they actually felt, so guesses could be checked against reality."
+      ]
+    },
+    {
+      "type": "bars",
+      "label": "Finding #1",
+      "title": "Recipients were more surprised than expected.",
+      "subtitle": "How surprised to get the letter (0 = not at all, 10 = extremely)",
+      "bars": [
+        {
+          "label": "Writers' guess",
+          "value": 6.01,
+          "display": "6.0"
+        },
+        {
+          "label": "Recipients' answer",
+          "value": 7.88,
+          "display": "7.9"
+        }
+      ],
+      "takeaway": "Recipients also felt **more positive** than writers predicted, a gap seen across the study's experiments."
+    },
+    {
+      "type": "big",
+      "label": "Finding #2",
+      "title": "Less awkward than writers feared.",
+      "body_before": "Writers guessed how awkward recipients would feel after reading (0 to 10 scale). Their average guess was about 3.",
+      "value": "~2/10",
+      "caption": "how awkward recipients actually reported feeling (1.95 on average)",
+      "body": "Writers overestimated the awkwardness, which may be one reason people hold back."
+    },
+    {
+      "type": "stats",
+      "label": "Finding #3",
+      "title": "We grade our own words too harshly.",
+      "body": "In a later, preregistered study (78 recipients), writers predicted how **articulate and warm** their letter would seem. Same 0–10 scale.",
+      "stats": [
+        {
+          "value": "7.0 → 9.3",
+          "caption": "Articulate, \"words just right\": writers' guess vs recipients' rating"
+        },
+        {
+          "value": "8.4 → 9.5",
+          "caption": "Warm and sincere: writers' guess vs recipients' rating"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "Why it matters",
+      "title": "A small barrier may block a kind act.",
+      "body": "Writers fretted over **how well they'd word it**, and that is where they underestimated themselves most. Writing also lifted their own mood above normal.",
+      "box_label": "Open questions",
+      "box_text": "Does this hold for other groups, spoken thanks or texts? The authors note written messages may convey sincerity less clearly."
+    },
+    {
+      "type": "list",
+      "label": "The fine print",
+      "title": "Before you grab the stationery…",
+      "items": [
+        {
+          "bold": "Who was studied.",
+          "text": "Mostly MBA students and paid lab or online participants, writing to people of their choosing."
+        },
+        {
+          "bold": "Not everyone replied.",
+          "text": "Response rates ranged from 63% to 87% of contacted recipients."
+        },
+        {
+          "bold": "Self-reports.",
+          "text": "Feelings were rated on scales, not observed, and only short-term."
+        },
+        {
+          "bold": "Cause unclear.",
+          "text": "Worries about articulateness were measured, not manipulated, so their causal role isn't proven."
+        }
+      ]
+    },
+    {
+      "type": "joke",
+      "label": "Our take",
+      "title": "Your inner critic is a harsh grader. Recipients aren't.",
+      "box_label": "Thank-you note report card",
+      "rows": [
+        {
+          "left": "Grade you expect",
+          "right": "7.0 / 10"
+        },
+        {
+          "left": "Grade they give",
+          "right": "9.3 / 10"
+        },
+        {
+          "left": "Awkwardness feared vs felt",
+          "right": "3 vs 2"
+        }
+      ],
+      "kicker": "Holiday homework: write the note. The prose is fine."
+    }
+  ],
+  "caption": "That thank-you note you keep putting off? It lands better than you think ✉️\n\nIn a peer-reviewed 2018 study, 107 MBA students wrote letters of gratitude and predicted how recipients would react. The 80 recipients who replied were more surprised (7.9 vs a predicted 6.0 out of 10), felt more positive, and felt less awkward (about 2 vs a predicted 3 out of 10) than writers expected. In a later study, writers guessed their letter would seem about 7.0/10 articulate; recipients rated it 9.3.\n\nThe fine print: participants were mostly MBA students and paid volunteers, not every recipient responded (63–87%), feelings were self-reported, and the role of worries about wording was measured rather than tested directly.\n\nSource: Kumar A, Epley N (2018). Undervaluing Gratitude: Expressers Misunderstand the Consequences of Showing Appreciation. Psychological Science 29(9): 1423–1435. doi:10.1177/0956797618772506",
+  "hashtags": [
+    "#science",
+    "#research",
+    "#psychology",
+    "#gratitude",
+    "#thankyou"
+  ]
+}
