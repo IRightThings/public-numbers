@@ -163,5 +163,16 @@
     "peer_review_evidence": "Research article in Psychological Science 29(9): 1423-1435 (SAGE/APS peer-reviewed journal); typeset article states Received 8/2/17, Revision accepted 3/25/18, action editor Bill von Hippel; EurekAlert release 919998 (4 Sep 2018) labelled 'Peer-Reviewed Publication'; listed in PubMed (PMID 29949445); preregistered, open data/materials badges; no retraction, correction or expression of concern found",
     "posted": true,
     "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhYemGUFnh6/ ; account switched back to public_numbers. EurekAlert listing fetch refused (permission not answered); study found via WebSearch; numbers from the typeset published PDF (author-hosted). PubMed page returned only a stub. Exp 1 mood means avoided on slides (scale ambiguous in text)."
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "nature-120-minutes-week",
+    "theme": "sage_calm",
+    "field": "nature / health & wellbeing",
+    "study": "White et al. (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Sci. Rep. 9: 7730. doi:10.1038/s41598-019-44097-3",
+    "doi": "10.1038/s41598-019-44097-3",
+    "peer_review_evidence": "Research article in Scientific Reports 9: 7730 (peer-reviewed Nature Portfolio journal); PMC full text (PMC6565732) lists Received 8 May 2018, Accepted 8 May 2019, published 13 Jun 2019; indexed in PubMed (PMID 31197192); CC BY 4.0; no correction, retraction or expression of concern seen",
+    "posted": true,
+    "note": "Scheduled run; 8 slides, 4:5 crop, Facebook share OFF, AI label OFF (both switches aria-checked=false); post https://www.instagram.com/et.al.science/p/DhbDcwGFmxE/ ; Chrome had been on anonymous_aaren, switched to et.al.science to post, then back to public_numbers. EurekAlert listing skipped; study found via WebSearch; numbers from PMC full text (PMC6565732): Table 1 weighted % good health, Table 2 adjusted ORs (1.59 health, 1.23 wellbeing at 120-179 min), sample shares computed from Table 1 counts. Earworm study (Jakubowski 2017) rejected: paper full text not readable this run."
   }
 ]
