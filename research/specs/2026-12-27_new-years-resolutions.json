@@ -1,0 +1,89 @@
+{
+ "slug": "new-years-resolutions",
+ "date": "2026-12-27",
+ "theme": "auto",
+ "study": {
+  "title": "A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals",
+  "authors": "Oscarsson M, Carlbring P, Andersson G, Rozental A",
+  "journal": "PLoS ONE",
+  "year": 2020,
+  "doi": "10.1371/journal.pone.0234097",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+  "peer_review_evidence": "Research article in PLoS ONE 15(12): e0234097 (peer-reviewed journal; academic editor Justin C Brown); PMC full text (PMC7725288) lists Received 3 Dec 2019, Accepted 18 May 2020, published 9 Dec 2020; indexed in PubMed (PMID 33296385); CC BY 4.0; no correction, retraction or expression of concern seen on the PMC page",
+  "citation": "Oscarsson et al. (2020). A large-scale experiment on New Year's resolutions: approach-oriented goals are more successful than avoidance-oriented goals. PLoS ONE 15(12): e0234097. doi:10.1371/journal.pone.0234097"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "HABITS · 2020",
+   "title": "Do New Year's resolutions actually work?",
+   "body": "1,066 people made one and were tracked for a **whole year**."
+  },
+  {
+   "type": "big",
+   "label": "The finding",
+   "title": "A year later, more than half said they kept it.",
+   "body_before": "",
+   "value": "55%",
+   "caption": "of those who replied felt successful at 12 months",
+   "body": ""
+  },
+  {
+   "type": "bars",
+   "label": "The trick",
+   "title": "Aim to start something, not to quit something.",
+   "subtitle": "Felt successful after one year",
+   "bars": [
+    {
+     "label": "Do more of X",
+     "value": 58.9,
+     "display": "58.9%"
+    },
+    {
+     "label": "Stop doing Y",
+     "value": 47.1,
+     "display": "47.1%"
+    }
+   ],
+   "takeaway": "**Approach goals** beat avoidance goals."
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you rewrite your list…",
+   "items": [
+    {
+     "bold": "Self-rated success.",
+     "text": "Nobody checked what people actually did."
+    },
+    {
+     "bold": "Swedish-speaking volunteers,",
+     "text": "maybe extra motivated."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Old: Stop eating cookies. New: Start eating vegetables.",
+   "box_label": "Same goal",
+   "rows": [],
+   "kicker": "Better odds. The cookies remain nervous."
+  }
+ ],
+ "caption": "Do New Year's resolutions actually work? A one-year experiment says more often than you'd think 🎯\n\nIn a peer-reviewed 2020 study, 1,066 Swedish-speaking adults made a New Year's resolution and were followed for a year. At 12 months, 55% of those who answered considered themselves successful. Resolutions framed as doing something (approach goals) went better than ones framed as stopping something (avoidance goals): 58.9% vs 47.1% felt successful. The most common resolutions were about physical health (33%), weight loss (20%) and eating habits (13%).\n\nThe fine print: success was self-rated, with no outside check of behaviour. Participants were self-selected volunteers recruited online and through Swedish news outlets, who may be more motivated than most. About 69% answered the final follow-up. Three of the authors receive royalties for a book on New Year's resolutions based partly on this study.\n\nSend this to the friend who's already writing their 2027 list.\n\nSource: Oscarsson M, Carlbring P, Andersson G, Rozental A (2020). A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals. PLoS ONE 15(12): e0234097. doi:10.1371/journal.pone.0234097",
+ "hashtags": [
+  "#science",
+  "#newyearsresolution",
+  "#habits",
+  "#psychology",
+  "#goals"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "The resolution trick that worked better",
+  "mood": "hopeful"
+ },
+ "theme_used": "tabloid"
+}
