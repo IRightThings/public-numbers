@@ -29,7 +29,7 @@
       "FDA: 30 more days to comment on GRAS proposed rule"
     ],
     "posted": true,
-    "note": "Posted by scheduled run to @register_daily; Facebook share off, AI label off. Picked different docs from the earlier unposted test reel (not reposted)."
+    "note": "Posted by scheduled run to @register_daily; Facebook share off, AI label off. Picked different docs from the earlier unposted test reel (not reposted). Weekly review Dec 27, 2026: this Reel is no longer on the live profile; only the carousel version is."
   },
   {
     "date": "2026-12-09",
@@ -129,7 +129,7 @@
       "FMCSA: NYC bus idling"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/Dg-pGxwkpLD/"
   },
   {
     "date": "2026-12-16",
@@ -141,7 +141,7 @@
       "FTC: appliance labels petition"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhBN4sWkkfG/"
   },
   {
     "date": "2026-12-17",
@@ -153,7 +153,7 @@
       "NIST: deepfake detection"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhDysaNknen/"
   },
   {
     "date": "2026-12-18",
@@ -165,7 +165,7 @@
       "FWS: endangered species"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhGXixrkhkI/"
   },
   {
     "date": "2026-12-21",
@@ -177,7 +177,7 @@
       "APHIS: mamey sapote imports"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhOF9Tjkkjp/"
   },
   {
     "date": "2026-12-22",
@@ -189,7 +189,7 @@
       "NRC: nuclear permit"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhQq2DWElMj/"
   },
   {
     "date": "2026-12-23",
@@ -201,6 +201,15 @@
       "APHIS: Hawaii limes"
     ],
     "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhTQB1kEls0/"
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "no-post-2026-12-24",
+    "format": "carousel",
+    "documents": [],
+    "headlines": [],
+    "posted": false,
+    "note": "Added by the weekly review Dec 27, 2026: nothing on the live profile for this day and the run left no log. Reason unknown; whether an issue was published could not be checked."
   }
 ]

@@ -44,3 +44,13 @@ Don't change hook style or length on Public Numbers while this runs. Don't add t
 (The weekly review adds dated lines here. Keep the newest 12.)
 - 2026-12-27: On Public Numbers, Reels either stop near 7-19 views or reach 110-139. No topic pattern is clear yet; none got a
   send, save or follow in the two checked, so the first screen and the ending need work before the topics do.
+- 2026-12-27 (Public Numbers): 14 Reels so far. The 7 on money (gas, fares, pay, housing, farm income, debt interest, electricity) averaged
+  8 viewers, best 24. The 7 on life in the US (murder rate, traffic deaths, weather, overdoses, population, life expectancy, schools)
+  averaged 84, and five passed 100. Only 143 viewers this week and the groups were drawn after the fact, so treat it as a lead, not a
+  rule. **Change:** mix both groups every week, put both in the voiced and the silent days so the voice test stays fair, and log
+  `topic_group` (money / life). Hook style and length stay as they are until the voice verdict.
+- 2026-12-27 (Public Numbers): reach is not the only problem. The five Reels that passed 100 viewers earned 2 likes and no saves, sends or
+  follows between them. The "send this to" line only started Dec 27, so give it time before rewording it.
+- 2026-12-27 (Et Al., Register Daily, Daily Scam Alerts): 3, 5 and 3 viewers this week, nearly all followers. Too few to compare topics,
+  hooks or lengths. Two of the three posted their first Reel today; Register Daily's is still to come. **No changes**, so the effect of
+  moving to Reels can be seen alone. Judge it at the same post age, not on day one.

@@ -56,5 +56,559 @@
    "12-24 electricity": 8,
    "12-25 school enrollment": 110
   }
+ },
+ {
+  "date": "2026-12-27",
+  "window": "weekly review, evening",
+  "note": "First weekly review. The previous entry is a baseline from earlier the same day with 30-day figures only, so week-on-week comparison starts next Sunday. Per-post figures are lifetime; Instagram's web insights showed no average watch time.",
+  "pages": {
+   "public_numbers": {
+    "followers": 6,
+    "last_7_days": {
+     "views": 167,
+     "viewers": 143,
+     "non_follower_views_pct": 91,
+     "interactions": 1,
+     "profile_visits": 3
+    },
+    "last_30_days": {
+     "views": 723,
+     "viewers": 593,
+     "non_follower_views_pct": 93.8,
+     "interactions": 4,
+     "profile_visits": 16
+    },
+    "posts": [
+     {
+      "date": "2026-12-08",
+      "topic": "murder rate",
+      "code": null,
+      "views": 131,
+      "viewers": 112,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-09",
+      "topic": "gas prices",
+      "code": "DgvqFfny-wV",
+      "views": 4,
+      "viewers": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-10",
+      "topic": "airline fares",
+      "code": "Dgxq7cTS5GY",
+      "views": 7,
+      "viewers": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-11",
+      "topic": "traffic deaths",
+      "code": "Dg1I9uXyfMn",
+      "views": 112,
+      "viewers": 102,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-14",
+      "topic": "real pay",
+      "code": "Dg7-K5tSf2n",
+      "views": 8,
+      "viewers": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-15",
+      "topic": "warmest fall",
+      "code": "Dg-i7H7S12k",
+      "views": 140,
+      "viewers": 117,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-16",
+      "topic": "overdose deaths",
+      "code": "DhBHrOqyrbg",
+      "views": 36,
+      "viewers": 32,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-17",
+      "topic": "states losing population",
+      "code": "DhDsljHy6hC",
+      "views": 114,
+      "viewers": 104,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-18",
+      "topic": "single-family starts",
+      "code": "DhGRUUWSJ0m",
+      "views": 8,
+      "viewers": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-21",
+      "topic": "farm income",
+      "code": "DhN_q1YyayR",
+      "views": 25,
+      "viewers": 24,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-22",
+      "topic": "interest on debt",
+      "code": "DhQkkhWSVC8",
+      "views": 16,
+      "viewers": 12,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-23",
+      "topic": "life expectancy",
+      "code": "DhTJkYCyGXV",
+      "views": 19,
+      "viewers": 16,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     },
+     {
+      "date": "2026-12-24",
+      "topic": "electricity prices",
+      "code": "DhVuN1RSHA4",
+      "views": 8,
+      "viewers": 6,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "money"
+     },
+     {
+      "date": "2026-12-25",
+      "topic": "school enrollment",
+      "code": "DhYS8wMSJyf",
+      "views": 110,
+      "viewers": 102,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0,
+      "topic_group": "life"
+     }
+    ],
+    "computed": {
+     "followers_gained_since_last_entry": 0,
+     "posts_this_week": 5,
+     "mean_viewers_per_post_this_week": 32.0,
+     "sends_per_viewer": 0.0,
+     "follows_per_1000_viewers": 0.0
+    }
+   },
+   "et.al.science": {
+    "followers": 7,
+    "last_7_days": {
+     "views": 49,
+     "viewers": 3,
+     "non_follower_views_pct": 2,
+     "interactions": 1,
+     "profile_visits": 6
+    },
+    "last_30_days": {
+     "views": 105,
+     "viewers": 4,
+     "non_follower_views_pct": 1,
+     "interactions": 9,
+     "profile_visits": 14
+    },
+    "posts": [
+     {
+      "date": "2026-12-13",
+      "topic": "caffeine mood",
+      "code": "Dg6K3m0EYZz",
+      "views": 14,
+      "viewers": 3,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-14",
+      "topic": "food dreams",
+      "code": "Dg8wLlUkWS6",
+      "views": 12,
+      "viewers": 2,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-17",
+      "topic": "five-second rule",
+      "code": "DhD3aodlupK",
+      "views": 10,
+      "viewers": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-21",
+      "topic": "hospital chocolates",
+      "code": "DhOLi6IkQCL",
+      "views": 7,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-22",
+      "topic": "knuckle cracking",
+      "code": "DhQvnVUlnG8",
+      "views": 5,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-23",
+      "topic": "reindeer eyes",
+      "code": "DhTU7XPEdSv",
+      "views": 7,
+      "viewers": 2,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-24",
+      "topic": "texting while walking",
+      "code": "DhV6R56ES0X",
+      "views": 6,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-25",
+      "topic": "gratitude letters",
+      "code": "DhYemGUFnh6",
+      "views": 8,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-26",
+      "topic": "120 minutes in nature",
+      "code": "DhbDcwGFmxE",
+      "views": 8,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-27",
+      "topic": "resolutions (first Reel, about 4 h old)",
+      "code": "DhdoDCsy2M0",
+      "views": 9,
+      "viewers": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     }
+    ],
+    "computed": {
+     "followers_gained_since_last_entry": 0,
+     "posts_this_week": 7,
+     "mean_viewers_per_post_this_week": 1.6,
+     "sends_per_viewer": 0.0,
+     "follows_per_1000_viewers": 0.0
+    }
+   },
+   "register_daily": {
+    "followers": 5,
+    "last_7_days": {
+     "views": 54,
+     "viewers": 5,
+     "non_follower_views_pct": 13,
+     "interactions": 0,
+     "profile_visits": 11
+    },
+    "last_30_days": {
+     "views": 109,
+     "viewers": 5,
+     "non_follower_views_pct": 22.9,
+     "interactions": 5,
+     "profile_visits": 19
+    },
+    "posts": [
+     {
+      "date": "2026-12-15",
+      "topic": "roundup",
+      "code": "Dg-pGxwkpLD",
+      "views": 11,
+      "viewers": 3,
+      "likes": 2,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-16",
+      "topic": "roundup",
+      "code": "DhBN4sWkkfG",
+      "views": 19,
+      "viewers": 3,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-17",
+      "topic": "roundup",
+      "code": "DhDysaNknen",
+      "views": 15,
+      "viewers": 3,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-18",
+      "topic": "roundup",
+      "code": "DhGXixrkhkI",
+      "views": 10,
+      "viewers": 3,
+      "likes": 1,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-21",
+      "topic": "roundup",
+      "code": "DhOF9Tjkkjp",
+      "views": 12,
+      "viewers": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-22",
+      "topic": "roundup",
+      "code": "DhQq2DWElMj",
+      "views": 14,
+      "viewers": 5,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-23",
+      "topic": "roundup",
+      "code": "DhTQB1kEls0",
+      "views": 14,
+      "viewers": 4,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     }
+    ],
+    "computed": {
+     "followers_gained_since_last_entry": 0,
+     "posts_this_week": 3,
+     "mean_viewers_per_post_this_week": 4.7,
+     "sends_per_viewer": 0.0,
+     "follows_per_1000_viewers": 0.0
+    }
+   },
+   "daily.scam.alerts": {
+    "followers": 2,
+    "last_7_days": {
+     "views": 11,
+     "viewers": 3,
+     "non_follower_views_pct": 27.3,
+     "interactions": 1,
+     "profile_visits": 7
+    },
+    "last_30_days": {
+     "views": 17,
+     "viewers": 5,
+     "non_follower_views_pct": 29.4,
+     "interactions": 1,
+     "profile_visits": 12
+    },
+    "posts": [
+     {
+      "date": "2026-12-17",
+      "topic": "welcome",
+      "code": "DhEkuy6GPtI",
+      "views": 5,
+      "viewers": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-21",
+      "topic": "home warranty letter",
+      "code": "DhOPqD-GGkY",
+      "views": 2,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-22",
+      "topic": "got scammed",
+      "code": "DhQ0cCemHgt",
+      "views": 1,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-23",
+      "topic": "passport lookalikes",
+      "code": "DhTZyoRGMAZ",
+      "views": 4,
+      "viewers": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-24",
+      "topic": "holiday deal ads",
+      "code": "DhV-NbnGLxl",
+      "views": 1,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-25",
+      "topic": "fake European investors",
+      "code": "DhYjFZsGGJi",
+      "views": 1,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-26",
+      "topic": "cash in a shoebox",
+      "code": "DhbHvoYGNCZ",
+      "views": 1,
+      "viewers": 1,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     },
+     {
+      "date": "2026-12-27",
+      "topic": "holiday job ads (first Reel, about 3 h old)",
+      "code": "DhdspGJvEw9",
+      "views": 4,
+      "viewers": 3,
+      "likes": 0,
+      "saves": 0,
+      "shares": 0,
+      "follows": 0
+     }
+    ],
+    "computed": {
+     "followers_gained_since_last_entry": 0,
+     "posts_this_week": 7,
+     "mean_viewers_per_post_this_week": 1.6,
+     "sends_per_viewer": 0.0,
+     "follows_per_1000_viewers": 0.0
+    }
+   }
+  }
  }
 ]
