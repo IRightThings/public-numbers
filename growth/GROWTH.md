@@ -34,6 +34,12 @@ and holds the words people would search for. At most 5 hashtags.
 ## Never
 Follow-for-follow, mass commenting or DMs, bought followers, engagement bait. They risk all four accounts.
 
+## Test in progress: narrated vs silent (Public Numbers only)
+Dec 28, 2026 to Jan 8, 2027: Monday, Wednesday and Friday reels use the owner's cloned voice (AI label on); Tuesday and Thursday are silent. Each entry in
+Public Numbers' post_log.json has `voice` ("O" or "none"). Weekly review: compare views, likes, sends and watch time by `voice`, judging each post at the same
+age. On the Sunday after Jan 8, give a verdict: narrate every reel, keep testing, or stop. With about 5 posts a side, only a large gap means anything; say so.
+Don't change hook style or length on Public Numbers while this runs. Don't add the voice to the other pages before the verdict.
+
 ## What we have learned
 (The weekly review adds dated lines here. Keep the newest 12.)
 - 2026-12-27: On Public Numbers, Reels either stop near 7-19 views or reach 110-139. No topic pattern is clear yet; none got a
