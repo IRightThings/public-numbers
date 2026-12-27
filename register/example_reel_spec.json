@@ -1,0 +1,50 @@
+{
+ "slug": "example-reel",
+ "date": "2026-12-10",
+ "reel": {
+  "series": "New rule, plain English",
+  "hook": "New mortgage cutoffs for 2027",
+  "mood": "serious"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A mortgage safeguard gets new cutoffs Jan 1.",
+   "sub": "It covers high-cost home loans.",
+   "note": "Federal Register · Thu, Dec 10, 2026"
+  },
+  {
+   "type": "doc",
+   "kind": "Final rule",
+   "agency": "Consumer Financial Protection Bureau",
+   "headline": "The 2027 numbers",
+   "points": [
+    "Loan threshold: $27,592 → $28,643",
+    "Points-and-fees trigger: $1,380 → $1,432"
+   ],
+   "key_date": {
+    "label": "Takes effect",
+    "date": "Jan 1, 2027",
+    "note": "Federal Register doc. 2026-25165"
+   }
+  },
+  {
+   "type": "outro",
+   "title": "Read it yourself",
+   "body": "Search the document number at federalregister.gov.",
+   "sources": [
+    "Federal Register, Dec 10, 2026",
+    "Doc. 2026-25165"
+   ],
+   "cta": "We read the Federal Register daily. Follow for the next rule."
+  }
+ ],
+ "caption": "Example caption",
+ "hashtags": [
+  "#FederalRegister",
+  "#regulations",
+  "#mortgage",
+  "#CFPB",
+  "#personalfinance"
+ ]
+}

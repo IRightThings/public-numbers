@@ -34,6 +34,7 @@ FONTS = os.path.join(HERE, "fonts")
 W, H, M = 1080, 1350, 84
 CONFIG = json.load(open(os.path.join(HERE, "config.json")))
 _fc = {}
+REEL = os.environ.get("REEL") == "1"   # Reel screens: no "Swipe" or page count, 4-7 screens
 
 
 def font(name, size):
@@ -310,7 +311,7 @@ def header(d, t, p, label, i, n):
         tw = sum(d.textlength(ch, font=fl) + 3 for ch in label.upper()) - 3
         d.rectangle([M, M, M + tw + 36, M + 52], fill=p["ink"])
         tracked(d, M + 18, y, label.upper(), fl, p["bg"], 3)
-    tracked(d, W - M, y, f"{i + 1:02d} / {n:02d}", fl, p["ink"], 3, "r")
+    if not REEL: tracked(d, W - M, y, f"{i + 1:02d} / {n:02d}", fl, p["ink"], 3, "r")
     if t["flourish"] == "double_rule":
         d.line([(M, M + 76), (W - M, M + 76)], fill=p["rule"], width=3)
         d.line([(M, M + 84), (W - M, M + 84)], fill=p["rule"], width=1)
@@ -370,7 +371,7 @@ def render_slide(sc, i, n, t, citation):
     for h, draw in B:
         draw(M, y, W - 2 * M); y += h + gap
     footer(d, t, p, citation)
-    if kind == "cover":
+    if kind == "cover" and not REEL:
         fs = font(t["display"], 34); yb = H - M - fh - 24; ay = yb - fs.size * 0.52
         d.line([(W - M - 44, ay), (W - M, ay)], fill=p["accent"], width=5)
         d.polygon([(W - M + 2, ay), (W - M - 16, ay - 13), (W - M - 16, ay + 13)], fill=p["accent"])
@@ -415,9 +416,9 @@ def main():
     tags = spec.get("hashtags", [])
     assert len(tags) <= 5, "Instagram allows at most 5 hashtags"
     slides = spec["slides"]
-    assert slides[0]["type"] == "cover" and slides[-1]["type"] == "joke" and slides[-2]["type"] == "list", \
+    assert REEL or slides[0]["type"] == "cover" and slides[-1]["type"] == "joke" and slides[-2]["type"] == "list", \
         "slides must start with cover and end with list (fine print) then joke"
-    assert 6 <= len(slides) <= 10, "use 6-10 slides (Instagram allows up to 20; 8 reads best)"
+    assert REEL or 6 <= len(slides) <= 10, "use 6-10 slides (Instagram allows up to 20; 8 reads best)"
     name = pick_theme(spec.get("theme", "auto")); t = THEMES[name]
     citation = spec["study"]["citation"]
     glyphs = missing_glyphs(spec, t)

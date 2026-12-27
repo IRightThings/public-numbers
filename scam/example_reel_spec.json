@@ -1,0 +1,73 @@
+{
+ "id": "example-reel",
+ "theme": "mint",
+ "source": "Source: FTC Consumer Alert, “Avoiding work-from-home scams this holiday season,” Dec 14, 2026",
+ "reel": {
+  "series": "Scam of the day",
+  "hook": "“You're hired” by text? Stop.",
+  "mood": "tense"
+ },
+ "slides": [
+  {
+   "type": "example",
+   "kicker": "Got this text? Don't reply.",
+   "kind": "text",
+   "sender": "+1 (5••) •••-••••",
+   "msg": "Hi! We saw your resume online. Remote data entry, $45/hr. Reply YES to start today!",
+   "note": "Example only, based on the FTC's alert"
+  },
+  {
+   "type": "list",
+   "kicker": "How it works",
+   "title": "The “job” is a fake check",
+   "style": "num",
+   "items": [
+    [
+     "They send you a check",
+     ""
+    ],
+    [
+     "You forward part of it",
+     ""
+    ],
+    [
+     "It bounces. You owe the bank.",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Red flags",
+   "title": "Spot it in seconds",
+   "style": "flag",
+   "items": [
+    [
+     "A job you never applied for",
+     ""
+    ],
+    [
+     "Vague work, great pay",
+     ""
+    ],
+    [
+     "You buy supplies first",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "The one rule",
+   "icon": "shield",
+   "title": "Never send money from a check you just deposited.",
+   "sub": "Even if the bank says it cleared."
+  },
+  {
+   "type": "outro",
+   "title": "Who do you know that's job hunting?",
+   "sub": "Send them this. New scam, every day."
+  }
+ ],
+ "caption": "Got a text offering a remote job you never applied for? 🚩\n\nThe FTC warned (Dec 14, 2026) about holiday work-from-home scams: the “employer” sends a check, asks you to forward part of it, then the check bounces and you owe your bank.\n\n✅ Ignore surprise job texts\n✅ Search the company name + “scam”\n✅ Never send money from a deposited check\n\nSend this to someone who's job hunting.\n\nReport it: ReportFraud.ftc.gov\nSource: FTC Consumer Alerts (Dec 14, 2026). Not affiliated with the FTC.\n\n#jobscam #workfromhome #scamalert #remotework #fakecheck"
+}

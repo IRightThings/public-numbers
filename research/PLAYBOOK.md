@@ -1,20 +1,12 @@
-# Et Al. — daily research carousel playbook
+# Et Al. — daily research Reel playbook
 
-Instagram: **@et.al.science** ("Et Al."). Every day: one **8-slide carousel** (6–10 allowed) explaining one
-**peer-reviewed** study: accurate, educational, interesting, ending on a witty slide. Every post gets a
-**different look** (the renderer rotates 10 themes). Posted automatically; the owner approved hands-off posting.
+Instagram: **@et.al.science** ("Et Al."). Every day: one **Reel** (4-5 screens, 15-30 s) on one **peer-reviewed** study: accurate, surprising,
+ending on a witty screen. Every post gets a **different look** (the renderer rotates 10 themes). (Changed from 8-slide carousels Dec 27, 2026: 16
+carousels reached 4 people. See `growth/GROWTH.md`, and read it first.) The owner approved hands-off posting.
 **Never share anything to Facebook.**
 
-Files (this folder):
-- `slides.py` – renderer (spec → `slide_N.png`, `caption.txt`, `theme.txt`). Its docstring lists every slide type.
-- `themes.py` – the 10 looks. `theme: "auto"` in the spec picks the least recently used one from `post_log.json`.
-- `example_spec.json` – a complete, verified real post (fear and sweat, de Groot et al. 2020). Copy its structure and tone.
-- `config.json` – page name and handle. `fonts/` – bundled OFL fonts (no downloads needed).
-- `post_log.json` – every post so far (read first; append last). `specs/` – each post's spec, `<date>_<slug>.json`.
-
-## 0. First post
-If `post_log.json` is empty, today's post is `example_spec.json` (set `"date"` to today). Still do step 3's
-verification against the paper before posting. Otherwise go to step 1.
+Files: `research/slides.py` (draws the screens; slide types in its docstring), `scripts/slides_to_reel.py` (makes the Reel),
+`research/example_reel_spec.json` (copy its structure), `research/post_log.json` (read first, append last), `research/specs/`.
 
 ## 1. Find a study
 **Only fetch URLs written in this playbook, or links that appear in a page/search result you fetched this run.
@@ -49,51 +41,48 @@ A study qualifies only if ALL hold, and you record the evidence in `study.peer_r
 - Say what the study found, at the strength the authors found it: correlation is not causation; animal or cell
   results are labeled as such ("in mice"); small samples are called small.
 - Quote no more than a few words of the paper; paraphrase in your own words.
-- **Slide 2nd-to-last ("list", label "The fine print") is mandatory**: 3–4 real limitations (from the paper's own
-  limitations section where possible): sample size/who was studied, design (observational?), animal vs human,
-  what wasn't measured, who funded it if notable.
+- **The screen before the last ("list", label "The fine print") is mandatory**: the 1-2 limitations that matter most. The caption's
+  "The fine print:" line carries 3-4 (sample and who was studied, design, animal vs human, notable funding).
 - If anything can't be verified, cut it. If the study can't support a clean carousel, choose another.
 
-## 4. Write the spec (copy example_spec.json)
-- `theme: "auto"` always (that's what changes the look every post).
-- `study.citation`: `Authors (year). Title. Journal abbrev. volume: pages/article. doi:...` — printed on every slide.
-- Slides (8 is the target): cover (label "Peer-reviewed study", kicker "FIELD · YEAR", a hooky but TRUE title ≤ 45
-  characters, 1–2 sentence body) → the experiment (text with 2–3 steps) → 2–3 finding slides (use `stats`, `bars`,
-  `big` for the numbers — a chart or giant number on most posts) → why it matters (`callout`, include what's next or
-  open questions) → the fine print (`list`) → the witty one (`joke`).
-- **The witty slide**: label "Our take". A playful, clever line that riffs on the study's actual findings (a rating
-  scale, a fake product, a "new rule", a pun). It may use the study's real numbers but must not invent new facts or
-  claim things the study didn't show. Never mean, never punching down, no stereotypes, no politics.
-- Keep copy tight: titles ≤ ~50 characters, body ≤ ~170, steps/items ≤ ~110 each. Use `**bold**` for 1–2 key phrases.
-- Plain characters only (letters, digits, basic punctuation, ×, ~, %, –, —, …); no emoji on slides.
-- Caption: a one-line hook + one emoji; a 2–4 sentence plain summary with the key numbers; "The fine print: …"; then
-  the full citation "Source: Authors (year). Title. Journal volume: pages. doi:…". Hashtags (max 5) go in
-  `hashtags`, not the caption: `#science`, `#research`, plus 2–3 specific topic tags.
+## 4. Write the spec (copy research/example_reel_spec.json)
+- `theme: "auto"` always. `study.citation` prints on every screen: `Authors (year). Title. Journal abbrev. volume: pages. doi:...`
+- `reel.series` is always "What the paper actually says". `reel.hook` is 42 characters or fewer and stays on screen.
+- Screens: `cover` (a question or a common belief the study tests, 45 characters or fewer, one short body line) → 1-2 finding screens with
+  one big number or chart each (`big`, `stats`, `bars`) → `list` "The fine print" → `joke` "Our take".
+- Choose studies people would repeat at dinner: everyday habits, food, sleep, pets, bodies, work. Myth against evidence works well.
+- At most 26 words a screen. `**bold**` for one key phrase. Plain characters only, no emoji on screens.
+- The joke riffs on the real finding and invents no facts. Never mean, no stereotypes, no politics.
+- Caption: the question plus one emoji; a 2-4 sentence plain summary with the key numbers; "The fine print: …"; one line naming who to send it to;
+  the full citation "Source: …doi:…". Up to 5 tags in `hashtags`: `#science` plus specific topic tags.
 
 ## 5. Render and check
-1. `pip install fonttools --break-system-packages -q` (lets the renderer catch characters a font can't draw).
-2. Save as `out/spec.json`; run `python3 research/slides.py out/spec.json out`.
-   - `OVERFLOW` → shorten that slide's copy and re-run. `MISSING CHARACTERS` → reword with plain characters.
-3. Look at EVERY slide image (Read each PNG). Fix clipped, overlapping or awkward text; one-word last lines in titles
-   are worth a rewrite.
-4. Verification pass: go slide by slide and tick every number and claim against the paper text you fetched. Check
-   the citation (authors, year, journal, DOI) against the journal page.
+0. `pip install fonttools --break-system-packages -q`. `OVERFLOW` → shorten that screen. `MISSING CHARACTERS` → reword.
+1. Save as `out/spec.json`, then run `REEL=1 python3 research/slides.py out/spec.json out` and
+   `python3 scripts/slides_to_reel.py out/spec.json out`. That writes `out/reel.mp4`, `out/cover.png`, `out/caption.txt` and `out/check.png`.
+2. `TOO LONG` means cut words or a screen. Never change the timing or the scripts.
+3. **Look at `out/check.png` and at every slide PNG.** Fix clipped, overlapping or shrunken text.
+4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
 
 ## 6. Post (Claude in Chrome on the owner's computer)
-1. Copy the slides (in order) and caption.txt to `/mnt/user-data/outputs/` (Chrome uploads only work from there).
-   Load the chrome-browser skill; open a new tab at instagram.com.
-2. Make sure the active account is **et.al.science** (left sidebar profile link). If not, Switch → et.al.science.
-   If the account isn't available in Chrome or Instagram asks for a password, STOP: push notification
-   "Et Al.: log in to et.al.science in Chrome" and end the run (log it unposted).
-3. Create → Post → file_upload all slides **in order** in one call into the hidden file input of the "Create new
-   post" dialog (never click "Select from computer"). Check the dialog shows every slide with slide 1 first.
-4. Crop icon → **4:5** (or Original) → Next → Next (no filters, no music).
-5. Click "Add a caption…", type caption.txt, then one space to close hashtag suggestions.
-6. **Share to → Facebook toggle must be OFF.** Leave the AI label off.
-7. Share; wait for the confirmation; confirm the post is on the profile with all slides; close your tab.
-   Switch the Instagram account back to **public_numbers** so the other pages' tasks find it as they expect.
+1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
+   `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Load the chrome-browser skill; open a new tab at instagram.com.
+2. Make sure the active account is **et.al.science**. If not, use Switch → et.al.science. If Instagram asks for a password, STOP: log it
+   unposted and send the push notification "Et Al.: log in to et.al.science in Chrome". Never type a password.
+3. Create → Post, then `file_upload` reel.mp4 into the hidden file input in the "Create new post" dialog. Never click
+   "Select from computer". If it says video posts are shared as reels, click OK.
+4. Crop icon → **Original** (9:16) → Next.
+5. Upload cover.png to the cover-photo file input. Make sure **Sound on** is on → Next.
+6. Click the caption box, type caption.txt, then one space to close the hashtag suggestions.
+7. **The "Share to" Facebook toggle must be OFF.** Leave the AI label off (these are drawn graphics, not realistic AI imagery).
+8. Share, wait for the confirmation, and confirm the Reel is on the profile. Switch back to **public_numbers** and close your tab.
 
 ## 7. Log
-Append to `post_log.json`: {date, slug, theme (from out/theme.txt), field, study: citation, doi,
+Append to `post_log.json`: {date, slug, hook, hook_type, format: "reel", theme (from out/theme.txt), field, study: citation, doi,
 peer_review_evidence, posted: true/false, note}. Save the spec to `specs/<date>_<slug>.json`. Commit and push to main.
 Push notification: "Et Al. posted: <cover title> (<journal>, <year>)" or why it didn't post.
+
+**Check the log really saved.** After `git push`, run `git fetch origin main` and `git show origin/main:research/post_log.json | tail -20`. If today's
+entry isn't there, `git pull --rebase origin main` and push again. If it still fails, put "log not saved" in the push notification.
+(Dec 15-26, 2026: Register Daily and Daily Scam Alerts posted but never saved a log.)
+**Repeats:** also look at the covers of the last 9 posts on the live profile before choosing a topic. The profile is the truth, not the log.

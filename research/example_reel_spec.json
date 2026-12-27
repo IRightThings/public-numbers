@@ -1,0 +1,81 @@
+{
+ "slug": "example-reel",
+ "date": "2026-12-26",
+ "theme": "sage_calm",
+ "study": {
+  "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+  "authors": "White MP, Alcock I, Grellier J, Wheeler BW, Hartig T, Warber SL, Bone A, Depledge MH, Fleming LE",
+  "journal": "Scientific Reports",
+  "year": 2019,
+  "doi": "10.1038/s41598-019-44097-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565732/",
+  "peer_review_evidence": "Research article in Scientific Reports 9: 7730 (peer-reviewed Nature Portfolio journal); PMC full text (PMC6565732) lists Received 8 May 2018, Accepted 8 May 2019, published 13 Jun 2019; indexed in PubMed (PMID 31197192); CC BY 4.0; no correction, retraction or expression of concern seen",
+  "citation": "White et al. (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Sci. Rep. 9: 7730. doi:10.1038/s41598-019-44097-3"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "NATURE & HEALTH · 2019",
+   "title": "How much time outside is enough?",
+   "body": "19,806 adults in England. One surprisingly **specific** answer."
+  },
+  {
+   "type": "big",
+   "label": "The finding",
+   "title": "The link showed up at 120 minutes a week.",
+   "body_before": "",
+   "value": "+59%",
+   "caption": "higher odds of good health at 120–179 min vs none",
+   "body": ""
+  },
+  {
+   "type": "stats",
+   "label": "The good news",
+   "title": "One long walk or several short ones?",
+   "body": "It didn't seem to matter.",
+   "stats": [
+    {
+     "value": "~1 in 3",
+     "caption": "people hit the 2-hour mark"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you book a forest…",
+   "items": [
+    {
+     "bold": "Not cause and effect.",
+     "text": "Healthier people may just go out more."
+    },
+    {
+     "bold": "Small effect,",
+     "text": "one country."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Rx: Outdoors. 120 minutes, weekly.",
+   "box_label": "Side effects",
+   "rows": [],
+   "kicker": "Muddy shoes. Telling everyone you saw a heron."
+  }
+ ],
+ "caption": "How much time outside is enough? One study's answer: about 2 hours a week 🌳\n\nIn a peer-reviewed 2019 study of 19,806 adults in England, people who spent at least 120 minutes a week in parks, woods, beaches or countryside were more likely to report good health and high wellbeing than people who spent none (about 59% and 23% higher odds at 120–179 minutes, after adjusting for age, income, activity and more). Less than 120 minutes showed no clear link, the benefit seemed to level off around 200–300 minutes, and it didn't matter whether the time came in one visit or several.\n\nThe fine print: it's a one-time survey, so it can't show nature causes better health (healthier people may just go out more). Time was self-reported, many people answered exactly \"2 hours\", and the effect was small.\n\nSource: White MP, Alcock I, Grellier J, Wheeler BW, Hartig T, Warber SL, Bone A, Depledge MH, Fleming LE (2019). Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports 9: 7730. doi:10.1038/s41598-019-44097-3",
+ "hashtags": [
+  "#science",
+  "#research",
+  "#nature",
+  "#wellbeing",
+  "#publichealth"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "How much nature is enough?",
+  "mood": "hopeful"
+ }
+}

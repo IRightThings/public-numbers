@@ -37,6 +37,7 @@ FONTS = (
 ) % (_font("Poppins-Bold.ttf"), _font("Poppins-Medium.ttf"), _font("DMSans.ttf"))
 
 E = html.escape
+REEL = os.environ.get("REEL") == "1"   # Reel screens: no "Swipe" button or page count
 INK = "#1E2640"
 MUTED = "#5B6478"
 RED = "#E8553D"
@@ -129,7 +130,7 @@ def body(s, t, post):
                 f'box-shadow:0 16px 40px rgba(30,38,64,.08);margin-bottom:56px">{icon(s["icon"], 170, a, 1.5)}</div>'
                 f'<div class="h" style="font-size:92px">{E(s["title"])}</div>'
                 f'<div style="font-size:38px;color:{MUTED};line-height:1.35;margin-top:32px;max-width:860px">{E(s["sub"])}</div>'
-                f'<div style="margin-top:56px"><span class="swipe">Swipe {icon_arrow()}</span></div>')
+                + ("" if REEL else f'<div style="margin-top:56px"><span class="swipe">Swipe {icon_arrow()}</span></div>'))
     if ty == "list":
         return (f'<div class="kicker" style="color:{a}">{E(s["kicker"])}</div>'
                 f'<div class="h" style="font-size:70px">{E(s["title"])}</div>' + items_html(s, t))
@@ -194,11 +195,12 @@ def icon_arrow():
 def slide_html(post, i, s):
     t = THEMES[post["theme"]]
     n = len(post["slides"])
+    count = "" if REEL else f'<div class="count">{i+1} / {n}</div>'
     bg = t["tint"] if s["type"] in ("cover",) else t["bg"]
     blob_t = dict(t, tint="#ffffff") if s["type"] == "cover" else t
     foot_src = E(post["source"]) if s["type"] not in ("outro",) else "Not affiliated with any government agency."
     return (f'<div class="slide" id="s{i}" style="background:{bg}">{blobs(blob_t, i)}'
-            f'<div class="top"><div class="brand">{brand_mark(46)}daily.scam.alerts</div><div class="count">{i+1} / {n}</div></div>'
+            f'<div class="top"><div class="brand">{brand_mark(46)}daily.scam.alerts</div>{count}</div>'
             f'<div class="content">{body(s, t, post)}</div>'
             f'<div class="foot"><div>{foot_src}</div></div></div>')
 

@@ -118,5 +118,89 @@
     "headlines": [],
     "posted": false,
     "note": "Not posted (scheduled run, 1:08pm ET): the web fetch of the fixed FR API list URL failed with PROVENANCE_REQUIRED (the fetch permission prompt for that URL was not answered in time). Per the routine, no workaround was attempted; the run stopped before Chrome."
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "BIS: quantum and chip export controls",
+      "CPSC: cribs and play yards",
+      "FMCSA: NYC bus idling"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "BIS: battery imports",
+      "HUD: Section 8 rents",
+      "FTC: appliance labels petition"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "Executive Order 14444: Dec 24 closure",
+      "SEC: tokenized securities",
+      "NIST: deepfake detection"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "FCC: drone spectrum",
+      "Treasury: paper checks",
+      "FWS: endangered species"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "BLM: public land grazing",
+      "USPS: international mail",
+      "APHIS: mamey sapote imports"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "FDA: dairy standards",
+      "EBSA: small-business health plans",
+      "NRC: nuclear permit"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "backfill",
+    "format": "carousel",
+    "headlines": [
+      "FRA: high-speed rail",
+      "FinCEN: whistleblower awards",
+      "APHIS: Hawaii limes"
+    ],
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded."
   }
 ]

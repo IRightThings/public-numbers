@@ -1,0 +1,60 @@
+[
+ {
+  "date": "2026-12-27",
+  "window": "last 30 days",
+  "pages": {
+   "public_numbers": {
+    "format": "reels",
+    "posts": 14,
+    "followers": 6,
+    "views": 723,
+    "viewers": 593,
+    "non_follower_views_pct": 93.8,
+    "interactions": 4,
+    "profile_visits": 16
+   },
+   "et.al.science": {
+    "format": "carousels",
+    "posts": 16,
+    "followers": 7,
+    "views": 105,
+    "viewers": 4,
+    "non_follower_views_pct": 1,
+    "interactions": 9,
+    "profile_visits": 14
+   },
+   "register_daily": {
+    "format": "carousels",
+    "posts": 9,
+    "followers": 5,
+    "views": 109,
+    "viewers": 5,
+    "non_follower_views_pct": 22.9,
+    "interactions": 5,
+    "profile_visits": 19
+   },
+   "daily.scam.alerts": {
+    "format": "carousels",
+    "posts": 9,
+    "followers": 2,
+    "views": 17,
+    "viewers": 5,
+    "non_follower_views_pct": 29.4,
+    "interactions": 1,
+    "profile_visits": 12
+   }
+  },
+  "public_numbers_views_by_post": {
+   "12-08 murder rate": 130,
+   "12-10 airline fares": 7,
+   "12-11 traffic deaths": 112,
+   "12-14 real pay": 8,
+   "12-15 warmest fall": 139,
+   "12-17 states losing population": 114,
+   "12-22 interest": 16,
+   "12-23 life expectancy": 19,
+   "12-24 electricity": 8,
+   "12-25 school enrollment": 110
+  }
+ }
+]

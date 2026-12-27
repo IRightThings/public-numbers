@@ -1,12 +1,12 @@
-# Register Daily — weekday carousel playbook
+# Register Daily — weekday Reel playbook
 
-Instagram: @register_daily. Each weekday: a **5-slide carousel** (cover → 3 documents → sources) with the **3 most interesting changes in that day's Federal Register**. (Format changed from reels on Dec 9, 2026 at the owner's request: reels went by too fast and reused the same music. Carousels have no music.) Posted automatically (the owner approved hands-off posting). **Never share anything to Facebook.**
+Instagram: @register_daily. Each weekday: one **Reel** (3-5 screens, 13-30 s) explaining **one** document from the Federal Register that touches
+ordinary people. (Changed Dec 27, 2026 from "3 changes" carousels: 9 of them reached 5 people, and every cover looked the same. See
+`growth/GROWTH.md`, and read it first. The earlier complaints about Reels were speed and repeated music: screens are now timed to their word
+count and each track is different.) Posted automatically (the owner approved hands-off posting). **Never share anything to Facebook.**
 
-Files (this repository):
-- `register/slides.py` – Register Daily's carousel renderer (4:5 slides). It draws scenes with `reel.py` (repo root, shared with Public Numbers – don't change it for this page); the `doc` scene and `theme` are documented in reel.py's docstring
-- `register/example_spec.json` – a complete real roundup (Dec 9, 2026); copy its structure and theme exactly
-- `register/post_log.json` – every post so far. Read it first; append today's entry last.
-- `register/specs/` – each day's spec, `<date>_<slug>.json`
+Files: `register/slides.py` (draws the screens), `scripts/slides_to_reel.py` (makes the Reel), `register/example_reel_spec.json` (copy its
+structure), `register/post_log.json` (read first, append last), `register/specs/`. `reel.py` is Public Numbers' renderer; don't use it here.
 
 ## 1. Get today's documents
 - Today's date: run `date` (US Eastern). The Register publishes weekdays only; if there is no issue today (federal holiday), send a push notification "No Federal Register today" and stop.
@@ -19,13 +19,14 @@ Files (this repository):
 - If too few of the issue's documents are worth posting, you may use an earlier issue: use the page's "Prev" link exactly as given. Eligible documents: published within the past 14 days (today counts), or older but with a comment period still open (the document page shows the deadline). Prefer the newest. For an older document chosen for its open comment period, make the comment deadline its key date. If nothing qualifies, stop: log unposted and notify the owner.
 - If Chrome can't be reached or the Federal Register pages don't load (error page, access denied, blank after a second look), log unposted, notify the owner, and stop. Don't fall back to WebFetch.
 
-## 2. Pick 3
+## 2. Pick 1
 Choose documents a general audience would care about and can understand: money, travel, food, health, consumer products, tech/AI, safety, environment, work, housing, public lands, space, unusual or surprising items.
-- 3 different agencies when possible. Mix types (final rules, proposed rules, notices, presidential documents).
+- **One document a day.** Ask of each candidate: whose money, rights, home, food, travel or job does it touch, and how many people is that? Take the
+  widest reach you can explain in one sentence. Vary the agency from the last 3 posts.
 - Prefer final rules with a clear effective date and proposed rules/notices with a public comment deadline (people can act on those).
 - Skip routine paperwork: information-collection renewals, Sunshine Act meeting notices, individual aircraft airworthiness directives, antidumping reviews, routine FERC filings, SEC exchange fee tweaks — unless genuinely notable.
 - Check `register/post_log.json`; don't repeat a document or a near-identical story from the past 30 days.
-- When the documents aren't from today, the slides and caption must say when each was published: never call them "today's" changes. Use the hook `"post": "recent changes worth knowing"` and the note `"Federal Register · <Mon D>–<Mon D>, <YYYY>"`, covering the documents' publication dates, and give each doc's publication date in its `key_date.note` alongside its number.
+- When the document isn't from today, never call it "today's". The date in the cover note is the document's publication date.
 
 ## 3. Neutrality (hard rules)
 This page describes what government documents say and do. It never takes a side.
@@ -41,28 +42,43 @@ This page describes what government documents say and do. It never takes a side.
 - If you can't confirm a detail, leave it out. If a document's details can't be fetched, pick a different one.
 
 ## 5. Write the spec
-Copy `register/example_spec.json`: same `theme`, mood `hopeful`, scenes hook → doc ×3 → outro.
-- Hook: `"pre": "The government made"`, `"value": 3`, `"post": "changes worth knowing today"`, note `"Federal Register · <Day>, <Mon D>, <YYYY>"`, tone neutral.
-- Each `doc`: `counter` "1 of 3"…, `kind`, `agency` (short name), `tag` (1–3 word topic shown on the cover, ≤ 22 characters, plain and neutral, only words the document supports), `headline` (plain English, ≤ 60 characters), 2–3 `points` (each ≤ ~90 characters), `key_date` {label "Takes effect" / "Effective" / "Comments due" / "Hearing", date like "Feb 8, 2027", note = document number or FR citation}.
-- Outro: as in the example, sources listing the date and the three document numbers; CTA "Follow @register_daily for what changed, every weekday".
-- Caption: hook line + 🏛️; one short paragraph per item (numbered 1️⃣2️⃣3️⃣) with its key date; the line "What this doesn't cover: how these will play out. We report what the documents say."; "Sources: Federal Register, <date> (docs …)". No hashtags in the caption field.
-- Hashtags (max 5): `#FederalRegister`, `#regulations`, two topic tags from today's items, `#civics`.
+Copy `register/example_reel_spec.json`: scenes hook → 1-3 `doc` → outro.
+- `reel.series` is always "New rule, plain English" (use "New proposal, plain English" for a proposed rule, "New notice, plain English" for a notice).
+  `reel.hook` is 42 characters or fewer and stays on screen. `mood`: serious or hopeful.
+- Hook: `title` says what changes for a person, 60 characters or fewer, in the document's own terms ("may", "proposes" for a proposal). `sub`: who it
+  covers. `note`: "Federal Register · <Day>, <Mon D>, <YYYY>" (the publication date).
+- Each `doc`: `kind`, `agency`, a short `headline` ("Who it covers", "What changes"), 1-2 `points`, no `counter`. Put `key_date` on the last one.
+- Outro: `title`, `body`, `sources` (date and document number), `cta` "We read the Federal Register daily. Follow for the next rule."
+- At most 26 words a screen.
+- Caption: what changes and for whom, one 🏛️; 2-4 short lines with the numbers and dates; if comments are open, say until when; one line naming who to
+  send it to; "What this doesn't cover: how this will play out. We report what the document says."; "Source: Federal Register, <date> (doc …)".
+  Up to 5 tags in `hashtags`: `#FederalRegister` plus specific topic tags.
 
 ## 6. Render and check
-1. Save as `out/spec.json`; `python3 register/slides.py out/spec.json out` → `out/slide_1.png` … `slide_5.png` and `out/caption.txt`.
-2. Read every slide and fix overflow, clipped or overlapping text. Design: light cream "paper" slides with one color per document type (see slides.py); don't switch back to dark backgrounds.
-3. Verification pass: re-check every date, name and claim against the Federal Register pages you read.
+1. Save as `out/spec.json`, then run `REEL=1 python3 register/slides.py out/spec.json out` and
+   `python3 scripts/slides_to_reel.py out/spec.json out`. That writes `out/reel.mp4`, `out/cover.png`, `out/caption.txt` and `out/check.png`.
+2. `TOO LONG` means cut words or a screen. Never change the timing or the scripts.
+3. **Look at `out/check.png` and at every slide PNG.** Fix clipped, overlapping or shrunken text.
+4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
 
 ## 7. Post (Claude in Chrome on the owner's laptop)
-Same steps as Public Numbers, but as **register_daily**:
-1. Copy the five slides and caption.txt to `/mnt/user-data/outputs/` (Chrome uploads only work from there). Load the chrome-browser skill; open a new tab at instagram.com.
-2. Make sure the active account is **register_daily** (left sidebar profile link). If not, Switch → register_daily. If Instagram asks for a password, STOP: push notification "Register Daily: log in to register_daily in Chrome" and end the run (log it unposted).
-3. Create → Post → file_upload all five slides **in order** (slide_1 … slide_5, one call) into the hidden file input in the "Create new post" dialog (never click "Select from computer"). Check the dialog shows 5 items with slide 1 first.
-4. Crop icon → **4:5** (or Original) → Next → Next (no filters, no music).
-5. Click "Add a caption…", type caption.txt, type one space to close hashtag suggestions.
-6. **Share to → Facebook toggle must be OFF.** Leave the AI label off.
-7. Share; wait for the confirmation; confirm the post is on the profile with 5 slides; close your tab. Switch the Instagram account back to **public_numbers** so the other page's task finds it as it expects.
+1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
+   `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Load the chrome-browser skill; open a new tab at instagram.com.
+2. Make sure the active account is **register_daily**. If not, use Switch → register_daily. If Instagram asks for a password, STOP: log it
+   unposted and send the push notification "Register Daily: log in to register_daily in Chrome". Never type a password.
+3. Create → Post, then `file_upload` reel.mp4 into the hidden file input in the "Create new post" dialog. Never click
+   "Select from computer". If it says video posts are shared as reels, click OK.
+4. Crop icon → **Original** (9:16) → Next.
+5. Upload cover.png to the cover-photo file input. Make sure **Sound on** is on → Next.
+6. Click the caption box, type caption.txt, then one space to close the hashtag suggestions.
+7. **The "Share to" Facebook toggle must be OFF.** Leave the AI label off (these are drawn graphics, not realistic AI imagery).
+8. Share, wait for the confirmation, and confirm the Reel is on the profile. Switch back to **public_numbers** and close your tab.
 
 ## 8. Log
-Append to `register/post_log.json`: {date, slug, documents:[numbers], headline_1..3 (short), posted:true/false, note}. Save the spec to `register/specs/`. Commit and push to main.
-Then send a push notification: "Register Daily posted: <3 short headlines>" (or why it didn't post).
+Append to `register/post_log.json`: {date, slug, documents:[numbers], hook, hook_type, format: "reel", posted:true/false, note}. Save the spec to `register/specs/`. Commit and push to main.
+Then send a push notification: "Register Daily posted: <hook>" (or why it didn't post).
+
+**Check the log really saved.** After `git push`, run `git fetch origin main` and `git show origin/main:register/post_log.json | tail -20`. If today's
+entry isn't there, `git pull --rebase origin main` and push again. If it still fails, put "log not saved" in the push notification.
+(Dec 15-26, 2026: Register Daily and Daily Scam Alerts posted but never saved a log.)
+**Repeats:** also look at the covers of the last 9 posts on the live profile before choosing a topic. The profile is the truth, not the log.

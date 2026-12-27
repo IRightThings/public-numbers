@@ -22,6 +22,7 @@ CORAL = (240, 96, 72)
 KIND = {"final rule": (18, 150, 110), "final order": (18, 150, 110), "proposed rule": (232, 122, 24),
         "notice": (46, 104, 232), "presidential document": (128, 84, 214), "executive order": (128, 84, 214)}
 _fc = {}
+REEL = os.environ.get("REEL") == "1"   # Reel screens: no "Swipe" or page dots
 def F(w, s):
     name = {"black": "InterDisplay-Black.otf", "bold": "InterDisplay-Bold.otf", "semi": "Inter-SemiBold.otf",
             "med": "Inter-Medium.otf", "reg": "Inter-Regular.otf"}[w]
@@ -58,7 +59,7 @@ def masthead(d, date):
     d.line([(80, 140), (W - 80, 140)], fill=INK, width=1)
 def footer(d, i, n):
     d.text((80, H - 78), "@register_daily", font=F("semi", 28), fill=MUTED, anchor="lm")
-    for k in range(n):
+    for k in range(0 if REEL else n):
         x = W - 80 - (n - 1 - k) * 28
         r = 8 if k == i else 6
         d.ellipse([x - r, H - 78 - r, x + r, H - 78 + r], fill=INK if k == i else RULE)
@@ -72,6 +73,15 @@ def blobs(d, cols):
 def s_cover(d, sc, docs, date):
     blobs(d, [kcol(x.get("kind", "")) for x in docs] + [CORAL] * 3)
     masthead(d, date)
+    if sc.get("title"):      # one-story cover: {"title": plain-English question or statement, "sub": one line}
+        c = kcol(docs[0].get("kind", "")) if docs else CORAL
+        kind = docs[0].get("kind", "").upper() if docs else ""
+        fk = F("bold", 32); d.rounded_rectangle([80, 220, 80 + d.textlength(kind, font=fk) + 48, 280], radius=30, fill=c)
+        d.text((104, 250), kind, font=fk, fill=(255, 255, 255), anchor="lm")
+        fh, hl = fitwrap(d, sc["title"], "black", 124, W - 160, 5, 72)
+        y = lines(d, 80, 340, hl, fh, INK, 1.04) + 40
+        lines(d, 80, y, wrap(d, sc.get("sub", ""), F("med", 46), W - 160), F("med", 46), MUTED, 1.25)
+        return
     n = str(sc.get("value", len(docs)))
     d.text((72, 175), n, font=F("black", 330), fill=CORAL, anchor="la")
     nw = d.textlength(n, font=F("black", 330))
@@ -88,6 +98,7 @@ def s_cover(d, sc, docs, date):
         d.text((220, y + 62), tag, font=f, fill=INK, anchor="lm")
         d.text((220, y + 112), f'{doc.get("kind", "")} · {short_agency(doc)}', font=F("med", 28), fill=MUTED, anchor="lm")
         y += 178
+    if REEL: return
     d.rounded_rectangle([W / 2 - 150, y + 20, W / 2 + 150, y + 104], radius=42, fill=INK)
     d.text((W / 2, y + 62), "Swipe  →", font=F("bold", 38), fill=PAPER, anchor="mm")
 
@@ -100,9 +111,9 @@ def s_doc(d, sc):
     # colored top panel
     d.rectangle([0, 0, W, 330], fill=c)
     d.ellipse([W - 260, -140, W + 140, 260], fill=tint((255, 255, 255), 0.14, c))
-    num = (sc.get("counter", "") or "").split(" of ")[0]
+    num = (sc.get("counter", "") or "").split(" of ")[0]  # leave "counter" out in a one-story Reel
     d.text((80, 70), num, font=F("black", 170), fill=(255, 255, 255), anchor="la")
-    nx = 80 + d.textlength(num, font=F("black", 170)) + 34
+    nx = 80 + (d.textlength(num, font=F("black", 170)) + 34 if num else 0)
     kind = sc.get("kind", "").upper()
     fk = F("bold", 30); kw = d.textlength(kind, font=fk) + 44
     d.rounded_rectangle([nx, 104, nx + kw, 156], radius=26, fill=(255, 255, 255))

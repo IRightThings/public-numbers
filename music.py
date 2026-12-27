@@ -27,7 +27,7 @@ def lowpass(x, a):
     return y
 
 def env(n, att, rel):
-    e = np.ones(n); a = int(att * SR); r = int(rel * SR)
+    e = np.ones(n); a = min(n, int(att * SR)); r = min(n, int(rel * SR))
     if a: e[:a] = np.linspace(0, 1, a)
     if r: e[-r:] *= np.linspace(1, 0, r)
     return e
@@ -36,8 +36,13 @@ def saw(f, t, detune=0.0):
     ph = (f * (1 + detune)) * t
     return 2 * (ph - np.floor(ph + 0.5))
 
-def render(mood, seconds, seed=7):
-    m = MOODS[mood]; rng = np.random.default_rng(seed)
+def render(mood, seconds, seed=None):
+    m = dict(MOODS[mood]); order = [0, 1, 2, 3]
+    if seed is not None:   # a different key, tempo, chord order and arpeggio for every post, so pages don't reuse one track
+        rng = np.random.default_rng(seed); key = int(rng.integers(-5, 6))
+        m["bpm"] = m["bpm"] * float(rng.uniform(0.92, 1.12))
+        k = int(rng.integers(0, 4)); m["prog"] = [(r + key, q) for r, q in m["prog"][k:] + m["prog"][:k]]
+        order = list(rng.permutation(4))
     n = int(seconds * SR); t = np.arange(n) / SR
     out = np.zeros(n)
     beat = 60 / m["bpm"]; bar = beat * 4
@@ -60,7 +65,7 @@ def render(mood, seconds, seed=7):
                 a0 = s0 + int(k * beat / 2 * SR)
                 if a0 >= n: break
                 ln = min(int(0.45 * SR), n - a0); ta = np.arange(ln) / SR
-                f = N(pattern[k % 4])
+                f = N(pattern[order[k % 4]])
                 pl = (np.sin(2 * np.pi * f * ta) + 0.3 * np.sin(4 * np.pi * f * ta)) * np.exp(-ta * 7)
                 out[a0:a0 + ln] += 0.09 * pl
         # soft pulse: muted kick on each beat

@@ -8,6 +8,66 @@
     "theme": "peach",
     "slides": 5,
     "posted": true,
-    "note": "Not posted: Claude in Chrome was not available in this cloud run (no access to the owner's computer). Slides rendered fine. Launch post 01 stays first in the queue."
+    "note": "On the profile (checked Dec 27, 2026)."
+  },
+  {
+    "date": "2026-12-17 to 2026-12-22",
+    "id": "02-job-scams",
+    "topic": "fake remote job, fake check",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-17 to 2026-12-22",
+    "id": "03-fake-officials",
+    "topic": "police/official impersonation",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-17 to 2026-12-22",
+    "id": "04-home-warranty-letter",
+    "topic": "home warranty letter",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-17 to 2026-12-22",
+    "id": "05-got-scammed",
+    "topic": "what to do after a scam",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-22 to 2026-12-26",
+    "id": "backfill",
+    "topic": "fake passport-renewal lookalike sites",
+    "agency": "FTC",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-22 to 2026-12-26",
+    "id": "backfill",
+    "topic": "too-good holiday deal ads on social media",
+    "agency": "FTC",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-22 to 2026-12-26",
+    "id": "backfill",
+    "topic": "fake European investors targeting US tech startup founders (crypto)",
+    "agency": "FBI IC3",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-22 to 2026-12-26",
+    "id": "backfill",
+    "topic": "FTC chairman impersonation: mail your cash in a shoebox",
+    "agency": "FTC",
+    "posted": true,
+    "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
   }
 ]

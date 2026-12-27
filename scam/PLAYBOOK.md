@@ -1,17 +1,11 @@
-# Daily Scam Alerts: daily carousel playbook
+# Daily Scam Alerts: daily Reel playbook
 
-Instagram: **@daily.scam.alerts** (display name "Daily Scam Alerts"). Every day, one **carousel** (5–8 slides, 4:5) that warns about one current scam, using only official sources. **Carousels only. No reels, no video, no music.** The look is "welcoming yet informative": warm pastel backgrounds, rounded white cards, friendly icons, plain words. The renderer handles the look; don't restyle it. Posting is automatic (the owner approved hands-off posting). **Never share anything to Facebook.**
+Instagram: **@daily.scam.alerts**. Every day, one **Reel** (4-5 screens, 15-30 s) that warns about one current scam, using only official
+sources. (Changed from carousels Dec 27, 2026: 9 carousels reached 5 people. See `growth/GROWTH.md`, and read it first.) The look stays
+"welcoming yet informative". Posting is automatic (the owner approved hands-off posting). **Never share anything to Facebook.**
 
-Files (this folder):
-- `scam/slides.py`: the renderer. The slide types are listed in its docstring.
-- `scam/example_spec.json`: a complete real post (FTC job-scam alert, Dec 14, 2026). Copy its structure and tone.
-- `scam/launch/01-…json` to `05-…json`: the five launch posts, written and fact-checked on Dec 17, 2026.
-- `scam/post_log.json`: every post so far. Read it first, and append today's entry last.
-- `scam/specs/`: each day's spec, saved as `<YYYY-MM-DD>_<slug>.json`.
-- `scam/profile_pic.png`: the page's profile picture. It is already set, so don't change it.
-
-## 0. Launch queue first
-If any file in `scam/launch/` has an `id` that is not yet in `post_log.json` with `posted: true`, post the **lowest-numbered** of those today, unchanged. Skip steps 1–4 and go to step 5 (render, check, post). Do not post two in one day.
+Files: `scam/slides.py` (draws the screens), `scripts/slides_to_reel.py` (makes the Reel), `scam/example_reel_spec.json` (copy its
+structure), `scam/post_log.json` (read first, append last), `scam/specs/`. The launch queue is finished; ignore `scam/launch/`.
 
 ## 1. Find today's scam (Claude in Chrome)
 Load the chrome-browser skill and open **one** new tab. Use it for reading and for posting. Don't use WebFetch: in unattended runs it can need an approval nobody can give, or serve a stale copy.
@@ -41,28 +35,42 @@ Read the chosen alert's own page fully with `get_page_text`. Take the title, dat
 - The `source` line on every slide names the agency, the alert's title and its date. The last slide says "Not affiliated with any government agency" (the renderer adds this).
 
 ## 3. Write the spec
-Copy `scam/example_spec.json`:
-- `id`: `<YYYY-MM-DD>_<slug>`
-- `theme`: rotate in this order, picking the one after the last post's theme: peach → mint → sky → lilac → butter → peach …
-- `source`: `Source: FTC Consumer Alert, “<title>,” <Mon D, YYYY>` or `Source: FBI IC3 Public Service Announcement, “<title>,” <Mon D, YYYY>`
-- Slides (5–8): `cover` (tag = "FTC alert · Mon D, YYYY" or "FBI warning · Mon D, YYYY", a fitting icon, a plain question or hook title of 60 characters or fewer, a one-line sub) → `list` num "How it works" → optional `example` → `list` flag "Red flags" → `list` check "What to do" (or `big` for one golden rule) → optional `stat` (only a number from the alert) → `report` → `outro` (a "share this with…" line that fits the audience).
-- Keep list items to 2–4, headings to about 40 characters or fewer, and bodies to about 70 characters or fewer.
-- Caption: a hook line with one emoji; 2–3 short lines on what's happening (credit the agency and date); 2–4 ✅ tips; "Report it: <address>"; "Source: <agency> (<date>). Not affiliated with the <agency>."; then **at most 5 hashtags** (Instagram's limit). Use #scamalert, #scamawareness plus 2–3 specific ones.
+Copy `scam/example_reel_spec.json`: `id`, `theme` (next in the order peach → mint → sky → lilac → butter), `source`, `reel`, `slides`, `caption`.
+- `reel.series` is always "Scam of the day". `reel.hook` is 42 characters or fewer and stays on screen. `mood`: tense or serious.
+- Screen 1 is what the victim actually sees: an `example` (text or letter) whenever the alert describes a message, otherwise a `cover`.
+  Its kicker tells the viewer what to do ("Got this text? Don't reply.").
+- Then `list` num "How it works" (3 short lines) → `list` flag "Red flags" (3 short lines) → `big` with the one rule that stops it.
+- Last is `outro`: a question naming who to send it to, then "Send them this. New scam, every day."
+- At most 26 words a screen. Leave item bodies as "" and put the detail in the caption.
+- Caption: a question a victim would search for, one emoji; 2-3 lines crediting the agency and date; 2-4 ✅ tips; "Send this to…"; "Report it:
+  <address from the alert>"; "Source: <agency> (<date>). Not affiliated with the <agency>."; at most 5 hashtags.
+- When several alerts qualify, pick the one most people could meet this week (texts, calls, packages, jobs, banks) over niche ones.
 
 ## 4. Render and check
-1. Save as `out/spec.json` and run `python3 scam/slides.py out/spec.json out`. That writes `out/slide_1.png` and the rest, plus `out/caption.txt`.
-2. **Look at every slide** (Read the PNGs). Fix any text that overflows, gets cut off, overlaps, or leaves a heading as a lone word. Shorten the text, and don't change the renderer.
-3. Verification pass: re-check every claim, number, date and URL against the alert page you read. Remove anything you can't match.
+1. Save as `out/spec.json`, then run `REEL=1 python3 scam/slides.py out/spec.json out` and
+   `python3 scripts/slides_to_reel.py out/spec.json out`. That writes `out/reel.mp4`, `out/cover.png`, `out/caption.txt` and `out/check.png`.
+2. `TOO LONG` means cut words or a screen. Never change the timing or the scripts.
+3. **Look at `out/check.png` and at every slide PNG.** Fix clipped, overlapping or shrunken text.
+4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
 
 ## 5. Post (Claude in Chrome on the owner's computer)
-1. Copy the slides and caption.txt into the folder this session started in (e.g. `/home/claude/scam-upload/`). If `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Open a new tab at instagram.com, or reuse your tab.
-2. Make sure the active account is **daily.scam.alerts** (the profile link in the left sidebar). If it isn't, use More → Switch accounts → daily.scam.alerts. If Instagram asks for a password, STOP: log it unposted and send the push notification "Daily Scam Alerts: log in to daily.scam.alerts in Chrome". Never type a password.
-3. Create → Post, then `file_upload` all slides **in order** in one call, into the hidden file input in the "Create new post" dialog. Never click "Select from computer." Check that the dialog shows every slide, with slide 1 first.
-4. Crop icon → **4:5** (or Original) → Next → Next. No filters, no music.
-5. Click "Write a caption…", type caption.txt, then type one space to close the hashtag suggestions.
-6. **The "Share to" Facebook toggle must be OFF.** Leave the AI label off.
-7. Click Share and wait for the confirmation. Confirm the post is on the profile with all its slides. Then switch the Instagram account back to **public_numbers**, so the other pages' tasks find it as they expect, and close your tab.
+1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
+   `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Load the chrome-browser skill; open a new tab at instagram.com.
+2. Make sure the active account is **daily.scam.alerts**. If not, use Switch → daily.scam.alerts. If Instagram asks for a password, STOP: log it
+   unposted and send the push notification "Daily Scam Alerts: log in to daily.scam.alerts in Chrome". Never type a password.
+3. Create → Post, then `file_upload` reel.mp4 into the hidden file input in the "Create new post" dialog. Never click
+   "Select from computer". If it says video posts are shared as reels, click OK.
+4. Crop icon → **Original** (9:16) → Next.
+5. Upload cover.png to the cover-photo file input. Make sure **Sound on** is on → Next.
+6. Click the caption box, type caption.txt, then one space to close the hashtag suggestions.
+7. **The "Share to" Facebook toggle must be OFF.** Leave the AI label off (these are drawn graphics, not realistic AI imagery).
+8. Share, wait for the confirmation, and confirm the Reel is on the profile. Switch back to **public_numbers** and close your tab.
 
 ## 6. Log
-Append to `scam/post_log.json`: `{date, id, topic (short), agency, source_url, theme, slides, posted: true/false, note}`. Save the spec to `scam/specs/` (not needed for launch posts). Commit and push to main.
+Append to `scam/post_log.json`: `{date, id, topic (short), agency, source_url, theme, hook, hook_type, format: "reel", posted: true/false, note}`. Save the spec to `scam/specs/`. Commit and push to main.
 Then send a push notification: "Daily Scam Alerts posted: <cover title>", or say why it didn't post.
+
+**Check the log really saved.** After `git push`, run `git fetch origin main` and `git show origin/main:scam/post_log.json | tail -20`. If today's
+entry isn't there, `git pull --rebase origin main` and push again. If it still fails, put "log not saved" in the push notification.
+(Dec 15-26, 2026: Register Daily and Daily Scam Alerts posted but never saved a log.)
+**Repeats:** also look at the covers of the last 9 posts on the live profile before choosing a topic. The profile is the truth, not the log.
