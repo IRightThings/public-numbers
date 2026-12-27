@@ -69,5 +69,17 @@
     "agency": "FTC",
     "posted": true,
     "note": "Backfilled Dec 27, 2026 from the live profile; the run posted but its log was never pushed. Exact post date not recorded."
+  },
+  {
+    "date": "2026-12-27",
+    "id": "backfill",
+    "topic": "fake seasonal/holiday job ads posing as known companies",
+    "agency": "FTC",
+    "source_title": "Looking for seasonal work? Steer clear of job scams (Dec 10, 2026)",
+    "theme": "butter",
+    "hook": "Holiday job ad? Check the website first.",
+    "format": "reel",
+    "posted": true,
+    "note": "https://www.instagram.com/p/DhdspGJvEw9/ . Posted by the scheduled run, but its log never reached main; restored from the live post the same day."
   }
 ]

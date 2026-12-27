@@ -53,9 +53,9 @@ def main():
     pages = []
     for i, s in enumerate(slides):
         im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
-        txt, size = (r["series"].upper(), 44) if i == 0 else (r["hook"], 60)
+        txt, size = (r["series"].upper(), 40) if i == 0 else (r["hook"], 60)
         while d.textlength(txt, font=font(size)) > 960: size -= 2
-        d.text((W / 2, 250), txt, font=font(size), fill=accent if i == 0 else (255, 255, 255), anchor="mm")
+        d.text((W / 2, 274 if i == 0 else 250), txt, font=font(size), fill=accent if i == 0 else (255, 255, 255), anchor="mm")
         im.paste(s.resize((CW, CH), Image.LANCZOS), (CX, CY), mask)
         pages.append(im)
     pages[0].save(os.path.join(out, "cover.png"))

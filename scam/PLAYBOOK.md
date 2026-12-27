@@ -44,6 +44,7 @@ Copy `scam/example_reel_spec.json`: `id`, `theme` (next in the order peach → m
 - At most 26 words a screen. Leave item bodies as "" and put the detail in the caption.
 - Caption: a question a victim would search for, one emoji; 2-3 lines crediting the agency and date; 2-4 ✅ tips; "Send this to…"; "Report it:
   <address from the alert>"; "Source: <agency> (<date>). Not affiliated with the <agency>."; at most 5 hashtags.
+- Skip seasonal alerts once the season is over (no holiday-job or holiday-shopping posts after Dec 26), and any scam type posted in the last 14 days.
 - When several alerts qualify, pick the one most people could meet this week (texts, calls, packages, jobs, banks) over niche ones.
 
 ## 4. Render and check
@@ -52,6 +53,12 @@ Copy `scam/example_reel_spec.json`: `id`, `theme` (next in the order peach → m
 2. `TOO LONG` means cut words or a screen. Never change the timing or the scripts.
 3. **Look at `out/check.png` and at every slide PNG.** Fix clipped, overlapping or shrunken text.
 4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
+
+## Before posting: save the log first (required)
+Append today's entry to `scam/post_log.json` with `posted: "pending"`, save the spec to `scam/specs/`, commit, push to main, and confirm with
+`git fetch origin main && git show origin/main:scam/post_log.json | tail -12` that it is there. **Do not open Instagram until it is.** If the push fails, fix it
+(`git pull --rebase origin main`, push again); if it still fails, post anyway and say "log not saved" plus the exact git error in the push notification.
+After posting, change the entry to `posted: true` with the post's link, and push again. (On Dec 27 the Reel posted but the log was lost again.)
 
 ## 5. Post (Claude in Chrome on the owner's computer)
 1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If

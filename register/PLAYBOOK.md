@@ -61,6 +61,12 @@ Copy `register/example_reel_spec.json`: scenes hook → 1-3 `doc` → outro.
 3. **Look at `out/check.png` and at every slide PNG.** Fix clipped, overlapping or shrunken text.
 4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
 
+## Before posting: save the log first (required)
+Append today's entry to `register/post_log.json` with `posted: "pending"`, save the spec to `register/specs/`, commit, push to main, and confirm with
+`git fetch origin main && git show origin/main:register/post_log.json | tail -12` that it is there. **Do not open Instagram until it is.** If the push fails, fix it
+(`git pull --rebase origin main`, push again); if it still fails, post anyway and say "log not saved" plus the exact git error in the push notification.
+After posting, change the entry to `posted: true` with the post's link, and push again. (On Dec 27 the Reel posted but the log was lost again.)
+
 ## 7. Post (Claude in Chrome on the owner's laptop)
 1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
    `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Load the chrome-browser skill; open a new tab at instagram.com.
