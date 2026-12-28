@@ -81,5 +81,17 @@
     "format": "reel",
     "posted": true,
     "note": "https://www.instagram.com/p/DhdspGJvEw9/ . Posted by the scheduled run, but its log never reached main; restored from the live post the same day."
+  },
+  {
+    "date": "2026-12-28",
+    "id": "backfill",
+    "topic": "scammers impersonating real charities on crowdfunding sites",
+    "agency": "FTC",
+    "source_title": "Scammers impersonate real charities on crowdfunding sites (Dec 28, 2026)",
+    "theme": "peach",
+    "hook": "That charity fundraiser could be a copy.",
+    "format": "reel",
+    "posted": true,
+    "note": "https://www.instagram.com/daily.scam.alerts/reel/DhgRUJ9hTDH/ . Run posted but had no write access to the repo; restored from the live post."
   }
 ]
