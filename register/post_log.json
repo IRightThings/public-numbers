@@ -211,5 +211,18 @@
     "headlines": [],
     "posted": false,
     "note": "Added by the weekly review Dec 27, 2026: nothing on the live profile for this day and the run left no log. Reason unknown; whether an issue was published could not be checked."
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "backfill",
+    "format": "reel",
+    "hook": "Social Security proposes one way to request a hearing. (cover title)",
+    "documents": [
+      "2026-26365"
+    ],
+    "agency": "Social Security Administration",
+    "kind": "Proposed rule",
+    "posted": true,
+    "note": "https://www.instagram.com/p/DhgHpN1qHl-/ . First Reel in the new format. The run posted but its log never reached main; restored from the live post the same day."
   }
 ]

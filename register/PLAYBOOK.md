@@ -65,7 +65,10 @@ Copy `register/example_reel_spec.json`: scenes hook → 1-3 `doc` → outro.
 Append today's entry to `register/post_log.json` with `posted: "pending"`, save the spec to `register/specs/`, commit, push to main, and confirm with
 `git fetch origin main && git show origin/main:register/post_log.json | tail -12` that it is there. **Do not open Instagram until it is.** If the push fails, fix it
 (`git pull --rebase origin main`, push again); if it still fails, post anyway and say "log not saved" plus the exact git error in the push notification.
-After posting, change the entry to `posted: true` with the post's link, and push again. (On Dec 27 the Reel posted but the log was lost again.)
+**Also, every run, whether or not the push worked:** write `register_<YYYY-MM-DD>.json` with the log entry plus `"git_push"`: "ok", or the exact command and full error or
+refusal text (a permission refusal counts), and copy it with `device_commit_files` to `C:\Users\hoisi\Projects\public_numbers\run_logs\`. Do this before posting and
+update it after. If the copy fails too, put both errors in the last line of your final answer.
+After posting, change the entry to `posted: true` with the post's link, and push again. (On Dec 27 and 28 Reels posted but the logs were lost; the cause is not known yet.)
 
 ## 7. Post (Claude in Chrome on the owner's laptop)
 1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
