@@ -1,0 +1,75 @@
+{
+ "slug": "dogs-smell-stress",
+ "date": "2026-12-28",
+ "theme": "auto",
+ "study": {
+  "title": "Dogs can discriminate between human baseline and psychological stress condition odours",
+  "authors": "Wilson C, Campbell K, Petzel Z, Reeve C",
+  "journal": "PLoS ONE",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0274143",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9518869/",
+  "peer_review_evidence": "Research article in PLoS ONE 17(9): e0274143 (peer-reviewed journal); PMC full text (PMC9518869) lists Received 20 May 2022, Accepted 23 Aug 2022, published 28 Sep 2022, academic editor Markus Metsala; indexed in PubMed (PMID 36170254); CC BY 4.0; no correction, retraction or expression of concern seen on PMC or PubMed pages read",
+  "citation": "Wilson et al. (2022). Dogs can discriminate between human baseline and psychological stress condition odours. PLoS ONE 17(9): e0274143. doi:10.1371/journal.pone.0274143"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "DOGS & SMELL · 2022",
+   "title": "Can your dog smell your stress?",
+   "body": "Scientists bottled people's breath and sweat to **find out**."
+  },
+  {
+   "type": "text",
+   "label": "The test",
+   "title": "Three minutes of mental math.",
+   "body": "36 people counted backwards from 9000 by 17s, out loud. Samples came **before and right after**."
+  },
+  {
+   "type": "big",
+   "label": "The finding",
+   "title": "Four trained dogs picked the stressed sample.",
+   "body_before": "",
+   "value": "93.75%",
+   "caption": "correct across 720 trials, where guessing gets 33%",
+   "body": ""
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you blame the dog…",
+   "items": [
+    {
+     "bold": "Only four dogs,",
+     "text": "trained for this in a lab."
+    },
+    {
+     "bold": "Which smell?",
+     "text": "The chemicals are still unknown."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "You: \"I'm fine.\"",
+   "box_label": "Your dog's nose",
+   "rows": [],
+   "kicker": "Your dog's nose: 93.75% sure you're not."
+  }
+ ],
+ "caption": "Can your dog smell when you're stressed? 🐕\n\nIn a peer-reviewed 2022 study, 36 volunteers gave breath and sweat samples before and right after a stressful three-minute task: counting backwards from 9000 in steps of 17, out loud. Four trained dogs then had to pick the post-stress sample out of three, including the same person's relaxed sample. They got it right 93.75% of the time over 720 trials (guessing would get about 33%), and every dog scored between 90% and 96.88%. The authors say stress changes the chemicals in our breath and sweat in a way dogs can detect.\n\nThe fine print: only four dogs reached testing (20 started training), and they were specially trained in a lab, so this shows dogs can learn to tell the smells apart, not that pets notice them at home. Stress was a short math task measured right afterwards, and samples only counted if the person reported feeling more stressed. Which chemicals the dogs pick up is still unknown.\n\nSend this to someone whose dog always knows.\n\nSource: Wilson C, Campbell K, Petzel Z, Reeve C (2022). Dogs can discriminate between human baseline and psychological stress condition odours. PLoS ONE 17(9): e0274143. doi:10.1371/journal.pone.0274143",
+ "hashtags": [
+  "#science",
+  "#dogs",
+  "#doglovers",
+  "#stress",
+  "#animalbehavior"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "Can your dog smell your stress?",
+  "mood": "upbeat"
+ }
+}
