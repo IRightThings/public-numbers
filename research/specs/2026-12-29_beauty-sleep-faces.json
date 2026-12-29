@@ -1,0 +1,67 @@
+{
+ "slug": "beauty-sleep-faces",
+ "date": "2026-12-29",
+ "theme": "auto",
+ "study": {
+  "title": "Beauty sleep: experimental study on the perceived health and attractiveness of sleep deprived people",
+  "authors": "Axelsson J, Sundelin T, Ingre M, Van Someren EJW, Olsson A, Lekander M",
+  "journal": "BMJ",
+  "year": 2010,
+  "doi": "10.1136/bmj.c6614",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001961",
+  "peer_review_evidence": "Research article (Christmas 2010: Research) in The BMJ 341: c6614, a peer-reviewed journal; PMC full text (PMC3001961) lists Accepted 22 Oct 2010; indexed in PubMed (PMID 21156746); CC BY-NC 2.0 open access; no correction, retraction or expression of concern shown",
+  "citation": "Axelsson et al. (2010). Beauty sleep: experimental study on the perceived health and attractiveness of sleep deprived people. BMJ 341: c6614. doi:10.1136/bmj.c6614"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "SLEEP · 2010",
+   "title": "Can strangers see that you skipped sleep?",
+   "body": "23 people were photographed rested, then after **31 hours awake**."
+  },
+  {
+   "type": "big",
+   "label": "The finding",
+   "title": "65 strangers rated the photos without knowing which was which.",
+   "body_before": "",
+   "value": "-6%",
+   "caption": "how healthy the sleep-deprived faces looked",
+   "body": ""
+  },
+  {
+   "type": "stats",
+   "label": "Also",
+   "title": "Tired faces looked tired. And a bit less attractive.",
+   "body": "",
+   "stats": [
+    {"value": "+19%", "caption": "looked more tired"},
+    {"value": "-4%", "caption": "rated less attractive"}
+   ]
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you cancel plans…",
+   "items": [
+    {"bold": "Only 23 faces,", "text": "young adults in Stockholm."},
+    {"bold": "Extreme sleep loss,", "text": "judged from photos seen for six seconds."}
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Beauty sleep: now peer-reviewed.",
+   "box_label": "Skincare routine",
+   "rows": [],
+   "kicker": "Step 1: go to bed. There is no step 2."
+  }
+ ],
+ "caption": "Can strangers tell when you've skipped sleep? A small experiment says yes 😴\n\nIn a peer-reviewed 2010 study, 23 young adults in Sweden were photographed once after a normal night (about 8 hours) and once after a short night followed by 31 hours awake. 65 observers who didn't know the conditions rated the photos. Sleep-deprived faces were rated about 6% less healthy, 19% more tired and 4% less attractive than the same faces well rested.\n\nThe fine print: only 23 people, aged 18 to 31, were photographed, and the sleep loss was extreme (31 hours awake). Ratings came from photos shown for six seconds each, mostly by students. The attractiveness drop was small, about 2 points on a 100-point scale.\n\nSend this to the friend who swears an all-nighter doesn't show.\n\nSource: Axelsson J, Sundelin T, Ingre M, Van Someren EJW, Olsson A, Lekander M (2010). Beauty sleep: experimental study on the perceived health and attractiveness of sleep deprived people. BMJ 341: c6614. doi:10.1136/bmj.c6614",
+ "hashtags": ["#science", "#sleep", "#beautysleep", "#sleepscience", "#research"],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "Does skipped sleep show on your face?",
+  "mood": "upbeat"
+ }
+}

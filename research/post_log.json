@@ -202,5 +202,19 @@
   "peer_review_evidence": "Research article in PLoS ONE 17(9): e0274143 (peer-reviewed journal); PMC full text (PMC9518869) lists Received 20 May 2022, Accepted 23 Aug 2022, published 28 Sep 2022, academic editor Markus Metsala; indexed in PubMed (PMID 36170254); CC BY 4.0; no correction, retraction or expression of concern seen on PMC or PubMed pages read",
   "posted": true,
   "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/DhgNEnDyKr3/ (27.9 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. EurekAlert listing fetch was refused (permission not answered); study found via WebSearch, numbers from PMC9518869 abstract/methods and PDF front matter. Switched back to public_numbers."
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "beauty-sleep-faces",
+  "hook": "Does skipped sleep show on your face?",
+  "hook_type": "question",
+  "format": "reel",
+  "theme": "bubblegum",
+  "field": "sleep / perception",
+  "study": "Axelsson et al. (2010). Beauty sleep: experimental study on the perceived health and attractiveness of sleep deprived people. BMJ 341: c6614. doi:10.1136/bmj.c6614",
+  "doi": "10.1136/bmj.c6614",
+  "peer_review_evidence": "Research article (Christmas 2010: Research) in The BMJ 341: c6614, a peer-reviewed journal; PMC full text (PMC3001961) lists Accepted 22 Oct 2010; indexed in PubMed (PMID 21156746); CC BY-NC 2.0 open access; no correction, retraction or expression of concern shown",
+  "posted": true,
+  "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/Dhixru_S4Vq/ (27.6 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. EurekAlert listing fetch refused (permission not answered); study found via WebSearch, numbers from PMC3001961 full text. Switched back to public_numbers."
  }
 ]
