@@ -105,7 +105,7 @@
     "hook": "That voice may not be your grandkid.",
     "hook_type": "correction",
     "format": "reel",
-    "posted": "pending",
-    "note": "Fallback to the 90-day window: no unposted, non-seasonal scam alert in the past 30 days."
+    "posted": true,
+    "note": "https://www.instagram.com/daily.scam.alerts/reel/Dhi2QtixV-v/ . Fallback to the 90-day window: no unposted, non-seasonal scam alert in the past 30 days."
   }
 ]
