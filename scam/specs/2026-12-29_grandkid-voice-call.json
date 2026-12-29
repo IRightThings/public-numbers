@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-29_grandkid-voice-call",
+ "theme": "mint",
+ "source": "Source: FTC Consumer Alert, “‘Grandpa, I need your help!’ How to spot and avoid grandkid scams,” Nov 18, 2026",
+ "reel": {
+  "series": "Scam of the day",
+  "hook": "That voice may not be your grandkid.",
+  "mood": "tense"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "FTC alert · Nov 18, 2026",
+   "icon": "phone",
+   "title": "“Grandpa, I'm in trouble.” Is it really them?",
+   "sub": "Scammers can clone a loved one's voice."
+  },
+  {
+   "type": "list",
+   "kicker": "How it works",
+   "title": "A family emergency that isn't real",
+   "style": "num",
+   "items": [
+    [
+     "They call as someone you love",
+     ""
+    ],
+    [
+     "They need money ASAP",
+     ""
+    ],
+    [
+     "They say: keep it secret",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Red flags",
+   "title": "Listen for these",
+   "style": "flag",
+   "items": [
+    [
+     "Send money right now",
+     ""
+    ],
+    [
+     "Don't tell anyone",
+     ""
+    ],
+    [
+     "Pay by gift card, wire or crypto",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "The one rule",
+   "icon": "shield",
+   "title": "Hang up. Then call another family member.",
+   "sub": "Check the story before you send anything."
+  },
+  {
+   "type": "outro",
+   "title": "Whose grandparents should see this?",
+   "sub": "Send them this. New scam, every day."
+  }
+ ],
+ "caption": "Got a call from a grandchild in trouble who needs money now? 📞\n\nThe FTC warned (Nov 18, 2026) about family emergency scams. Someone calls pretending to be a person you love, says they need money ASAP, maybe for bail or car repairs, and asks you to keep it secret. Some scammers clone voices or fake videos, so don't trust the voice on the line.\n\n✅ Slow down. Hang up, or say you'll call right back\n✅ Call another family member or friend to check the story\n✅ Never send money to anyone who insists you can only pay by wire transfer, cryptocurrency, payment app or gift card\n✅ Already paid? Act quickly to try to get your money back\n\nSend this to a grandparent, or to someone who has one.\n\nReport it: ReportFraud.ftc.gov\nSource: FTC Consumer Alerts (Nov 18, 2026). Not affiliated with the FTC.\n\n#grandparentscam #familyemergencyscam #voicecloning #scamalert #phonescam"
+}

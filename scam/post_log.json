@@ -93,5 +93,19 @@
     "format": "reel",
     "posted": true,
     "note": "https://www.instagram.com/daily.scam.alerts/reel/DhgRUJ9hTDH/ . Run posted but had no write access to the repo; restored from the live post."
+  },
+  {
+    "date": "2026-12-29",
+    "id": "2026-12-29_grandkid-voice-call",
+    "topic": "family emergency / grandkid call, cloned voice",
+    "agency": "FTC",
+    "source_title": "“Grandpa, I need your help!” How to spot and avoid grandkid scams (Nov 18, 2026)",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
+    "theme": "mint",
+    "hook": "That voice may not be your grandkid.",
+    "hook_type": "correction",
+    "format": "reel",
+    "posted": "pending",
+    "note": "Fallback to the 90-day window: no unposted, non-seasonal scam alert in the past 30 days."
   }
 ]
