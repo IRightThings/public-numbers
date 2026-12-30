@@ -1,0 +1,81 @@
+{
+ "slug": "expensive-wine-blind-tastings",
+ "date": "2026-12-30",
+ "theme": "auto",
+ "study": {
+  "title": "Do More Expensive Wines Taste Better? Evidence from a Large Sample of Blind Tastings",
+  "authors": "Goldstein R, Almenberg J, Dreber A, Emerson JW, Herschkowitsch A, Katz J",
+  "journal": "Journal of Wine Economics",
+  "year": 2008,
+  "doi": "10.1017/S1931436100000523",
+  "url": "https://goldstein.faculty.ucdavis.edu/wp-content/uploads/sites/290/2020/02/Goldstein-2008-Do-More-Expensive-Wines-Taste-Better.pdf",
+  "peer_review_evidence": "Research article in Journal of Wine Economics 3(1): 1-9, Spring 2008 (peer-reviewed journal of the American Association of Wine Economists, published by Cambridge University Press); DOI 10.1017/S1931436100000523 resolves to the Cambridge article page; published PDF (journal header, not a working paper) read in full this run; acknowledgments thank an anonymous referee; no retraction, correction or expression of concern seen on the DOI page or PDF",
+  "citation": "Goldstein et al. (2008). Do more expensive wines taste better? Evidence from a large sample of blind tastings. J. Wine Econ. 3: 1-9. doi:10.1017/S1931436100000523"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "FOOD & DRINK · 2008",
+   "title": "Does pricier wine taste better?",
+   "body": "523 wines, $1.65 to $150, all tasted **blind**."
+  },
+  {
+   "type": "big",
+   "label": "The finding",
+   "title": "Tasted blind, pricier wine scored slightly lower.",
+   "body_before": "",
+   "value": "-4 pts",
+   "caption": "rating (of 100) at 10x the price, non-experts",
+   "body": ""
+  },
+  {
+   "type": "stats",
+   "label": "The twist",
+   "title": "Trained tasters leaned the other way.",
+   "body": "A weak result, though.",
+   "stats": [
+    {
+     "value": "+7 pts",
+     "caption": "at 10x the price (about 12% of tasters)"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you buy the cheap stuff…",
+   "items": [
+    {
+     "bold": "Volunteer tasters,",
+     "text": "at tastings run by the lead author."
+    },
+    {
+     "bold": "Small effect,",
+     "text": "rated on a simple 4-point scale."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Tasting notes: hints of $9.99.",
+   "box_label": "Pairs well with",
+   "rows": [],
+   "kicker": "Not telling your guests what it cost."
+  }
+ ],
+ "caption": "Does expensive wine actually taste better? Not to most people who can't see the price 🍷\n\nIn a peer-reviewed 2008 study, 506 volunteers rated 523 wines priced from $1.65 to $150 in 6,175 double-blind tastings across the US. For tasters without wine training, the link between price and rating was small and slightly negative: a wine costing 10 times more scored about 4 points lower on a 100-point scale. The roughly 12% with wine training leaned the other way (about 7 points higher), but that result was only weakly significant.\n\nThe fine print: tasters were unpaid volunteers, likely more educated and more often from the food and wine trade than average. The tastings were organized by the lead author, whose company also published a book on the topic. Wines were rated on a simple 4-point scale (Bad to Great), and the effects were small.\n\nSend this to the friend picking the wine for New Year's Eve.\n\nSource: Goldstein R, Almenberg J, Dreber A, Emerson JW, Herschkowitsch A, Katz J (2008). Do more expensive wines taste better? Evidence from a large sample of blind tastings. Journal of Wine Economics 3(1): 1-9. doi:10.1017/S1931436100000523",
+ "hashtags": [
+  "#science",
+  "#wine",
+  "#foodscience",
+  "#tastetest",
+  "#newyearseve"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "Does pricier wine taste better?",
+  "mood": "upbeat"
+ }
+}

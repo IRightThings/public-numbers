@@ -216,5 +216,19 @@
   "peer_review_evidence": "Research article (Christmas 2010: Research) in The BMJ 341: c6614, a peer-reviewed journal; PMC full text (PMC3001961) lists Accepted 22 Oct 2010; indexed in PubMed (PMID 21156746); CC BY-NC 2.0 open access; no correction, retraction or expression of concern shown",
   "posted": true,
   "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/Dhixru_S4Vq/ (27.6 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. EurekAlert listing fetch refused (permission not answered); study found via WebSearch, numbers from PMC3001961 full text. Switched back to public_numbers."
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "expensive-wine-blind-tastings",
+  "hook": "Does pricier wine taste better?",
+  "hook_type": "question",
+  "format": "reel",
+  "theme": "newsprint_mono",
+  "field": "food & drink / taste perception",
+  "study": "Goldstein et al. (2008). Do more expensive wines taste better? Evidence from a large sample of blind tastings. J. Wine Econ. 3: 1-9. doi:10.1017/S1931436100000523",
+  "doi": "10.1017/S1931436100000523",
+  "peer_review_evidence": "Research article in Journal of Wine Economics 3(1): 1-9, Spring 2008 (peer-reviewed journal of the American Association of Wine Economists, published by Cambridge University Press); DOI 10.1017/S1931436100000523 resolves to the Cambridge article page; published PDF (journal header, not a working paper) read in full this run; acknowledgments thank an anonymous referee; no retraction, correction or expression of concern seen on the DOI page or PDF",
+  "posted": true,
+  "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/DhlWAeASWfw/ (28.1 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. EurekAlert listing fetch refused (robots_disallowed); study found via WebSearch, numbers from the published PDF (J Wine Econ 3(1):1-9) on the author's UC Davis page. file_upload refused /home/claude/upload, used /mnt/user-data/outputs. Switched back to public_numbers."
  }
 ]
