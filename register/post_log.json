@@ -1,242 +1,256 @@
 [
-  {
-    "date": "2026-12-09",
-    "slug": "fr-2026-12-09-roundup",
-    "documents": [
-      "2026-25000",
-      "2026-24980",
-      "2026-24958"
-    ],
-    "headlines": [
-      "CFTC: new limits on prediction-market listings",
-      "FDA: sepsis-prediction software is Class II",
-      "NOAA: deep seabed mining exploration application"
-    ],
-    "posted": false,
-    "note": "Test reel built in chat; owner to post or skip."
-  },
-  {
-    "date": "2026-12-09",
-    "slug": "fr-2026-12-09-hfc-nhtsa-gras",
-    "documents": [
-      "2026-24939",
-      "2026-24892",
-      "2026-24900"
-    ],
-    "headlines": [
-      "EPA: transport fridge units exempted from HFC leak repair rules",
-      "NHTSA: Tesla sudden-acceleration petition DP23002 denied",
-      "FDA: 30 more days to comment on GRAS proposed rule"
-    ],
-    "posted": true,
-    "note": "Posted by scheduled run to @register_daily; Facebook share off, AI label off. Picked different docs from the earlier unposted test reel (not reposted). Weekly review Dec 27, 2026: this Reel is no longer on the live profile; only the carousel version is."
-  },
-  {
-    "date": "2026-12-09",
-    "slug": "fr-2026-12-09-hfc-nhtsa-gras-carousel",
-    "format": "carousel",
-    "documents": [
-      "2026-24939",
-      "2026-24892",
-      "2026-24900"
-    ],
-    "headlines": [
-      "EPA: transport fridge units exempted from HFC leak repair rules",
-      "NHTSA: Tesla sudden-acceleration petition DP23002 denied",
-      "FDA: 30 more days to comment on GRAS proposed rule"
-    ],
-    "posted": true,
-    "note": "Same stories as today's reel, reposted as the first 5-slide carousel in the new light design at the owner's request. Facebook share off, AI label off."
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "fr-2026-12-10-unposted",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted: the Federal Register API fetch was blocked because the web-fetch permission request for federalregister.gov went unanswered during the unattended run, so no documents could be verified."
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "fr-2026-12-10-unposted-2",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted (second attempt): this scheduled run started in the cloud without access to the owner's laptop, so Claude in Chrome could not be reached. Stopped before research per the playbook's stop rule."
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "fr-2026-12-10-unposted-3",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted (manual re-run requested by owner): run again started in the cloud with no link to the owner's laptop, so Claude in Chrome was unreachable. Stopped per the playbook's stop rule; no posted entry written."
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "fr-2026-12-10-unposted-4",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted (manual run, 4th attempt): the web fetch of the fixed FR API list URL returned only a cached copy dated 2026-10-26, with no 2026-12-10 documents, so none of today's documents could be verified. Building a date-filtered URL is not allowed, so the run stopped before Chrome."
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "fr-2026-12-10-lending-satellites-wine",
-    "format": "carousel",
-    "documents": [
-      "2026-25165",
-      "2026-25064",
-      "2026-25093"
-    ],
-    "headlines": [
-      "CFPB: 2027 inflation updates to lending dollar thresholds",
-      "FCC: proposes more airwaves for satellite communications",
-      "TTB: proposed \"Carmel Coast\" wine region in California"
-    ],
-    "posted": true,
-    "note": "Live run with the owner present (5th attempt for Dec 10). FR list fetched live; document details read from the govinfo pdf_url values the API returned (no json_url in the list response). Posted https://www.instagram.com/p/DgyomKtly5p/ ; Facebook share off, AI label off; switched back to public_numbers."
-  },
-  {
-    "date": "2026-12-11",
-    "slug": "fr-2026-12-11-unposted",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted (scheduled run, 8:33pm ET): the web fetch of the fixed FR API list URL returned only a stored copy dated 2026-10-26, with no 2026-12-11 documents, so none of today's documents could be verified. Building a date-filtered URL or fetching another way is not allowed, so the run stopped before Chrome."
-  },
-  {
-    "date": "2026-12-14",
-    "slug": "fr-2026-12-14-unposted",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Not posted (scheduled run, 1:08pm ET): the web fetch of the fixed FR API list URL failed with PROVENANCE_REQUIRED (the fetch permission prompt for that URL was not answered in time). Per the routine, no workaround was attempted; the run stopped before Chrome."
-  },
-  {
-    "date": "2026-12-15",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "BIS: quantum and chip export controls",
-      "CPSC: cribs and play yards",
-      "FMCSA: NYC bus idling"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/Dg-pGxwkpLD/"
-  },
-  {
-    "date": "2026-12-16",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "BIS: battery imports",
-      "HUD: Section 8 rents",
-      "FTC: appliance labels petition"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhBN4sWkkfG/"
-  },
-  {
-    "date": "2026-12-17",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "Executive Order 14444: Dec 24 closure",
-      "SEC: tokenized securities",
-      "NIST: deepfake detection"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhDysaNknen/"
-  },
-  {
-    "date": "2026-12-18",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "FCC: drone spectrum",
-      "Treasury: paper checks",
-      "FWS: endangered species"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhGXixrkhkI/"
-  },
-  {
-    "date": "2026-12-21",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "BLM: public land grazing",
-      "USPS: international mail",
-      "APHIS: mamey sapote imports"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhOF9Tjkkjp/"
-  },
-  {
-    "date": "2026-12-22",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "FDA: dairy standards",
-      "EBSA: small-business health plans",
-      "NRC: nuclear permit"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhQq2DWElMj/"
-  },
-  {
-    "date": "2026-12-23",
-    "slug": "backfill",
-    "format": "carousel",
-    "headlines": [
-      "FRA: high-speed rail",
-      "FinCEN: whistleblower awards",
-      "APHIS: Hawaii limes"
-    ],
-    "posted": true,
-    "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhTQB1kEls0/"
-  },
-  {
-    "date": "2026-12-24",
-    "slug": "no-post-2026-12-24",
-    "format": "carousel",
-    "documents": [],
-    "headlines": [],
-    "posted": false,
-    "note": "Added by the weekly review Dec 27, 2026: nothing on the live profile for this day and the run left no log. Reason unknown; whether an issue was published could not be checked."
-  },
-  {
-    "date": "2026-12-28",
-    "slug": "backfill",
-    "format": "reel",
-    "hook": "Social Security proposes one way to request a hearing. (cover title)",
-    "documents": [
-      "2026-26365"
-    ],
-    "agency": "Social Security Administration",
-    "kind": "Proposed rule",
-    "posted": true,
-    "note": "https://www.instagram.com/p/DhgHpN1qHl-/ . First Reel in the new format. The run posted but its log never reached main; restored from the live post the same day."
-  },
-  {
-    "date": "2026-12-29",
-    "slug": "fr-2026-12-28-immersion-water-heaters",
-    "documents": [
-      "2026-26304"
-    ],
-    "hook": "Do you heat a tub or pool with a plug-in heater?",
-    "hook_type": "question",
-    "format": "reel",
-    "agency": "Consumer Product Safety Commission",
-    "kind": "Notice",
-    "posted": true,
-    "note": "https://www.instagram.com/reel/DhisjyoKBEE/ . Facebook share off, AI label off. file_upload refused /home/claude/upload/ but accepted the repo's out/ folder. Latest issue shown on federalregister.gov at 1:10pm ET was Dec 28, 2026; document published Dec 28."
-  }
+ {
+  "date": "2026-12-09",
+  "slug": "fr-2026-12-09-roundup",
+  "documents": [
+   "2026-25000",
+   "2026-24980",
+   "2026-24958"
+  ],
+  "headlines": [
+   "CFTC: new limits on prediction-market listings",
+   "FDA: sepsis-prediction software is Class II",
+   "NOAA: deep seabed mining exploration application"
+  ],
+  "posted": false,
+  "note": "Test reel built in chat; owner to post or skip."
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "fr-2026-12-09-hfc-nhtsa-gras",
+  "documents": [
+   "2026-24939",
+   "2026-24892",
+   "2026-24900"
+  ],
+  "headlines": [
+   "EPA: transport fridge units exempted from HFC leak repair rules",
+   "NHTSA: Tesla sudden-acceleration petition DP23002 denied",
+   "FDA: 30 more days to comment on GRAS proposed rule"
+  ],
+  "posted": true,
+  "note": "Posted by scheduled run to @register_daily; Facebook share off, AI label off. Picked different docs from the earlier unposted test reel (not reposted). Weekly review Dec 27, 2026: this Reel is no longer on the live profile; only the carousel version is."
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "fr-2026-12-09-hfc-nhtsa-gras-carousel",
+  "format": "carousel",
+  "documents": [
+   "2026-24939",
+   "2026-24892",
+   "2026-24900"
+  ],
+  "headlines": [
+   "EPA: transport fridge units exempted from HFC leak repair rules",
+   "NHTSA: Tesla sudden-acceleration petition DP23002 denied",
+   "FDA: 30 more days to comment on GRAS proposed rule"
+  ],
+  "posted": true,
+  "note": "Same stories as today's reel, reposted as the first 5-slide carousel in the new light design at the owner's request. Facebook share off, AI label off."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted: the Federal Register API fetch was blocked because the web-fetch permission request for federalregister.gov went unanswered during the unattended run, so no documents could be verified."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-2",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (second attempt): this scheduled run started in the cloud without access to the owner's laptop, so Claude in Chrome could not be reached. Stopped before research per the playbook's stop rule."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-3",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (manual re-run requested by owner): run again started in the cloud with no link to the owner's laptop, so Claude in Chrome was unreachable. Stopped per the playbook's stop rule; no posted entry written."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-unposted-4",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (manual run, 4th attempt): the web fetch of the fixed FR API list URL returned only a cached copy dated 2026-10-26, with no 2026-12-10 documents, so none of today's documents could be verified. Building a date-filtered URL is not allowed, so the run stopped before Chrome."
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "fr-2026-12-10-lending-satellites-wine",
+  "format": "carousel",
+  "documents": [
+   "2026-25165",
+   "2026-25064",
+   "2026-25093"
+  ],
+  "headlines": [
+   "CFPB: 2027 inflation updates to lending dollar thresholds",
+   "FCC: proposes more airwaves for satellite communications",
+   "TTB: proposed \"Carmel Coast\" wine region in California"
+  ],
+  "posted": true,
+  "note": "Live run with the owner present (5th attempt for Dec 10). FR list fetched live; document details read from the govinfo pdf_url values the API returned (no json_url in the list response). Posted https://www.instagram.com/p/DgyomKtly5p/ ; Facebook share off, AI label off; switched back to public_numbers."
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "fr-2026-12-11-unposted",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (scheduled run, 8:33pm ET): the web fetch of the fixed FR API list URL returned only a stored copy dated 2026-10-26, with no 2026-12-11 documents, so none of today's documents could be verified. Building a date-filtered URL or fetching another way is not allowed, so the run stopped before Chrome."
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "fr-2026-12-14-unposted",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Not posted (scheduled run, 1:08pm ET): the web fetch of the fixed FR API list URL failed with PROVENANCE_REQUIRED (the fetch permission prompt for that URL was not answered in time). Per the routine, no workaround was attempted; the run stopped before Chrome."
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "BIS: quantum and chip export controls",
+   "CPSC: cribs and play yards",
+   "FMCSA: NYC bus idling"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/Dg-pGxwkpLD/"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "BIS: battery imports",
+   "HUD: Section 8 rents",
+   "FTC: appliance labels petition"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhBN4sWkkfG/"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "Executive Order 14444: Dec 24 closure",
+   "SEC: tokenized securities",
+   "NIST: deepfake detection"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhDysaNknen/"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "FCC: drone spectrum",
+   "Treasury: paper checks",
+   "FWS: endangered species"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhGXixrkhkI/"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "BLM: public land grazing",
+   "USPS: international mail",
+   "APHIS: mamey sapote imports"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhOF9Tjkkjp/"
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "FDA: dairy standards",
+   "EBSA: small-business health plans",
+   "NRC: nuclear permit"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhQq2DWElMj/"
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "backfill",
+  "format": "carousel",
+  "headlines": [
+   "FRA: high-speed rail",
+   "FinCEN: whistleblower awards",
+   "APHIS: Hawaii limes"
+  ],
+  "posted": true,
+  "note": "Backfilled Dec 27, 2026 from the live profile covers; the run posted but its log was never pushed. Document numbers not recorded. https://www.instagram.com/p/DhTQB1kEls0/"
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "no-post-2026-12-24",
+  "format": "carousel",
+  "documents": [],
+  "headlines": [],
+  "posted": false,
+  "note": "Added by the weekly review Dec 27, 2026: nothing on the live profile for this day and the run left no log. Reason unknown; whether an issue was published could not be checked."
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "backfill",
+  "format": "reel",
+  "hook": "Social Security proposes one way to request a hearing. (cover title)",
+  "documents": [
+   "2026-26365"
+  ],
+  "agency": "Social Security Administration",
+  "kind": "Proposed rule",
+  "posted": true,
+  "note": "https://www.instagram.com/p/DhgHpN1qHl-/ . First Reel in the new format. The run posted but its log never reached main; restored from the live post the same day."
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "fr-2026-12-28-immersion-water-heaters",
+  "documents": [
+   "2026-26304"
+  ],
+  "hook": "Do you heat a tub or pool with a plug-in heater?",
+  "hook_type": "question",
+  "format": "reel",
+  "agency": "Consumer Product Safety Commission",
+  "kind": "Notice",
+  "posted": true,
+  "note": "https://www.instagram.com/reel/DhisjyoKBEE/ . Facebook share off, AI label off. file_upload refused /home/claude/upload/ but accepted the repo's out/ folder. Latest issue shown on federalregister.gov at 1:10pm ET was Dec 28, 2026; document published Dec 28."
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "fr-2026-12-30-1000-child-contribution",
+  "documents": [
+   "2026-26575"
+  ],
+  "hook": "The $1,000 for new babies isn't automatic.",
+  "hook_type": "correction",
+  "format": "reel",
+  "agency": "Internal Revenue Service",
+  "kind": "Final rule",
+  "posted": "pending",
+  "note": ""
+ }
 ]

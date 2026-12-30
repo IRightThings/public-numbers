@@ -1,0 +1,60 @@
+{
+ "slug": "fr-2026-12-30-1000-child-contribution",
+ "date": "2026-12-30",
+ "reel": {
+  "series": "New rule, plain English",
+  "hook": "The $1,000 for babies isn't automatic",
+  "mood": "hopeful"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "The $1,000 for new babies isn't automatic.",
+   "sub": "For U.S. citizen kids born 2025 through 2028.",
+   "note": "Federal Register · Wed, Dec 30, 2026"
+  },
+  {
+   "type": "doc",
+   "kind": "Final rule",
+   "agency": "Internal Revenue Service",
+   "headline": "Someone has to ask for it",
+   "points": [
+    "A parent, for example, on Form 4547 or online",
+    "The child needs a Social Security number first"
+   ]
+  },
+  {
+   "type": "doc",
+   "kind": "Final rule",
+   "agency": "Internal Revenue Service",
+   "headline": "Where the money goes",
+   "points": [
+    "Into the child's \"Trump account,\" one time only",
+    "Deadline: Dec 31 of the year they turn 17"
+   ],
+   "key_date": {
+    "label": "Takes effect",
+    "date": "Mar 1, 2027",
+    "note": "Federal Register doc. 2026-26575"
+   }
+  },
+  {
+   "type": "outro",
+   "title": "Know a new parent?",
+   "body": "Send this to them.",
+   "sources": [
+    "Federal Register, Dec 30, 2026",
+    "Doc. 2026-26575"
+   ],
+   "cta": "We read the Federal Register daily. Follow for the next rule."
+  }
+ ],
+ "caption": "🏛️ The $1,000 federal contribution for babies isn't automatic. A new IRS final rule says someone has to elect it for the child.\n\nWho it covers: U.S. citizens born from 2025 through 2028 who have a Social Security number.\nWho can ask: a person who expects the child to be their \"qualifying child\" for tax purposes that year, such as a parent, or in some cases a grandparent or foster parent.\nHow: IRS Form 4547, or an online application or web page the Treasury makes available. It isn't part of your tax return.\nWhere it goes: only into the child's \"Trump account,\" the name used in the law. One time per child.\nWhen: any time from the day the child qualifies until December 31 of the year they turn 17.\n\nThe rule takes effect March 1, 2027, and applies on or after January 1, 2026. The IRS says it is also considering more ways to make the election.\n\nSend this to a new or expecting parent.\n\nWhat this doesn't cover: how this will play out. We report what the document says.\n\nSource: Federal Register, Dec 30, 2026 (doc. 2026-26575, 91 FR 87868)",
+ "hashtags": [
+  "#FederalRegister",
+  "#IRS",
+  "#newparents",
+  "#newborn",
+  "#personalfinance"
+ ]
+}
