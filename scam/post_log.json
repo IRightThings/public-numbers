@@ -107,5 +107,16 @@
     "format": "reel",
     "posted": true,
     "note": "https://www.instagram.com/daily.scam.alerts/reel/Dhi2QtixV-v/ . Fallback to the 90-day window: no unposted, non-seasonal scam alert in the past 30 days."
+  },
+  {
+    "date": "2026-12-30",
+    "id": "2026-12-30_unposted",
+    "topic": "none chosen",
+    "agency": "n/a",
+    "source_url": "",
+    "theme": "",
+    "format": "reel",
+    "posted": false,
+    "note": "Not posted: two Chrome browsers (Browser 1 and Browser 2, both Windows) were connected and the run may not pick one itself. A connection request to both went unanswered. No alert was read and no Reel was built. Next theme is still sky."
   }
 ]
