@@ -8,6 +8,9 @@ Files: `scam/slides.py` (draws the screens), `scripts/slides_to_reel.py` (makes 
 structure), `scam/post_log.json` (read first, append last), `scam/specs/`. The launch queue is finished; ignore `scam/launch/`.
 
 ## 1. Find today's scam (Claude in Chrome)
+**Which browser:** if several Chrome browsers are connected, use **Browser 2** (deviceId `43118bc0-7c24-4d51-9977-e2e1b9b4df3d`) with `select_browser`. The owner chose it on
+Dec 30, 2026; it has daily.scam.alerts signed in. If it isn't in the list, don't pick another: log unposted, notify the owner, and stop.
+
 Load the chrome-browser skill and open **one** new tab. Use it for reading and for posting. Don't use WebFetch: in unattended runs it can need an approval nobody can give, or serve a stale copy.
 **Only open URLs written here, or links exactly as they appear on a page you read.** Never build or edit a URL yourself.
 
