@@ -110,13 +110,16 @@
   },
   {
     "date": "2026-12-30",
-    "id": "2026-12-30_unposted",
-    "topic": "none chosen",
-    "agency": "n/a",
-    "source_url": "",
-    "theme": "",
+    "id": "2026-12-30_health-insurance-ads",
+    "topic": "misleading health insurance ads, robocalls and impersonators (open enrollment)",
+    "agency": "FTC",
+    "source_title": "Seeing lots of ads for health insurance plans during open enrollment? Read this (Oct 29, 2026)",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/10/seeing-lots-ads-health-insurance-plans-during-open-enrollment-read",
+    "theme": "sky",
+    "hook": "Health plan ad? It may not be insurance.",
+    "hook_type": "correction",
     "format": "reel",
-    "posted": false,
-    "note": "Not posted: two Chrome browsers (Browser 1 and Browser 2, both Windows) were connected and the run may not pick one itself. A connection request to both went unanswered. No alert was read and no Reel was built. Next theme is still sky."
+    "posted": "pending",
+    "note": "First run stopped: two Chrome browsers were connected. The owner then chose Browser 2. Fallback to the 90-day window; open enrollment runs to Jan 15."
   }
 ]

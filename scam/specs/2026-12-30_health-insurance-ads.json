@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-30_health-insurance-ads",
+ "theme": "sky",
+ "source": "Source: FTC Consumer Alert, “Seeing lots of ads for health insurance plans during open enrollment? Read this,” Oct 29, 2026",
+ "reel": {
+  "series": "Scam of the day",
+  "hook": "Health plan ad? It may not be insurance.",
+  "mood": "serious"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "FTC alert · Oct 29, 2026",
+   "icon": "alert",
+   "title": "That health plan ad may not be insurance",
+   "sub": "Check before you sign up."
+  },
+  {
+   "type": "list",
+   "kicker": "How it works",
+   "title": "What the ad may hide",
+   "style": "num",
+   "items": [
+    [
+     "Limited benefits sold as full coverage",
+     ""
+    ],
+    [
+     "A discount card, not insurance",
+     ""
+    ],
+    [
+     "An impersonator, not your insurer",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Red flags",
+   "title": "Slow down if you get",
+   "style": "flag",
+   "items": [
+    [
+     "A recorded sales call",
+     ""
+    ],
+    [
+     "An ad that looks like the government",
+     ""
+    ],
+    [
+     "A plan pitch by text",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "The one rule",
+   "icon": "shield",
+   "title": "Start at HealthCare.gov, not at the ad.",
+   "sub": "Or call the Marketplace: 1-800-318-2596"
+  },
+  {
+   "type": "outro",
+   "title": "Who do you know that's shopping for a health plan?",
+   "sub": "Send them this. New scam, every day."
+  }
+ ],
+ "caption": "Is that health insurance ad a scam? 🩺\n\nThe FTC warned (Oct 29, 2026) that some ads and calls during open enrollment (Nov. 1 – Jan. 15) promise comprehensive health insurance but offer limited benefits, or sell medical discount cards that aren't insurance at all. Others come from impersonators posing as the government or well-known insurers.\n\n✅ Start at HealthCare.gov or call the Marketplace Call Center: 1-800-318-2596\n✅ Be careful with plan ads in search results and on social media\n✅ Got a prerecorded call selling health insurance? The FTC says those robocalls are illegal\n\nSend this to someone shopping for a health plan.\n\nReport it: ReportFraud.ftc.gov\nSource: FTC Consumer Alerts (Oct 29, 2026). Not affiliated with the FTC.\n\n#healthinsurance #openenrollment #scamalert #robocalls #healthcare"
+}
