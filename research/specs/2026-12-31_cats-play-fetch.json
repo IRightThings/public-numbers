@@ -1,0 +1,87 @@
+{
+ "slug": "cats-play-fetch",
+ "date": "2026-12-31",
+ "theme": "auto",
+ "study": {
+  "title": "Making fetch happen: Prevalence and characteristics of fetching behavior in owned domestic cats (Felis catus) and dogs (Canis familiaris)",
+  "authors": "Delgado MM, Stella JL, Croney CC, Serpell JA",
+  "journal": "PLOS ONE",
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0309068",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0309068",
+  "peer_review_evidence": "Research article in PLOS ONE 19(9): e0309068 (peer-reviewed open-access journal); journal page labelled PEER-REVIEWED / RESEARCH ARTICLE, academic editor Simon Clegg (University of Lincoln), Received April 19, 2024, Accepted August 5, 2024, Published September 4, 2024; CC BY; full text read this run on journals.plos.org; no correction, retraction or expression of concern seen on the article page",
+  "citation": "Delgado et al. (2024). Making fetch happen: prevalence and characteristics of fetching behavior in owned domestic cats and dogs. PLoS ONE 19(9): e0309068. doi:10.1371/journal.pone.0309068"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "ANIMALS · 2024",
+   "title": "Think only dogs play fetch?",
+   "body": "Owner surveys on 8,224 cats found more fetchers than **earlier estimates**."
+  },
+  {
+   "type": "bars",
+   "label": "The finding",
+   "title": "Pets that play fetch, say their owners",
+   "subtitle": "at least sometimes",
+   "bars": [
+    {
+     "label": "Dogs",
+     "value": 77.8,
+     "display": "78%"
+    },
+    {
+     "label": "Cats",
+     "value": 40.9,
+     "display": "41%"
+    }
+   ],
+   "takeaway": "About **4 in 10** cats fetch."
+  },
+  {
+   "type": "callout",
+   "label": "Who fetches",
+   "title": "Young, indoor-only cats in homes without a dog fetched more.",
+   "body": "",
+   "box_label": "More likely than expected",
+   "box_text": "Bengal, Burmese, Siamese and Tonkinese cats"
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you throw a toy mouse…",
+   "items": [
+    {
+     "bold": "Owner reports,",
+     "text": "from volunteers, not watched by scientists."
+    },
+    {
+     "bold": "Trained or natural?",
+     "text": "The survey couldn't tell."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Fetch, cat edition: terms apply.",
+   "box_label": "Terms",
+   "rows": [],
+   "kicker": "Toy returned at the cat's sole discretion."
+  }
+ ],
+ "caption": "Think only dogs play fetch? About 4 in 10 cats do too, according to their owners 🐈\n\nIn a peer-reviewed 2024 study, researchers looked at online behavior surveys covering 8,224 cats and 73,724 dogs. Owners said 40.9% of cats and 77.8% of dogs fetch at least sometimes, more cats than earlier estimates suggested. Cats that lived indoors only, lived without a dog, and were younger were more likely to fetch; female cats and cats with health problems were less likely. Bengal, Burmese, Siamese and Tonkinese cats fetched more often than expected.\n\nThe fine print: the data are owners' answers to voluntary online surveys (over half from the US), not observations, and the people who answered may not represent all pet owners. The survey didn't separate trained from spontaneous fetching, the cat and dog surveys weren't directly comparable, and some effects were small.\n\nSend this to the friend whose cat keeps bringing back hair ties.\n\nSource: Delgado MM, Stella JL, Croney CC, Serpell JA (2024). Making fetch happen: Prevalence and characteristics of fetching behavior in owned domestic cats (Felis catus) and dogs (Canis familiaris). PLOS ONE 19(9): e0309068. doi:10.1371/journal.pone.0309068",
+ "hashtags": [
+  "#science",
+  "#cats",
+  "#catbehavior",
+  "#pets",
+  "#animalbehavior"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "Think only dogs play fetch?",
+  "mood": "upbeat"
+ }
+}

@@ -233,16 +233,16 @@
  },
  {
   "date": "2026-12-31",
-  "slug": null,
-  "hook": null,
-  "hook_type": null,
+  "slug": "cats-play-fetch",
+  "hook": "Think only dogs play fetch?",
+  "hook_type": "correction",
   "format": "reel",
-  "theme": null,
-  "field": null,
-  "study": null,
-  "doi": null,
-  "peer_review_evidence": null,
-  "posted": false,
-  "note": "Not posted: two Chrome browsers were connected (Browser 1 6fbc995f..., Browser 2 43118bc0...) and none was selected for this session. The Chrome tool requires the owner to choose; no choice for Et Al. is recorded in research/PLAYBOOK.md, so the run stopped before choosing a study. Owner needs to say which browser has et.al.science signed in."
+  "theme": "lab_notebook",
+  "field": "animal behaviour / cats & play",
+  "study": "Delgado et al. (2024). Making fetch happen: prevalence and characteristics of fetching behavior in owned domestic cats and dogs. PLoS ONE 19(9): e0309068. doi:10.1371/journal.pone.0309068",
+  "doi": "10.1371/journal.pone.0309068",
+  "peer_review_evidence": "Research article in PLOS ONE 19(9): e0309068 (peer-reviewed open-access journal); journal page labelled PEER-REVIEWED / RESEARCH ARTICLE, academic editor Simon Clegg (University of Lincoln), Received April 19, 2024, Accepted August 5, 2024, Published September 4, 2024; CC BY; full text read this run on journals.plos.org; no correction, retraction or expression of concern seen on the article page",
+  "posted": true,
+  "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/Dhn8MGjyrNt/ (28.4 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. First scheduled run stopped: two Chrome browsers connected, none selected. The owner then said to try both; Browser 2 (43118bc0-7c24-4d51-9977-e2e1b9b4df3d) has et.al.science, so Browser 1 wasn't needed. Study found via WebSearch; numbers from the PLOS ONE full text read in Chrome (40.9% cats, 77.8% dogs, n=8,224 cats / 73,724 dogs, predictors, breeds, Limitations section). Live profile checked: no prior cat post. file_upload used /mnt/user-data/outputs. Switched back to public_numbers."
  }
 ]

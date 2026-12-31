@@ -65,6 +65,8 @@ A study qualifies only if ALL hold, and you record the evidence in `study.peer_r
 4. Verification pass: re-check every number, date, name and claim against the page you read this run. Remove what you can't match.
 
 ## 6. Post (Claude in Chrome on the owner's computer)
+**Which browser:** if several Chrome browsers are connected, use **Browser 2** (deviceId `43118bc0-7c24-4d51-9977-e2e1b9b4df3d`) with `select_browser`; it has
+et.al.science in its account switcher (owner said to try both, Dec 31, 2026). If it isn't in the list, don't pick another: log unposted, notify the owner, and stop.
 1. Work in the folder this session started in; copy `reel.mp4`, `cover.png` and `caption.txt` there (e.g. `/home/claude/upload/`). If
    `file_upload` refuses that path, use `/mnt/user-data/outputs/`. Load the chrome-browser skill; open a new tab at instagram.com.
 2. Make sure the active account is **et.al.science**. If not, use Switch → et.al.science. If Instagram asks for a password, STOP: log it
