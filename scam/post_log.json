@@ -121,5 +121,19 @@
     "format": "reel",
     "posted": true,
     "note": "https://www.instagram.com/daily.scam.alerts/reel/Dhlbk-jB2Cj/ . First run stopped: two Chrome browsers were connected. The owner then chose Browser 2. Fallback to the 90-day window; open enrollment runs to Jan 15."
+  },
+  {
+    "date": "2026-12-31",
+    "id": "2026-12-31_prize-fee-call",
+    "topic": "fake charity sweepstakes win, pay to claim prize",
+    "agency": "FTC",
+    "source_title": "Spot scammers impersonating well-known charities and sweepstakes (Oct 26, 2026)",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/10/spot-scammers-impersonating-well-known-charities-and-sweepstakes",
+    "theme": "lilac",
+    "hook": "Asked to pay for a prize? It's a scam.",
+    "hook_type": "question",
+    "format": "reel",
+    "posted": "pending",
+    "note": "Fallback to the 90-day window: nothing unposted and suitable in the past 30 days."
   }
 ]

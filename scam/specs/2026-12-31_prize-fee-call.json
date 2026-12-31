@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-31_prize-fee-call",
+ "theme": "lilac",
+ "source": "Source: FTC Consumer Alert, “Spot scammers impersonating well-known charities and sweepstakes,” Oct 26, 2026",
+ "reel": {
+  "series": "Scam of the day",
+  "hook": "Asked to pay for a prize? It's a scam.",
+  "mood": "tense"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "FTC alert · Oct 26, 2026",
+   "icon": "phone",
+   "title": "“You won! Just pay to claim your prize.”",
+   "sub": "Got this call? Don't pay."
+  },
+  {
+   "type": "list",
+   "kicker": "How it works",
+   "title": "A fake win, a real bill",
+   "style": "num",
+   "items": [
+    ["A “charity” you support calls", ""],
+    ["It says you won a sweepstakes", ""],
+    ["It wants money or personal info", ""]
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Red flags",
+   "title": "It's a scam if",
+   "style": "flag",
+   "items": [
+    ["You must pay to get the prize", ""],
+    ["Paying “raises your odds”", ""],
+    ["They want your Social Security number", ""]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "The one rule",
+   "icon": "shield",
+   "title": "Real prizes are free. Never pay to get yours.",
+   "sub": "Don't trust caller ID. Scammers can fake it."
+  },
+  {
+   "type": "outro",
+   "title": "Know someone who enters sweepstakes?",
+   "sub": "Send them this. New scam, every day."
+  }
+ ],
+ "caption": "Did you get a call saying you won a sweepstakes, but you have to pay first? 🎁\n\nThe FTC warned (Oct 26, 2026) that scammers pretend to be well-known charities and may say you won a sweepstakes because you donated. Then they ask for money or your Social Security number. The FTC says real prizes are free.\n\n✅ Never pay to get a prize or to raise your odds of winning\n✅ Don't trust caller ID, even if it shows a real agency or company name\n✅ Search the contest name with “complaint,” “review” or “scam,” and scroll past the paid ads\n\nSend this to someone who enters sweepstakes.\n\nReport it: ReportFraud.ftc.gov\nSource: FTC Consumer Alerts (Oct 26, 2026). Not affiliated with the FTC.\n\n#sweepstakesscam #prizescam #scamalert #phonescam #fraudprevention"
+}
