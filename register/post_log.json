@@ -255,11 +255,16 @@
  },
  {
   "date": "2026-12-31",
-  "slug": "no-post-2026-12-31",
+  "slug": "fr-2026-12-29-two-jobs-overtime",
+  "documents": [
+   "2026-26468"
+  ],
+  "hook": "Two jobs, 45 hours a week. Is that overtime?",
+  "hook_type": "question",
   "format": "reel",
-  "documents": [],
-  "hook": null,
-  "posted": false,
-  "note": "Stopped before research: two Chrome browsers were connected (Browser 1, Browser 2) and the owner has to choose one. The saved choice of Browser 2 is in scam/PLAYBOOK.md and covers Daily Scam Alerts only. No Federal Register or Instagram page was opened."
+  "agency": "Labor Department (Wage and Hour Division)",
+  "kind": "Final rule",
+  "posted": "pending",
+  "note": "First attempt stopped: two Chrome browsers were connected. The owner then said to try one, then the other; Browser 2 has register_daily. Document published Dec 29, 91 FR 87762."
  }
 ]

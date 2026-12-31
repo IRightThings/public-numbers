@@ -1,0 +1,60 @@
+{
+ "slug": "fr-2026-12-29-two-jobs-overtime",
+ "date": "2026-12-29",
+ "reel": {
+  "series": "New rule, plain English",
+  "hook": "Do hours at two jobs add up?",
+  "mood": "serious"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Two jobs, 45 hours a week. Is that overtime?",
+   "sub": "It depends how connected the two employers are.",
+   "note": "Federal Register · Tue, Dec 29, 2026"
+  },
+  {
+   "type": "doc",
+   "kind": "Final rule",
+   "agency": "Labor Department",
+   "headline": "The rule's example",
+   "points": [
+    "A cook works 30 hours at one restaurant, 15 at another",
+    "Same owner, shared schedule and pay decisions: count all 45"
+   ]
+  },
+  {
+   "type": "doc",
+   "kind": "Final rule",
+   "agency": "Labor Department",
+   "headline": "When hours don't add up",
+   "points": [
+    "Same franchise, but separate owners who don't coordinate",
+    "Then each job is counted on its own"
+   ],
+   "key_date": {
+    "label": "Takes effect",
+    "date": "Mar 1, 2027",
+    "note": "Federal Register doc. 2026-26468"
+   }
+  },
+  {
+   "type": "outro",
+   "title": "Know someone with two jobs?",
+   "body": "Send this to them.",
+   "sources": [
+    "Federal Register, Dec 29, 2026",
+    "Doc. 2026-26468"
+   ],
+   "cta": "We read the Federal Register daily. Follow for the next rule."
+  }
+ ],
+ "caption": "🏛️ Working two jobs? A new Labor Department final rule spells out when hours at two employers count together for overtime.\n\nThe rule's own example: a cook works 30 hours a week at one restaurant and 15 at another.\nHours add up: one person owns both, and the restaurants coordinate the cook's schedule and set the same pay together. They are \"joint employers\" and must combine the hours.\nHours don't add up: both belong to the same nationwide franchise, but different owners run them and don't coordinate about the cook.\n\nUnder federal law, covered employers owe nonexempt employees overtime for hours over 40 in a workweek. Joint employers share responsibility for those wages. The rule says each case depends on all the facts, and just having two jobs doesn't make your employers joint employers.\n\nThe rule also covers staffing agencies and contractors, and it doesn't override state laws. It takes effect March 1, 2027.\n\nSend this to someone working two jobs.\n\nWhat this doesn't cover: how this will play out. We report what the document says.\n\nSource: Federal Register, Dec 29, 2026 (doc. 2026-26468, 91 FR 87762)",
+ "hashtags": [
+  "#FederalRegister",
+  "#overtime",
+  "#twojobs",
+  "#LaborDepartment",
+  "#workerpay"
+ ]
+}
