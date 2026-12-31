@@ -230,5 +230,19 @@
   "peer_review_evidence": "Research article in Journal of Wine Economics 3(1): 1-9, Spring 2008 (peer-reviewed journal of the American Association of Wine Economists, published by Cambridge University Press); DOI 10.1017/S1931436100000523 resolves to the Cambridge article page; published PDF (journal header, not a working paper) read in full this run; acknowledgments thank an anonymous referee; no retraction, correction or expression of concern seen on the DOI page or PDF",
   "posted": true,
   "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/DhlWAeASWfw/ (28.1 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. EurekAlert listing fetch refused (robots_disallowed); study found via WebSearch, numbers from the published PDF (J Wine Econ 3(1):1-9) on the author's UC Davis page. file_upload refused /home/claude/upload, used /mnt/user-data/outputs. Switched back to public_numbers."
+ },
+ {
+  "date": "2026-12-31",
+  "slug": null,
+  "hook": null,
+  "hook_type": null,
+  "format": "reel",
+  "theme": null,
+  "field": null,
+  "study": null,
+  "doi": null,
+  "peer_review_evidence": null,
+  "posted": false,
+  "note": "Not posted: two Chrome browsers were connected (Browser 1 6fbc995f..., Browser 2 43118bc0...) and none was selected for this session. The Chrome tool requires the owner to choose; no choice for Et Al. is recorded in research/PLAYBOOK.md, so the run stopped before choosing a study. Owner needs to say which browser has et.al.science signed in."
  }
 ]
