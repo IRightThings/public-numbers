@@ -266,5 +266,13 @@
   "kind": "Final rule",
   "posted": true,
   "note": "https://www.instagram.com/reel/Dhn4QL7KUf8/ . Facebook share off, AI label off. First attempt stopped: two Chrome browsers were connected. The owner then said to try one, then the other; Browser 2 has register_daily. Document published Dec 29, 91 FR 87762."
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "no-issue-2027-01-01",
+  "format": "reel",
+  "documents": [],
+  "posted": false,
+  "note": "No post: New Year's Day, a federal holiday, when the Federal Register is not published (playbook section 1). Based on the calendar; the website was not opened because two Chrome browsers were connected and none was selected for this session."
  }
 ]
