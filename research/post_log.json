@@ -244,5 +244,19 @@
   "peer_review_evidence": "Research article in PLOS ONE 19(9): e0309068 (peer-reviewed open-access journal); journal page labelled PEER-REVIEWED / RESEARCH ARTICLE, academic editor Simon Clegg (University of Lincoln), Received April 19, 2024, Accepted August 5, 2024, Published September 4, 2024; CC BY; full text read this run on journals.plos.org; no correction, retraction or expression of concern seen on the article page",
   "posted": true,
   "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/Dhn8MGjyrNt/ (28.4 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF. First scheduled run stopped: two Chrome browsers connected, none selected. The owner then said to try both; Browser 2 (43118bc0-7c24-4d51-9977-e2e1b9b4df3d) has et.al.science, so Browser 1 wasn't needed. Study found via WebSearch; numbers from the PLOS ONE full text read in Chrome (40.9% cats, 77.8% dogs, n=8,224 cats / 73,724 dogs, predictors, breeds, Limitations section). Live profile checked: no prior cat post. file_upload used /mnt/user-data/outputs. Switched back to public_numbers."
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "knuckle-cracking-arthritis",
+  "hook": "Does knuckle cracking cause arthritis?",
+  "hook_type": "question",
+  "format": "reel",
+  "theme": "midnight_neon",
+  "field": "body / joints & everyday habits",
+  "study": "deWeber et al. (2011). Knuckle cracking and hand osteoarthritis. J. Am. Board Fam. Med. 24: 169-174. doi:10.3122/jabfm.2011.02.100156",
+  "doi": "10.3122/jabfm.2011.02.100156",
+  "peer_review_evidence": "Original research article in J Am Board Fam Med 24(2): 169-174; journal article-info page lists received 6 Jul 2010, revised 15 Oct 2010, accepted 22 Oct 2010 and states 'This article was externally peer reviewed'; PMID 21383216; no correction, retraction or expression of concern shown on the journal pages",
+  "posted": true,
+  "note": "Posted as Reel https://www.instagram.com/et.al.science/reel/DhqgGrtyg_Y/ (29.9 s, 5 screens, mood upbeat). Facebook share OFF, AI label OFF (both switches checked aria-checked=false). Browser 2 selected per playbook. EurekAlert listing fetch failed (permission request not answered), so the study was found via WebSearch; numbers from the JABFM full-text page read this run (215 responders: 135 OA, 80 controls; cracking 18.0% in OA vs 23.2% in controls, P=.361; no dose-response; age and family history predicted OA; limitations). The abstract's 18.1% vs 21.5% OA-by-cracking figures don't reconcile with the body counts, so they were left out. PubMed page blocked by a captcha (not attempted). Live profile checked: no prior knuckle/joint post. file_upload used /mnt/user-data/outputs. Switched back to public_numbers, tab closed."
  }
 ]

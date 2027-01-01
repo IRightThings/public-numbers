@@ -1,0 +1,87 @@
+{
+ "slug": "knuckle-cracking-arthritis",
+ "date": "2027-01-01",
+ "theme": "auto",
+ "study": {
+  "title": "Knuckle cracking and hand osteoarthritis",
+  "authors": "deWeber K, Olszewski M, Ortolano R",
+  "journal": "The Journal of the American Board of Family Medicine",
+  "year": 2011,
+  "doi": "10.3122/jabfm.2011.02.100156",
+  "url": "https://www.jabfm.org/content/24/2/169",
+  "peer_review_evidence": "Original research article in J Am Board Fam Med 24(2): 169-174; journal article-info page lists received 6 Jul 2010, revised 15 Oct 2010, accepted 22 Oct 2010 and states 'This article was externally peer reviewed'; PMID 21383216; no correction, retraction or expression of concern shown on the journal pages",
+  "citation": "deWeber et al. (2011). Knuckle cracking and hand osteoarthritis. J. Am. Board Fam. Med. 24: 169-174. doi:10.3122/jabfm.2011.02.100156"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "label": "Peer-reviewed study",
+   "kicker": "BODY · 2011",
+   "title": "Does cracking your knuckles cause arthritis?",
+   "body": "Doctors checked 215 people's hand X-rays against their **cracking habits**."
+  },
+  {
+   "type": "bars",
+   "label": "The finding",
+   "title": "Who cracks their knuckles?",
+   "subtitle": "share of each group, ages 50-89",
+   "bars": [
+    {
+     "label": "Hand arthritis",
+     "value": 18.0,
+     "display": "18%"
+    },
+    {
+     "label": "No arthritis",
+     "value": 23.2,
+     "display": "23%"
+    }
+   ],
+   "takeaway": "People with arthritis were **not more likely** to crack."
+  },
+  {
+   "type": "callout",
+   "label": "Dose check",
+   "title": "Cracking more often, or for more years, didn't matter either.",
+   "body": "",
+   "box_label": "What did matter",
+   "box_text": "Older age and a family history of hand arthritis."
+  },
+  {
+   "type": "list",
+   "label": "The fine print",
+   "title": "Before you crack on…",
+   "items": [
+    {
+     "bold": "Small and specific:",
+     "text": "215 patients with hand X-rays, military clinics."
+    },
+    {
+     "bold": "From memory:",
+     "text": "people recalled their own habits."
+    }
+   ]
+  },
+  {
+   "type": "joke",
+   "label": "Our take",
+   "title": "Verdict: crack on (probably).",
+   "box_label": "Remaining risk",
+   "rows": [],
+   "kicker": "Annoying everyone within earshot. Not studied."
+  }
+ ],
+ "caption": "Does cracking your knuckles cause arthritis? One study says probably not 🖐️\n\nIn a peer-reviewed 2011 study, doctors surveyed 215 people aged 50 to 89 who'd had right-hand X-rays, 135 with hand osteoarthritis and 80 without. About 18% of those with arthritis cracked their knuckles, versus about 23% of those without, a difference that wasn't significant. Cracking more often or for more years showed no link either. What did go with arthritis: older age and a family history of it.\n\nThe fine print: it's a small, look-back study of patients in a US military health system who already had hand X-rays, so it may not apply to everyone. Cracking habits were self-reported from memory, 65% of those invited replied, and only the right hand was checked. Funded by a Uniformed Services University grant.\n\nSend this to the person who cracks their knuckles next to you.\n\nSource: deWeber K, Olszewski M, Ortolano R (2011). Knuckle cracking and hand osteoarthritis. The Journal of the American Board of Family Medicine 24(2): 169-174. doi:10.3122/jabfm.2011.02.100156",
+ "hashtags": [
+  "#science",
+  "#knucklecracking",
+  "#arthritis",
+  "#mythbusting",
+  "#health"
+ ],
+ "reel": {
+  "series": "What the paper actually says",
+  "hook": "Does knuckle cracking cause arthritis?",
+  "mood": "upbeat"
+ }
+}
