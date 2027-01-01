@@ -135,5 +135,19 @@
     "format": "reel",
     "posted": true,
     "note": "https://www.instagram.com/daily.scam.alerts/reel/Dhn_uu-S_B8/ . Fallback to the 90-day window: nothing unposted and suitable in the past 30 days."
+  },
+  {
+    "date": "2027-01-01",
+    "id": "2027-01-01_veteran-grant-dm",
+    "topic": "fake VA veteran grant messages on social media",
+    "agency": "FTC",
+    "source_title": "A Veterans Day reminder on how to spot scams on social media (Nov 10, 2026)",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/veterans-day-reminder-how-spot-scams-social-media",
+    "theme": "butter",
+    "hook": "The VA will never DM you.",
+    "hook_type": "correction",
+    "format": "reel",
+    "posted": "pending",
+    "note": "Fallback to the 90-day window: nothing unposted and suitable in the past 30 days."
   }
 ]

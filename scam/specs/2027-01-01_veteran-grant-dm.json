@@ -1,0 +1,55 @@
+{
+ "id": "2027-01-01_veteran-grant-dm",
+ "theme": "butter",
+ "source": "Source: FTC Consumer Alert, “A Veterans Day reminder on how to spot scams on social media,” Nov 10, 2026",
+ "reel": {
+  "series": "Scam of the day",
+  "hook": "The VA will never DM you.",
+  "mood": "tense"
+ },
+ "slides": [
+  {
+   "type": "example",
+   "kicker": "Got this DM? It's not the VA.",
+   "kind": "text",
+   "sender": "Direct message",
+   "msg": "Hi! I work for the VA. You may qualify for a veteran grant: [link removed]",
+   "note": "Example only, based on the FTC's alert of Nov 10, 2026"
+  },
+  {
+   "type": "list",
+   "kicker": "How it works",
+   "title": "The “grant” is fake",
+   "style": "num",
+   "items": [
+    ["They study your profile", ""],
+    ["They message you about a grant", ""],
+    ["A fake site asks for your info", ""]
+   ]
+  },
+  {
+   "type": "list",
+   "kicker": "Red flags",
+   "title": "Spot it in seconds",
+   "style": "flag",
+   "items": [
+    ["“VA” message on social media", ""],
+    ["It wants your Social Security number", ""],
+    ["It wants your VA.gov login", ""]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "The one rule",
+   "icon": "shield",
+   "title": "Check any VA benefit offer at VA.gov.",
+   "sub": "The VA will never message you on social media."
+  },
+  {
+   "type": "outro",
+   "title": "Know a veteran?",
+   "sub": "Send them this. New scam, every day."
+  }
+ ],
+ "caption": "Did the VA really message you about a veteran grant? 🎖️\n\nNo. The FTC warned (Nov 10, 2026) that scammers use what they see in veterans' profiles, like military history and promotion photos, to message them about real-sounding but fake grant programs. Some say they work for the VA and link to fake websites that ask for personal information. The FTC says the VA will never message you on social media.\n\n✅ Verify any offer for VA benefits through VA.gov\n✅ Limit who can see your posts and contacts\n✅ Use the VA's Accreditation Search Tool to check anyone who helps you apply for benefits\n\nSend this to a veteran you know.\n\nReport it: VSAFE.gov or 833-38V-SAFE\nSource: FTC Consumer Alerts (Nov 10, 2026). Not affiliated with the FTC or the VA.\n\n#veterans #vabenefits #scamalert #militaryfamily #fraudprevention"
+}
