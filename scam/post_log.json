@@ -147,7 +147,7 @@
     "hook": "The VA will never DM you.",
     "hook_type": "correction",
     "format": "reel",
-    "posted": "pending",
-    "note": "Fallback to the 90-day window: nothing unposted and suitable in the past 30 days."
+    "posted": true,
+    "note": "https://www.instagram.com/daily.scam.alerts/reel/DhqkiV2heWZ/ . Fallback to the 90-day window: nothing unposted and suitable in the past 30 days. file_upload refused /home/claude/upload/ but accepted the repo's out/ folder."
   }
 ]
